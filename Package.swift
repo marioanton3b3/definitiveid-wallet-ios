@@ -30,8 +30,21 @@ let package = Package(
                  branch: "main")
     ],
     targets: [
-        .binaryTarget(name: "DefinitiveIDWalletLibraryIOS",
+        .binaryTarget(name: "DefinitiveIDWalletLibrary",
                       url: "https://www.atalayasoft.com/wp-admin/DefinitiveIDWalletLibrary.xcframework.zip",
-                      checksum: "6160c61a7d55f165920c329ac7d1ae4823b3183cc645163a6163772d8c9f6ae9")
+                      /*url: "https://WiseTrust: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@github.com/WiseTrust/DefinitiveIDWalletLibraryIOS/releases/download/v5.1.0.2/DefinitiveIDWalletLibrary.xcframework.zip",*/
+                      checksum: "6160c61a7d55f165920c329ac7d1ae4823b3183cc645163a6163772d8c9f6ae9"),
+        .target(
+            name: "DefinitiveIDWalletLibraryIOS",
+            dependencies: [
+                .product(name: "Alamofire", package: "Alamofire"),
+                .product(name: "web3swift", package: "Web3swift"),
+                .product(name: "SQLite", package: "SQLite.swift"),
+                .product(name: "GRDB", package: "GRDB.swift"),
+                .product(name: "SwiftJWT", package: "Swift-JWT"),
+                .product(name: "SwiftLog", package: "SwiftLog"),
+                .product(name: "Gzip", package: "GzipSwift"),
+                .product(name: "QRCode", package: "QRCode")
+            ])
     ]
 )
