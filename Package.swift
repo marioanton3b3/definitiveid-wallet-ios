@@ -22,8 +22,8 @@ let package = Package(
                  .upToNextMajor(from: "6.23.0")),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  .upToNextMajor(from: "4.0.0")),
-        .package(url: "https://github.com/jackiehu/SwiftLog.git",
-                 branch: "master"),
+        /*.package(url: "https://github.com/jackiehu/SwiftLog.git",
+                 branch: "master"),*/
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  branch: "main"),
         .package(url: "https://github.com/dagronf/QRCode.git",
@@ -42,7 +42,7 @@ let package = Package(
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "GRDB", package: "GRDB.swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
-                .product(name: "SwiftLog", package: "SwiftLog"),
+                //.product(name: "SwiftLog", package: "SwiftLog"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "QRCode", package: "QRCode")
             ])
