@@ -37,6 +37,7 @@ let package = Package(
         .target(
             name: "DefinitiveIDWalletLibrary",
             dependencies: [
+                "DefinitiveIDWalletLibraryIOS",
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "web3swift", package: "Web3swift"),
                 .product(name: "SQLite", package: "SQLite.swift"),
