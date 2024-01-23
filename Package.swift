@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "DefinitiveIDWalletLibrary",
+    name: "DefinitiveIDWalletLibraryIOS",
     platforms: [
         .iOS(.v15)
     ],
     products: [
         .library(
-            name: "DefinitiveIDWalletLibrary",
-            targets: ["DefinitiveIDWalletLibrary"]),
+            name: "DefinitiveIDWalletLibraryIOS",
+            targets: ["DefinitiveIDWalletLibraryIOS"]),
     ],
     dependencies: [
         .package(url: "https://github.com/web3swift-team/web3swift.git",
@@ -30,14 +30,14 @@ let package = Package(
                  branch: "main")
     ],
     targets: [
-        .binaryTarget(name: "DefinitiveIDWalletLibraryIOS",
+        .binaryTarget(name: "DefinitiveIDWalletLibrary",
                       url: "https://www.atalayasoft.com/wp-admin/DefinitiveIDWalletLibrary.xcframework.zip",
                       /*url: "https://WiseTrust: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@github.com/WiseTrust/DefinitiveIDWalletLibraryIOS/releases/download/v5.1.0.2/DefinitiveIDWalletLibrary.xcframework.zip",*/
                       checksum: "84ced994ba07127eb03d3eb4fc022462d1ab86788ad5932a12e4fa269729d0a7"),
         .target(
-            name: "DefinitiveIDWalletLibrary",
+            name: "DefinitiveIDWalletLibraryIOS",
             dependencies: [
-                "DefinitiveIDWalletLibraryIOS",
+                "DefinitiveIDWalletLibrary",
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "web3swift", package: "Web3swift"),
                 .product(name: "SQLite", package: "SQLite.swift"),
