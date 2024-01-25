@@ -11,7 +11,7 @@ let package = Package(
             name: "DefinitiveIDWalletLibrary",
             targets: ["DefinitiveIDWalletLibrary"]),
     ],
-    dependencies: [
+    /*dependencies: [
         .package(url: "https://github.com/web3swift-team/web3swift.git",
                  .upToNextMajor(from: "3.0.0")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
@@ -28,13 +28,13 @@ let package = Package(
                  branch: "main"),
         .package(url: "https://github.com/dagronf/QRCode.git",
                  branch: "main")
-    ],
+    ],*/
     targets: [
         .binaryTarget(name: "DefinitiveIDWalletLibrary",
                       url: "https://www.atalayasoft.com/wp-admin/DefinitiveIDWalletLibrary.xcframework.zip",
                       /*url: "https://WiseTrust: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@github.com/WiseTrust/DefinitiveIDWalletLibraryIOS/releases/download/v5.1.0.2/DefinitiveIDWalletLibrary.xcframework.zip",*/
                       checksum: "84ced994ba07127eb03d3eb4fc022462d1ab86788ad5932a12e4fa269729d0a7"),
-        .target(
+        /*.target(
             name: "DefinitiveIDWalletLibraryIOS",
             dependencies: [
                 .product(name: "Alamofire", package: "Alamofire"),
@@ -47,6 +47,6 @@ let package = Package(
                 .product(name: "QRCode", package: "QRCode")
             ],
             path: "Sources/DefinitiveIDWalletLibrary"
-        ),
+        ),*/
     ]
 )
