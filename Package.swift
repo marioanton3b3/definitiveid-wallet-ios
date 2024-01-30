@@ -33,7 +33,7 @@ let package = Package(
         .binaryTarget(name: "DefinitiveIDWalletLibrary",
                       url: "https://www.atalayasoft.com/wp-admin/DefinitiveIDWalletLibrary.xcframework.zip",
                       /*url: "https://WiseTrust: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@github.com/WiseTrust/DefinitiveIDWalletLibraryIOS/releases/download/v5.1.0.2/DefinitiveIDWalletLibrary.xcframework.zip",*/
-                      checksum: "84ced994ba07127eb03d3eb4fc022462d1ab86788ad5932a12e4fa269729d0a7"),
+                      checksum: "3b29f3dcacd257cd2e67174fee26cc9f8c648c170d2ceb8ca5e0f1c933b4af0d"),
         /*.target(
             name: "DefinitiveIDWalletLibraryIOS",
             dependencies: [
