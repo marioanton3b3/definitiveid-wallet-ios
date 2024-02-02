@@ -2,20 +2,22 @@
 import PackageDescription
 
 let package = Package(
-    name: "DefinitiveIDWalletLibrary",
+    name: "DefinitiveID",
     platforms: [
         .iOS(.v15)
     ],
     products: [
         .library(
-            name: "DefinitiveIDWalletLibrary",
-            targets: ["DefinitiveIDWalletLibrary"]),
+            name: "DefinitiveID",
+            targets: ["DefinitiveID"]),
     ],
     dependencies: [
+        .package(url: "https://github.com/daltoniam/Starscream.git",
+                 .exactItem("4.0.4")),
         .package(url: "https://github.com/web3swift-team/web3swift.git",
-                 .upToNextMajor(from: "3.0.0")),
+                 .upToNextMajor(from: "2.6.6")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
-                 .upToNextMajor(from: "5.8.1")),
+                 .exactItem("5.6.4")),
         /*.package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.14.1")),
         .package(url: "https://github.com/groue/GRDB.swift.git",
@@ -30,15 +32,16 @@ let package = Package(
                  branch: "main")*/
     ],
     targets: [
-        .binaryTarget(name: "DefinitiveIDWalletLibraryBinary",
+        .binaryTarget(name: "DefinitiveIDWalletLibrary",
                       url: "https://www.atalayasoft.com/wp-admin/DefinitiveIDWalletLibrary.xcframework.zip",
                       /*url: "https://WiseTrust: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@github.com/WiseTrust/DefinitiveIDWalletLibraryIOS/releases/download/v5.1.0.2/DefinitiveIDWalletLibrary.xcframework.zip",*/
                       checksum: "3b29f3dcacd257cd2e67174fee26cc9f8c648c170d2ceb8ca5e0f1c933b4af0d"),
         .target(
-            name: "DefinitiveIDWalletLibrary",
+            name: "DefinitiveID",
             dependencies: [
-                "DefinitiveIDWalletLibraryBinary",
+                "DefinitiveIDWalletLibrary",
                 .product(name: "Alamofire", package: "Alamofire"),
+                .product(name: "Starscream", package: "Starscream"),
                 .product(name: "web3swift", package: "Web3swift"),
                 /*.product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "GRDB", package: "GRDB.swift"),
