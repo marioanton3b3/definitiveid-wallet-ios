@@ -2,14 +2,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "DefinitiveIDWalletLibrary",
+    name: "DefinitiveIDWalletLibraryIOS",
     platforms: [
         .iOS(.v15)
     ],
     products: [
         .library(
-            name: "DefinitiveIDWalletLibrary",
-            targets: ["DefinitiveIDWalletLibrary"]),
+            name: "DefinitiveIDWalletLibraryIOS",
+            targets: ["DefinitiveIDWalletLibraryIOS"]),
     ],
     dependencies: [
         .package(url: "https://github.com/web3swift-team/web3swift.git",
@@ -37,6 +37,7 @@ let package = Package(
         .target(
             name: "DefinitiveIDWalletLibraryIOS",
             dependencies: [
+                "DefinitiveIDWalletLibrary",
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "web3swift", package: "Web3swift"),
                 /*.product(name: "SQLite", package: "SQLite.swift"),
@@ -46,7 +47,7 @@ let package = Package(
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "QRCode", package: "QRCode")*/
             ],
-            path: "Sources/DefinitiveIDWalletLibrary"
+            path: "Sources"
         )
     ]
 )
