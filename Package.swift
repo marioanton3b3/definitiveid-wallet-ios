@@ -32,10 +32,13 @@ let package = Package(
                  branch: "main")*/
     ],*/
     targets: [
+        .binaryTarget(
+            name: "DefinitiveIDWalletLibrary",
+            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
         .target(
             name: "DefinitiveID",
             dependencies: [
-                //"DefinitiveIDWalletLibrary",
+                "DefinitiveIDWalletLibrary",
                 /*.product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "Starscream", package: "Starscream"),
                 .product(name: "web3swift", package: "Web3swift"),*/
@@ -47,9 +50,6 @@ let package = Package(
                 .product(name: "QRCode", package: "QRCode")*/
             ],
             path: "Sources"
-        ),
-        .binaryTarget(
-            name: "DefinitiveIDWalletLibrary",
-            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework")
+        )
     ]
 )
