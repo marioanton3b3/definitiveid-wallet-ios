@@ -9,15 +9,15 @@ let package = Package(
     products: [
         .library(
             name: "DefinitiveID",
-            targets: ["DefinitiveID"]),
+            targets: ["DefinitiveIDWrapper"]),
     ],
-    /*dependencies: [
-        /*.package(url: "https://github.com/daltoniam/Starscream.git",
+    dependencies: [
+        .package(url: "https://github.com/daltoniam/Starscream.git",
                  .exactItem("4.0.4")),
         .package(url: "https://github.com/web3swift-team/web3swift.git",
                  .upToNextMajor(from: "2.6.6")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
-                 .exactItem("5.6.4")),*/
+                 .exactItem("5.6.4")),
         /*.package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.14.1")),
         .package(url: "https://github.com/groue/GRDB.swift.git",
@@ -30,18 +30,18 @@ let package = Package(
                  branch: "main"),
         .package(url: "https://github.com/dagronf/QRCode.git",
                  branch: "main")*/
-    ],*/
+    ],
     targets: [
         .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
             path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
         .target(
-            name: "DefinitiveID",
+            name: "DefinitiveIDWrapper",
             dependencies: [
                 "DefinitiveIDWalletLibrary",
-                /*.product(name: "Alamofire", package: "Alamofire"),
+                .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "Starscream", package: "Starscream"),
-                .product(name: "web3swift", package: "Web3swift"),*/
+                .product(name: "web3swift", package: "Web3swift"),
                 /*.product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "GRDB", package: "GRDB.swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
@@ -49,7 +49,7 @@ let package = Package(
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "QRCode", package: "QRCode")*/
             ],
-            path: "Sources"
+            path: "Sources/DefinitiveID"
         )
     ]
 )
