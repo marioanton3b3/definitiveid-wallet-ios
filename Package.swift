@@ -9,7 +9,7 @@ let package = Package(
     products: [
         .library(
             name: "DefinitiveID",
-            targets: ["DefinitiveIDWrapper"]),
+            targets: ["DefinitiveID"]),
     ],
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
@@ -36,10 +36,11 @@ let package = Package(
             name: "DefinitiveIDWalletLibrary",
             path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
         .target(
-            name: "DefinitiveIDWrapper",
+            name: "DefinitiveID",
             dependencies: [
                 "DefinitiveIDWalletLibrary",
-                .product(name: "Alamofire", package: "Alamofire"),
+                "Alamofire",
+                //.product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "Starscream", package: "Starscream"),
                 //.product(name: "web3swift", package: "Web3swift"),
                 /*.product(name: "SQLite", package: "SQLite.swift"),
@@ -48,8 +49,7 @@ let package = Package(
                 //.product(name: "SwiftLog", package: "SwiftLog"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "QRCode", package: "QRCode")*/
-            ],
-            path: "Sources/DefinitiveID"
+            ]
         )
     ]
 )
