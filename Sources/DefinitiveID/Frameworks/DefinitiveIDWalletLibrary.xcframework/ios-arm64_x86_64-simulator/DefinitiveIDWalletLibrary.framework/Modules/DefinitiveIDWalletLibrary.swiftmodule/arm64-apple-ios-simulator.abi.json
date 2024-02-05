@@ -3069,6 +3069,13 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDWalletLibrary"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -35450,203 +35457,203 @@
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 331,
+      "offset": 344,
       "length": 5,
       "value": "\"LOW\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 357,
+      "offset": 370,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 372,
+      "offset": 385,
       "length": 13,
       "value": "\"SUBSTANTIAL\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 406,
+      "offset": 419,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 421,
+      "offset": 434,
       "length": 6,
       "value": "\"HIGH\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 448,
+      "offset": 461,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 486,
+      "offset": 499,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 697,
+      "offset": 710,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 747,
+      "offset": 760,
       "length": 4,
       "value": "\"\n\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 764,
+      "offset": 777,
       "length": 30,
       "value": "\"-----BEGIN PUBLIC KEY-----\n\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 811,
+      "offset": 824,
       "length": 28,
       "value": "\"\n-----END PUBLIC KEY-----\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 1073,
+      "offset": 1086,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 1141,
+      "offset": 1154,
       "length": 5,
       "value": "\"IOS\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1622,
+      "offset": 1635,
       "length": 3,
       "value": "128"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 1769,
+      "offset": 1782,
       "length": 3,
       "value": "\".\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1836,
+      "offset": 1849,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 1861,
+      "offset": 1874,
       "length": 6,
       "value": "\"_-_-\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 1989,
+      "offset": 2002,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 2091,
+      "offset": 2104,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 2402,
+      "offset": 2415,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "BooleanLiteral",
-      "offset": 2467,
+      "offset": 2480,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 2737,
+      "offset": 2750,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 2937,
+      "offset": 2950,
       "length": 6,
       "value": "\"_-_-\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 3044,
+      "offset": 3057,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 3063,
+      "offset": 3076,
       "length": 3,
       "value": "\".\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 3075,
+      "offset": 3088,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "StringLiteral",
-      "offset": 3094,
+      "offset": 3107,
       "length": 3,
       "value": "\".\""
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 3105,
+      "offset": 3118,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/fjnavarro\/Documents\/Projects\/Wise\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
-      "offset": 3300,
+      "offset": 3313,
       "length": 1,
       "value": "0"
     },

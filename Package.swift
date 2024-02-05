@@ -21,14 +21,14 @@ let package = Package(
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.14.1")),
         /*.package(url: "https://github.com/groue/GRDB.swift.git",
-                 .upToNextMajor(from: "6.23.0")),
+                 .upToNextMajor(from: "5.26.1")),*/
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  .upToNextMajor(from: "4.0.0")),
-        /*.package(url: "https://github.com/jackiehu/SwiftLog.git",
-                 branch: "master"),*/
+        .package(url: "https://github.com/jackiehu/SwiftLog.git",
+                 branch: "master"),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  branch: "main"),
-        .package(url: "https://github.com/dagronf/QRCode.git",
+        /*.package(url: "https://github.com/dagronf/QRCode.git",
                  branch: "main")*/
     ],
     targets: [
@@ -43,6 +43,9 @@ let package = Package(
                 .product(name: "web3swift", package: "Web3swift"),
                 "Alamofire",
                 .product(name: "SQLite", package: "SQLite.swift"),
+                .product(name: "SwiftJWT", package: "Swift-JWT"),
+                //.product(name: "SwiftLog", package: "SwiftLog"),
+                .product(name: "Gzip", package: "GzipSwift"),
                 //.product(name: "Alamofire", package: "Alamofire"),
                 
                 /*.product(name: "SQLite", package: "SQLite.swift"),
