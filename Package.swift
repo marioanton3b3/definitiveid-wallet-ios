@@ -18,9 +18,9 @@ let package = Package(
                  .upToNextMajor(from: "2.6.6")),*/
         .package(url: "https://github.com/Alamofire/Alamofire.git",
                  .exactItem("5.6.4")),
-        /*.package(url: "https://github.com/stephencelis/SQLite.swift.git",
+        .package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.14.1")),
-        .package(url: "https://github.com/groue/GRDB.swift.git",
+        /*.package(url: "https://github.com/groue/GRDB.swift.git",
                  .upToNextMajor(from: "6.23.0")),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  .upToNextMajor(from: "4.0.0")),
@@ -40,6 +40,7 @@ let package = Package(
             dependencies: [
                 "DefinitiveIDWalletLibrary",
                 "Alamofire",
+                .product(name: "SQLite", package: "SQLite.swift"),
                 //.product(name: "Alamofire", package: "Alamofire"),
                 //.product(name: "Starscream", package: "Starscream"),
                 //.product(name: "web3swift", package: "Web3swift"),
