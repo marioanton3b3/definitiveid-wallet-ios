@@ -11,9 +11,9 @@ let package = Package(
             name: "DefinitiveID",
             targets: ["DefinitiveID"]),
     ],
-    /*dependencies: [
-        .package(url: "https://github.com/daltoniam/Starscream.git",
-                 .exactItem("4.0.4")),
+    dependencies: [
+      /*  .package(url: "https://github.com/daltoniam/Starscream.git",
+                 .exactItem("4.0.4")),*/
         /*.package(url: "https://github.com/web3swift-team/web3swift.git",
                  .upToNextMajor(from: "2.6.6")),*/
         .package(url: "https://github.com/Alamofire/Alamofire.git",
@@ -30,7 +30,7 @@ let package = Package(
                  branch: "main"),
         .package(url: "https://github.com/dagronf/QRCode.git",
                  branch: "main")*/
-    ],*/
+    ],
     targets: [
         .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
@@ -39,7 +39,7 @@ let package = Package(
             name: "DefinitiveID",
             dependencies: [
                 "DefinitiveIDWalletLibrary",
-                //"Alamofire",
+                "Alamofire",
                 //.product(name: "Alamofire", package: "Alamofire"),
                 //.product(name: "Starscream", package: "Starscream"),
                 //.product(name: "web3swift", package: "Web3swift"),
