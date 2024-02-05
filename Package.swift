@@ -12,10 +12,10 @@ let package = Package(
             targets: ["DefinitiveID"]),
     ],
     dependencies: [
-      /*  .package(url: "https://github.com/daltoniam/Starscream.git",
-                 .exactItem("4.0.4")),*/
-        /*.package(url: "https://github.com/web3swift-team/web3swift.git",
-                 .upToNextMajor(from: "2.6.6")),*/
+        .package(url: "https://github.com/daltoniam/Starscream.git",
+                 .exactItem("4.0.4")),
+        .package(url: "https://github.com/web3swift-team/web3swift.git",
+                 .upToNextMajor(from: "2.6.6")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
                  .exactItem("5.6.4")),
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
@@ -39,11 +39,12 @@ let package = Package(
             name: "DefinitiveID",
             dependencies: [
                 "DefinitiveIDWalletLibrary",
+                .product(name: "Starscream", package: "Starscream"),
+                .product(name: "web3swift", package: "Web3swift"),
                 "Alamofire",
                 .product(name: "SQLite", package: "SQLite.swift"),
                 //.product(name: "Alamofire", package: "Alamofire"),
-                //.product(name: "Starscream", package: "Starscream"),
-                //.product(name: "web3swift", package: "Web3swift"),
+                
                 /*.product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "GRDB", package: "GRDB.swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
