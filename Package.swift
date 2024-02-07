@@ -16,20 +16,22 @@ let package = Package(
                  .exactItem("4.0.4")),
         .package(url: "https://github.com/web3swift-team/web3swift.git",
                  .upToNextMajor(from: "2.6.6")),
+        .package(url: "https://github.com/Kitura/Swift-JWT.git",
+                 .upToNextMajor(from: "4.0.1")),
+        .package(url: "https://github.com/ZipArchive/ZipArchive.git",
+                 .exactItem("2.4.3")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
                  .exactItem("5.6.4")),
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.14.1")),
-        /*.package(url: "https://github.com/groue/GRDB.swift.git",
-                 .upToNextMajor(from: "5.26.1")),*/
-        .package(url: "https://github.com/Kitura/Swift-JWT.git",
-                 .upToNextMajor(from: "4.0.0")),
         .package(url: "https://github.com/jackiehu/SwiftLog.git",
-                 branch: "master"),
+                 .upToNextMajor(from: "0.8.0")),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
-                 branch: "main"),
-        /*.package(url: "https://github.com/dagronf/QRCode.git",
-                 branch: "main")*/
+                 .upToNextMajor(from: "6.0.1")),
+        .package(url: "https://github.com/groue/GRDB.swift.git",
+                 .upToNextMajor(from: "5.26.1")),
+        .package(url: "https://github.com/dagronf/QRCode.git",
+                 .upToNextMajor(from: "17.0.0"))
     ],
     targets: [
         .binaryTarget(
@@ -41,19 +43,14 @@ let package = Package(
                 "DefinitiveIDWalletLibrary",
                 .product(name: "Starscream", package: "Starscream"),
                 .product(name: "web3swift", package: "Web3swift"),
+                .product(name: "SwiftJWT", package: "Swift-JWT"),
+                .product(name: "ZipArchive", package: "ZipArchive"),
                 "Alamofire",
                 .product(name: "SQLite", package: "SQLite.swift"),
-                .product(name: "SwiftJWT", package: "Swift-JWT"),
-                //.product(name: "SwiftLog", package: "SwiftLog"),
+                .product(name: "SwiftLog", package: "SwiftLog"),
                 .product(name: "Gzip", package: "GzipSwift"),
-                //.product(name: "Alamofire", package: "Alamofire"),
-                
-                /*.product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "GRDB", package: "GRDB.swift"),
-                .product(name: "SwiftJWT", package: "Swift-JWT"),
-                //.product(name: "SwiftLog", package: "SwiftLog"),
-                .product(name: "Gzip", package: "GzipSwift"),
-                .product(name: "QRCode", package: "QRCode")*/
+                .product(name: "QRCode", package: "QRCode")
             ]
         )
     ]
