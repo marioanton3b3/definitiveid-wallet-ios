@@ -6,21 +6,26 @@ import Alamofire
 import BigInt
 import CommonCrypto
 import Compression
+import CoreGraphics
+import CoreImage
+import CryptoKit
 import CryptoSwift
 import CryptorECC
 @_exported import DefinitiveIDWalletLibrary
 import Foundation
 import GRDB
 import Gzip
+import ImageIO
 import LocalAuthentication
 import Logging
-import QRCode
+import MobileCoreServices
 import SQLite
 import Security
 import Swift
 import SwiftJWT
 import SwiftUI
 import UIKit
+import UniformTypeIdentifiers
 import VDDocumentCapture
 import VDPhotoSelfieCapture
 import _Concurrency
@@ -55,6 +60,19 @@ public struct Country : Swift.Decodable {
   public let name: Swift.String
   public let code: Swift.String
   public init(from decoder: any Swift.Decoder) throws
+}
+public enum SubjectItem {
+  case commonName(Swift.String), organizationName(Swift.String), organizationUnitName(Swift.String), countryName(Swift.String), stateOrProvinceName(Swift.String), serialNumber(Swift.String), localityName(Swift.String), description(Swift.String), emailAddress(Swift.String)
+}
+@objc @_inheritsConvenienceInitializers public class CertificateSigningRequest : ObjectiveC.NSObject {
+  public init(keyAlgorithm: DefinitiveIDWalletLibrary.KeyAlgorithm)
+  @objc convenience override dynamic public init()
+  convenience public init(commonName: Swift.String? = nil, organizationName: Swift.String? = nil, organizationUnitName: Swift.String? = nil, countryName: Swift.String? = nil, stateOrProvinceName: Swift.String? = nil, localityName: Swift.String? = nil, serialNumber: Swift.String? = nil, emailAddress: Swift.String? = nil, description: Swift.String? = nil, keyAlgorithm: DefinitiveIDWalletLibrary.KeyAlgorithm)
+  public func addSubjectItem(_ subjectItem: DefinitiveIDWalletLibrary.SubjectItem)
+  public func build(_ publicKeyBits: Foundation.Data, privateKey: Security.SecKey, publicKey: Security.SecKey? = nil) -> Foundation.Data?
+  public func buildAndEncodeDataAsString(_ publicKeyBits: Foundation.Data, privateKey: Security.SecKey, publicKey: Security.SecKey? = nil) -> Swift.String?
+  public func buildCSRAndReturnString(_ publicKeyBits: Foundation.Data, privateKey: Security.SecKey, publicKey: Security.SecKey? = nil) -> Swift.String?
+  @objc deinit
 }
 @objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class PhotoSelfieCaptureViewController : UIKit.UIViewController {
   @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any])
@@ -105,6 +123,16 @@ public struct PhotoSelfieCaptureViewRepresentable : SwiftUI.UIViewControllerRepr
   }
   public typealias Body = Swift.Never
 }
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class DocumentCaptureViewController : UIKit.UIViewController {
+  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any], documents: [Swift.String])
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
+  @objc deinit
+}
+extension DefinitiveIDWalletLibrary.DocumentCaptureViewController : VDDocumentCapture.VDDocumentCaptureProtocol {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDDocumentCapture.VDCaptureType, andDocument document: [VDDocumentCapture.VDDocument]!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentAllFinished(_ processFinished: Swift.Bool)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDDocumentCapture.VDCaptureType)
+}
 public struct SendSMSOTPData {
   public let encodedTelephone: Swift.String
   public let tokenData: DefinitiveIDWalletLibrary.TokenData
@@ -116,6 +144,47 @@ public struct TokenClaims : SwiftJWT.Claims {
   public let iat: Foundation.Date
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
+}
+public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
+  public typealias UIViewControllerType = DefinitiveIDWalletLibrary.DocumentCaptureViewController
+  @SwiftUI.Binding @_projectedValueProperty($frontPhoto) public var frontPhoto: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $frontPhoto: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($backPhoto) public var backPhoto: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $backPhoto: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
+    get
+  }
+  public init(frontPhoto: SwiftUI.Binding<Foundation.Data>, backPhoto: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUI.Binding<Swift.Bool>)
+  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context)
+  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.DocumentCaptureViewController
+  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Coordinator
+  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
+    @objc deinit
+  }
+  public typealias Body = Swift.Never
 }
 public struct User : Swift.Codable {
   public var idHash: Swift.String?
@@ -304,6 +373,31 @@ public enum CredentialStatus : Swift.String {
 @_hasMissingDesignatedInitializers public class DatabaseManager {
   @objc deinit
 }
+public enum KeyAlgorithm {
+  case rsa(signatureType: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature), ec(signatureType: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature)
+  @available(iOS 10, macCatalyst 13.0, macOS 10.12, tvOS 10.0, watchOS 3.0, *)
+  public var secKeyAttrType: CoreFoundation.CFString {
+    get
+  }
+  public var availableKeySizes: [Swift.Int] {
+    get
+  }
+  public enum Signature {
+    case sha1, sha256, sha512
+    public static func == (a: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature, b: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public var type: Swift.String {
+    get
+  }
+  @available(iOS 10, macCatalyst 13.0, macOS 10.12, tvOS 10.0, watchOS 3.0, *)
+  public var signatureAlgorithm: Security.SecKeyAlgorithm {
+    get
+  }
+}
 public struct PresentationRequestClaims : SwiftJWT.Claims {
   public let pr: DefinitiveIDWalletLibrary.PresentationRequestPrClaim
   public let nbf: Foundation.Date?
@@ -448,6 +542,8 @@ public struct ExceptionList {
   public static let PRESENTATION_SIGN_NOTVALID: (code: Swift.String, description: Swift.String)
   public static let SUBJECT_WALLETS_NONCETOOLOW: (code: Swift.String, description: Swift.String)
   public static let CONNECTION_ERROR: (code: Swift.String, description: Swift.String)
+  public static let AUTHORIZATION_TOO_MANY_REQUEST: (code: Swift.String, description: Swift.String)
+  public static let AUTH_MINIMUM_TIME_BETWEEN_RETRIES: (code: Swift.String, description: Swift.String)
 }
 public struct KdfParamsV3 : Swift.Decodable, Swift.Encodable {
   public func encode(to encoder: any Swift.Encoder) throws
@@ -558,6 +654,7 @@ public class DefinitiveIDController {
   public func verifySMSOTP(otp: Swift.String, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func verifyKYCStepOne(identityCardFrontPhoto: [Swift.UInt8], identityCardBackPhoto: [Swift.UInt8], token: Swift.String) throws -> DefinitiveIDWalletLibrary.TokenData
   public func verifyKYCStepTwo(facePhotoSelfie: [Swift.UInt8], token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
+  public func loginSAML(firebaseToken: Swift.String) throws
   @objc deinit
 }
 extension Alamofire.DataRequest {
@@ -591,5 +688,7 @@ extension DefinitiveIDWalletLibrary.TokenType : Swift.RawRepresentable {}
 extension DefinitiveIDWalletLibrary.CredentialStatus : Swift.Equatable {}
 extension DefinitiveIDWalletLibrary.CredentialStatus : Swift.Hashable {}
 extension DefinitiveIDWalletLibrary.CredentialStatus : Swift.RawRepresentable {}
+extension DefinitiveIDWalletLibrary.KeyAlgorithm.Signature : Swift.Equatable {}
+extension DefinitiveIDWalletLibrary.KeyAlgorithm.Signature : Swift.Hashable {}
 extension DefinitiveIDWalletLibrary.CharactersGroup : Swift.Equatable {}
 extension DefinitiveIDWalletLibrary.CharactersGroup : Swift.Hashable {}

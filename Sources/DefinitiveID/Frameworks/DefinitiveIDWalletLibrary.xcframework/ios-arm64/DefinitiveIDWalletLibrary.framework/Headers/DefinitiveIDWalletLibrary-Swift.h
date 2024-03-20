@@ -277,7 +277,10 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import Foundation;
+@import ObjectiveC;
 @import UIKit;
+@import VDDocumentCapture;
 @import VDPhotoSelfieCapture;
 #endif
 
@@ -299,9 +302,32 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #endif
 
 #if defined(__OBJC__)
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary25CertificateSigningRequest")
+@interface CertificateSigningRequest : NSObject
+- (nonnull instancetype)init;
+@end
+
 @class NSCoder;
 @class NSString;
 @class NSBundle;
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary29DocumentCaptureViewController")
+@interface DocumentCaptureViewController : UIViewController
+- (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)aDecoder SWIFT_UNAVAILABLE;
+- (void)viewDidAppear:(BOOL)animated;
+- (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil SWIFT_UNAVAILABLE;
+@end
+
+@class NSData;
+@class VDDocument;
+
+@interface DocumentCaptureViewController (SWIFT_EXTENSION(DefinitiveIDWalletLibrary)) <VDDocumentCaptureProtocol>
+- (void)VDDocumentCaptured:(NSData * _Null_unspecified)imageData withCaptureType:(VDCaptureType)captureType andDocument:(NSArray<VDDocument *> * _Null_unspecified)document;
+- (void)VDDocumentAllFinished:(BOOL)processFinished;
+- (void)VDTimeWithoutPhotoTaken:(int32_t)seconds withCaptureType:(VDCaptureType)capture;
+@end
+
 
 SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewController")
 @interface PhotoSelfieCaptureViewController : UIViewController
@@ -310,7 +336,6 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewController")
 - (nonnull instancetype)initWithNibName:(NSString * _Nullable)nibNameOrNil bundle:(NSBundle * _Nullable)nibBundleOrNil SWIFT_UNAVAILABLE;
 @end
 
-@class NSData;
 
 @interface PhotoSelfieCaptureViewController (SWIFT_EXTENSION(DefinitiveIDWalletLibrary)) <VDPhotoSelfieCaptureProtocol>
 - (void)VDPhotoSelfieCapturedWithLiveDetection:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
