@@ -23,7 +23,7 @@ let package = Package(
         .package(url: "https://github.com/Alamofire/Alamofire.git",
                  .exactItem("5.6.4")),
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
-                 .exactItem("0.14.1")),
+                 .upToNextMajor(from: "0.14.1")),
         /*.package(url: "https://github.com/jackiehu/SwiftLog.git",
                  .upToNextMajor(from: "0.8.0")),*/
         .package(url: "https://github.com/1024jp/GzipSwift.git",
