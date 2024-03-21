@@ -24,14 +24,14 @@ let package = Package(
                  .exactItem("5.6.4")),
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.14.1")),
-        .package(url: "https://github.com/jackiehu/SwiftLog.git",
-                 .upToNextMajor(from: "0.8.0")),
+        /*.package(url: "https://github.com/jackiehu/SwiftLog.git",
+                 .upToNextMajor(from: "0.8.0")),*/
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  .upToNextMajor(from: "6.0.1")),
         /*.package(url: "https://github.com/groue/GRDB.swift.git",
                  .upToNextMajor(from: "5.26.1")),*/
-        .package(url: "https://github.com/dagronf/QRCode.git",
-                 .upToNextMajor(from: "17.0.0"))
+        /*.package(url: "https://github.com/dagronf/QRCode.git",
+                 .upToNextMajor(from: "17.0.0"))*/
     ],
     targets: [
         .binaryTarget(
@@ -47,10 +47,10 @@ let package = Package(
                 .product(name: "ZipArchive", package: "ZipArchive"),
                 "Alamofire",
                 .product(name: "SQLite", package: "SQLite.swift"),
-                .product(name: "SwiftLog", package: "SwiftLog"),
+                //.product(name: "SwiftLog", package: "SwiftLog"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 //.product(name: "GRDB", package: "GRDB.swift"),
-                .product(name: "QRCode", package: "QRCode")
+                //.product(name: "QRCode", package: "QRCode")
             ]
         )
     ]
