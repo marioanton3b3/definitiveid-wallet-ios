@@ -56,6 +56,12 @@ public enum PresentationStatus : Swift.String {
     get
   }
 }
+public enum Base58 {
+  public static func base58CheckEncode(_ bytes: [Swift.UInt8]) -> Swift.String
+  public static func base58CheckDecode(_ input: Swift.String) -> [Swift.UInt8]?
+  public static func base58Encode(_ bytes: [Swift.UInt8]) -> Swift.String
+  public static func base58Decode(_ input: Swift.String) -> [Swift.UInt8]?
+}
 public struct Country : Swift.Decodable {
   public let name: Swift.String
   public let code: Swift.String
