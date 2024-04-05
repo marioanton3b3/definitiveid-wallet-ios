@@ -57,8 +57,6 @@ public enum PresentationStatus : Swift.String {
   }
 }
 public enum Base58 {
-  public static func base58CheckEncode(_ bytes: [Swift.UInt8]) -> Swift.String
-  public static func base58CheckDecode(_ input: Swift.String) -> [Swift.UInt8]?
   public static func base58Encode(_ bytes: [Swift.UInt8]) -> Swift.String
   public static func base58Decode(_ input: Swift.String) -> [Swift.UInt8]?
 }
@@ -192,6 +190,7 @@ public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerReprese
   }
   public typealias Body = Swift.Never
 }
+infix operator >>> : BitwiseShiftPrecedence
 public struct User : Swift.Codable {
   public var idHash: Swift.String?
   public var role: Swift.String?

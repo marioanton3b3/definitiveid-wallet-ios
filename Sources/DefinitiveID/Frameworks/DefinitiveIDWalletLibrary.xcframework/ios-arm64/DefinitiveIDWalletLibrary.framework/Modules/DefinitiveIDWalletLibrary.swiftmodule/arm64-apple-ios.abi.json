@@ -1610,88 +1610,6 @@
         "children": [
           {
             "kind": "Function",
-            "name": "base58CheckEncode",
-            "printedName": "base58CheckEncode(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[Swift.UInt8]",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "UInt8",
-                    "printedName": "Swift.UInt8",
-                    "usr": "s:s5UInt8V"
-                  }
-                ],
-                "usr": "s:Sa"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary6Base58O17base58CheckEncodeySSSays5UInt8VGFZ",
-            "mangledName": "$s25DefinitiveIDWalletLibrary6Base58O17base58CheckEncodeySSSays5UInt8VGFZ",
-            "moduleName": "DefinitiveIDWalletLibrary",
-            "static": true,
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
-            "name": "base58CheckDecode",
-            "printedName": "base58CheckDecode(_:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[Swift.UInt8]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[Swift.UInt8]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "UInt8",
-                        "printedName": "Swift.UInt8",
-                        "usr": "s:s5UInt8V"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary6Base58O17base58CheckDecodeySays5UInt8VGSgSSFZ",
-            "mangledName": "$s25DefinitiveIDWalletLibrary6Base58O17base58CheckDecodeySays5UInt8VGSgSSFZ",
-            "moduleName": "DefinitiveIDWalletLibrary",
-            "static": true,
-            "declAttributes": [
-              "AccessControl",
-              "RawDocComment"
-            ],
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Function",
             "name": "base58Encode",
             "printedName": "base58Encode(_:)",
             "children": [
@@ -6127,6 +6045,26 @@
             "usr": "s:7SwiftUI4ViewP",
             "mangledName": "$s7SwiftUI4ViewP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "OperatorDecl",
+        "name": ">>>",
+        "printedName": ">>>",
+        "declKind": "InfixOperator",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "Infix"
         ]
       },
       {
@@ -19475,6 +19413,13 @@
         "kind": "Import",
         "name": "CryptoKit",
         "printedName": "CryptoKit",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDWalletLibrary"
+      },
+      {
+        "kind": "Import",
+        "name": "BigInt",
+        "printedName": "BigInt",
         "declKind": "Import",
         "moduleName": "DefinitiveIDWalletLibrary"
       },
@@ -36640,78 +36585,71 @@
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
-      "kind": "IntegerLiteral",
-      "offset": 356,
-      "length": 1,
-      "value": "4"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "StringLiteral",
-      "offset": 399,
+      "offset": 293,
       "length": 60,
       "value": "\"123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 502,
+      "offset": 396,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "Array",
-      "offset": 2044,
+      "offset": 744,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 2117,
+      "offset": 817,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 2258,
+      "offset": 958,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 2342,
+      "offset": 1042,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 2367,
+      "offset": 1067,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 2414,
+      "offset": 1114,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 2954,
+      "offset": 1654,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
-      "offset": 3295,
+      "offset": 1995,
       "length": 1,
       "value": "0"
     },
@@ -38281,7 +38219,7 @@
       "kind": "StringLiteral",
       "offset": 236,
       "length": 7,
-      "value": "\"5.1.5\""
+      "value": "\"5.1.3\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
@@ -38405,427 +38343,427 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1414,
+      "offset": 1474,
       "length": 4,
       "value": "\"EC\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "BooleanLiteral",
-      "offset": 1457,
+      "offset": 1517,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1511,
+      "offset": 1571,
       "length": 10,
       "value": "\"Identity\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1559,
+      "offset": 1619,
       "length": 10,
       "value": "\"Identity\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1607,
+      "offset": 1667,
       "length": 17,
       "value": "\"Identity\/Issuer\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1658,
+      "offset": 1718,
       "length": 12,
       "value": "\"Credential\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1706,
+      "offset": 1766,
       "length": 29,
       "value": "\"Credential\/Revoke\/BySubject\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1773,
+      "offset": 1833,
       "length": 14,
       "value": "\"Presentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1822,
+      "offset": 1882,
       "length": 33,
       "value": "\"Presentation\/Register\/BySubject\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1893,
+      "offset": 1953,
       "length": 31,
       "value": "\"Presentation\/Revoke\/BySubject\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1954,
+      "offset": 2014,
       "length": 13,
       "value": "\"Public\/User\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 1996,
+      "offset": 2056,
       "length": 13,
       "value": "\"User\/MyUser\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2040,
+      "offset": 2100,
       "length": 13,
       "value": "\"User\/MyUser\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2092,
+      "offset": 2152,
       "length": 21,
       "value": "\"User\/MyUser\/Partial\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2143,
+      "offset": 2203,
       "length": 13,
       "value": "\"User\/MyUser\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2196,
+      "offset": 2256,
       "length": 29,
       "value": "\"Public\/User\/RestorePassword\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2259,
+      "offset": 2319,
       "length": 13,
       "value": "\"Application\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2311,
+      "offset": 2371,
       "length": 12,
       "value": "\"Credential\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2367,
+      "offset": 2427,
       "length": 27,
       "value": "\"Token\/MyAuthenticateToken\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2438,
+      "offset": 2498,
       "length": 27,
       "value": "\"Token\/MyAuthenticateToken\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2502,
+      "offset": 2562,
       "length": 16,
       "value": "\"SubjectWallets\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2551,
+      "offset": 2611,
       "length": 23,
       "value": "\"Identity\/getNextNonce\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2620,
+      "offset": 2680,
       "length": 14,
       "value": "\"Presentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2666,
+      "offset": 2726,
       "length": 46,
       "value": "\"Public\/CountriesProvincesAndCities\/Countries\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2744,
+      "offset": 2804,
       "length": 46,
       "value": "\"Public\/CountriesProvincesAndCities\/Provinces\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2819,
+      "offset": 2879,
       "length": 43,
       "value": "\"Public\/CountriesProvincesAndCities\/Cities\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2895,
+      "offset": 2955,
       "length": 26,
       "value": "\"Public\/User\/SendEmailOTP\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 2956,
+      "offset": 3016,
       "length": 21,
       "value": "\"User\/VerifyEmailOTP\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3008,
+      "offset": 3068,
       "length": 17,
       "value": "\"User\/SendSMSOTP\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3058,
+      "offset": 3118,
       "length": 19,
       "value": "\"User\/VerifySMSOTP\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3115,
+      "offset": 3175,
       "length": 23,
       "value": "\"User\/VerifyKYCStepOne\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3176,
+      "offset": 3236,
       "length": 23,
       "value": "\"User\/VerifyKYCStepTwo\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3228,
+      "offset": 3288,
       "length": 19,
       "value": "\"Public\/SAML\/login\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3288,
+      "offset": 3348,
       "length": 32,
       "value": "\"SubjectWallets\/X509Certificate\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3401,
+      "offset": 3461,
       "length": 40,
       "value": "\"https:\/\/www.w3.org\/2018\/credentials\/v1\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3509,
+      "offset": 3569,
       "length": 51,
       "value": "\"https:\/\/alastria.github.io\/identity\/credential\/v1\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3624,
+      "offset": 3684,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3699,
+      "offset": 3759,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3744,
+      "offset": 3804,
       "length": 4,
       "value": "\"vc\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3786,
+      "offset": 3846,
       "length": 19,
       "value": "\"credentialSubject\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3828,
+      "offset": 3888,
       "length": 6,
       "value": "\"type\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3871,
+      "offset": 3931,
       "length": 18,
       "value": "\"levelOfAssurance\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 3931,
+      "offset": 3991,
       "length": 24,
       "value": "\"VerifiablePresentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4006,
+      "offset": 4066,
       "length": 32,
       "value": "\"AlastriaVerifiablePresentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4102,
+      "offset": 4162,
       "length": 24,
       "value": "\"createAlastriaIdentity\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4168,
+      "offset": 4228,
       "length": 22,
       "value": "\"addSubjectCredential\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4234,
+      "offset": 4294,
       "length": 25,
       "value": "\"deleteSubjectCredential\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4302,
+      "offset": 4362,
       "length": 24,
       "value": "\"addSubjectPresentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4372,
+      "offset": 4432,
       "length": 27,
       "value": "\"updateSubjectPresentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4425,
+      "offset": 4485,
       "length": 8,
       "value": "\"addKey\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4465,
+      "offset": 4525,
       "length": 14,
       "value": "\"delegateCall\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4551,
+      "offset": 4611,
       "length": 11,
       "value": "\"publicKey\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4610,
+      "offset": 4670,
       "length": 22,
       "value": "\"addPublicKeyCallData\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4675,
+      "offset": 4735,
       "length": 23,
       "value": "\"subjectCredentialHash\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4740,
+      "offset": 4800,
       "length": 5,
       "value": "\"URI\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4790,
+      "offset": 4850,
       "length": 25,
       "value": "\"subjectPresentationHash\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4859,
+      "offset": 4919,
       "length": 5,
       "value": "\"URI\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4911,
+      "offset": 4971,
       "length": 8,
       "value": "\"status\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 4958,
+      "offset": 5018,
       "length": 14,
       "value": "\"_destination\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5005,
+      "offset": 5065,
       "length": 8,
       "value": "\"_value\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
-      "offset": 5045,
+      "offset": 5105,
       "length": 7,
       "value": "\"_name\""
     },
@@ -38846,84 +38784,70 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 1035,
-      "length": 14,
-      "value": "\"password RSA\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
-      "kind": "StringLiteral",
-      "offset": 1318,
-      "length": 28,
-      "value": "\"DATOS PRIVATE KEY GUARDADO\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
-      "kind": "StringLiteral",
-      "offset": 1457,
+      "offset": 1338,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 1745,
+      "offset": 1626,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 1829,
+      "offset": 1710,
       "length": 16,
       "value": "\"ERROR KEYCHAIN\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 1856,
+      "offset": 1737,
       "length": 16,
       "value": "\"ERROR KEYCHAIN\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 1907,
+      "offset": 1788,
       "length": 24,
       "value": "\"PRIVATE KEY RECUPERADA\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "IntegerLiteral",
-      "offset": 2311,
+      "offset": 2192,
       "length": 2,
       "value": "65"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 2422,
+      "offset": 2303,
       "length": 4,
       "value": "\"\n\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 2431,
+      "offset": 2312,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 2561,
+      "offset": 2442,
       "length": 35,
       "value": "\"-----BEGIN RSA PRIVATE KEY-----\n\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 2613,
+      "offset": 2494,
       "length": 33,
       "value": "\"\n-----END RSA PRIVATE KEY-----\""
     },
@@ -41175,6 +41099,895 @@
       "value": "\"DefinitiveIDWalletLibrary.Coordinator\""
     },
     {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "Array",
+      "offset": 511,
+      "length": 200,
+      "value": "[0x78a3, 0x1359, 0x4dca, 0x75eb, 0xd8ab, 0x4141, 0x0a4d, 0x0070, 0xe898, 0x7779, 0x4079, 0x8cc7, 0xfe73, 0x2b6f, 0x6cee, 0x5203]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "Array",
+      "offset": 736,
+      "length": 201,
+      "value": "[0xa0b0, 0x4a0e, 0x1b27, 0xc4ee, 0xe478, 0xad2f, 0x1806, 0x2f43, 0xd7a7, 0x3dfb, 0x0099, 0x2b4d, 0xdf0b, 0x4fc1, 0x2480, 0x2b83]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "Array",
+      "offset": 1016,
+      "length": 3,
+      "value": "[0]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1110,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1120,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1141,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1295,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1299,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1331,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1349,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1353,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1360,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1392,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1400,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1406,
+      "length": 6,
+      "value": "0x7fff"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1504,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1508,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1645,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1649,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1805,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1815,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1855,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1865,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1887,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1891,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1970,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1974,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2021,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2025,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2109,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2113,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2139,
+      "length": 2,
+      "value": "38"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2149,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2233,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2252,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2256,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2289,
+      "length": 5,
+      "value": "65535"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "FloatLiteral",
+      "offset": 2336,
+      "length": 7,
+      "value": "65536.0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2375,
+      "length": 5,
+      "value": "65536"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2402,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2410,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2414,
+      "length": 2,
+      "value": "37"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2422,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2460,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2479,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2483,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2516,
+      "length": 5,
+      "value": "65535"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "FloatLiteral",
+      "offset": 2563,
+      "length": 7,
+      "value": "65536.0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2602,
+      "length": 5,
+      "value": "65536"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2629,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2637,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2641,
+      "length": 2,
+      "value": "37"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2649,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2670,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2674,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2899,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2903,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2960,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2964,
+      "length": 3,
+      "value": "250"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3023,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3096,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3100,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3257,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3276,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3352,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3369,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3377,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3385,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3518,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3606,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3610,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3641,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3743,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3762,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3766,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3804,
+      "length": 5,
+      "value": "65535"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "FloatLiteral",
+      "offset": 3849,
+      "length": 7,
+      "value": "65536.0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3892,
+      "length": 5,
+      "value": "65536"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3919,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3934,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3938,
+      "length": 2,
+      "value": "37"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3946,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4081,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4103,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4107,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4363,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4367,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4487,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4491,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4509,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4516,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4521,
+      "length": 6,
+      "value": "0xffed"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4549,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4553,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4588,
+      "length": 6,
+      "value": "0xffff"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4603,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4609,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4615,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4638,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4647,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4652,
+      "length": 6,
+      "value": "0xffff"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4687,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4695,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4701,
+      "length": 6,
+      "value": "0x7fff"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4714,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4721,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4727,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4749,
+      "length": 2,
+      "value": "15"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4756,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4762,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4778,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4786,
+      "length": 2,
+      "value": "14"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4792,
+      "length": 6,
+      "value": "0xffff"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4832,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4866,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4870,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4889,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4909,
+      "length": 4,
+      "value": "0xff"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4939,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4943,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4962,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5089,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5099,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5138,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5148,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5237,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5243,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/User.swift",
       "kind": "StringLiteral",
       "offset": 3153,
@@ -41674,14 +42487,14 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationJWT.swift",
       "kind": "StringLiteral",
-      "offset": 754,
+      "offset": 755,
       "length": 10,
       "value": "\"@context\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationJWT.swift",
       "kind": "StringLiteral",
-      "offset": 754,
+      "offset": 755,
       "length": 10,
       "value": "\"@context\""
     },
@@ -41863,394 +42676,688 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 571,
+      "offset": 585,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 593,
+      "offset": 607,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 1077,
+      "offset": 1091,
       "length": 27,
       "value": "\"Please authorize with PIN\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 1308,
+      "offset": 1322,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 1698,
+      "offset": 1712,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 1817,
+      "offset": 1831,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 2139,
+      "offset": 2153,
       "length": 34,
       "value": "\"presentation.register.auth.error\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 2184,
+      "offset": 2198,
       "length": 34,
       "value": "\"Error registering a presentation\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "Array",
-      "offset": 2530,
+      "offset": 2544,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 2822,
+      "offset": 2836,
       "length": 52,
       "value": "\"Error accepting presentation: Credential not found\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 2999,
+      "offset": 3013,
       "length": 21,
       "value": "\"credential.notFound\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3031,
+      "offset": 3045,
       "length": 52,
       "value": "\"Error accepting presentation: Credential not found\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3376,
+      "offset": 3390,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3723,
+      "offset": 3737,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3861,
+      "offset": 3875,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3882,
+      "offset": 3896,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 4354,
+      "offset": 4368,
       "length": 45,
       "value": "\"Creating addSubjectPresentation transaction\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 4856,
+      "offset": 4870,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 5446,
+      "offset": 5460,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 5818,
+      "offset": 5832,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 6139,
+      "offset": 6153,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 6144,
+      "offset": 6158,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 6487,
+      "offset": 6501,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 6699,
+      "offset": 6713,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 6727,
+      "offset": 6741,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 6873,
+      "offset": 6887,
       "length": 21,
       "value": "\"tokens.time.expired\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 6924,
+      "offset": 6938,
       "length": 17,
       "value": "\"tokens.notFound\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7053,
+      "offset": 7067,
       "length": 48,
       "value": "\"CallbackUrl token expired (tokens.url.expired)\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 7702,
+      "offset": 7716,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7840,
+      "offset": 7854,
       "length": 28,
       "value": "\"subjectWallets.nonceTooLow\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7911,
+      "offset": 7925,
       "length": 27,
       "value": "\"Nonce too low, updating..\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 8119,
+      "offset": 8133,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 8401,
+      "offset": 8415,
       "length": 26,
       "value": "\"serviceProvider.notFound\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 8438,
+      "offset": 8452,
       "length": 59,
       "value": "\"Error in presentation request: Service provider not found\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 8531,
+      "offset": 8545,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 8716,
+      "offset": 8730,
       "length": 43,
       "value": "\"Creating JWT from presentation request...\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "Array",
-      "offset": 8832,
+      "offset": 8846,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 8879,
+      "offset": 8893,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 9009,
+      "offset": 9023,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "Array",
-      "offset": 9424,
+      "offset": 9438,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 9467,
+      "offset": 9481,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 9495,
+      "offset": 9509,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 9774,
+      "offset": 9788,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 9822,
+      "offset": 9836,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 9969,
+      "offset": 9983,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 10013,
+      "offset": 10027,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 10203,
+      "offset": 10214,
       "length": 16,
       "value": "\"Signing JWT...\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 11369,
+      "offset": 11948,
       "length": 25,
       "value": "\"JWT signed successfully\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 11464,
+      "offset": 12043,
       "length": 35,
       "value": "\"Error generating presentation JWT\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 11550,
+      "offset": 12129,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 11661,
+      "offset": 12240,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 11671,
+      "offset": 12250,
       "length": 7,
       "value": "1048576"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 11842,
+      "offset": 12421,
       "length": 3,
       "value": "\"\/\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 11853,
+      "offset": 12432,
       "length": 3,
       "value": "\"_\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 12208,
+      "offset": 12872,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 12223,
+      "offset": 12927,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 12993,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 13008,
       "length": 3,
       "value": "\"\/\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 13022,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "Array",
+      "offset": 13180,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "Array",
+      "offset": 13299,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "Array",
+      "offset": 13366,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13653,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13662,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13669,
+      "length": 2,
+      "value": "-1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 13877,
+      "length": 9,
+      "value": "\"address\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14076,
+      "length": 19,
+      "value": "\"Address not found\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14123,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 14283,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14313,
+      "length": 32,
+      "value": "\"Max seed 32 length exceeded 1 \""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14463,
+      "length": 20,
+      "value": "\"error.length.seeds\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14494,
+      "length": 26,
+      "value": "\"Max seed length exceeded\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 14596,
+      "length": 2,
+      "value": "64"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14622,
+      "length": 30,
+      "value": "\"Max seed 64 length exceeded \""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14766,
+      "length": 20,
+      "value": "\"error.length.seeds\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14797,
+      "length": 26,
+      "value": "\"Max seed length exceeded\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 14955,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 14999,
+      "length": 20,
+      "value": "\"Can not get bytes \""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 15133,
+      "length": 25,
+      "value": "\"error.hash.gettingBytes\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 15169,
+      "length": 29,
+      "value": "\"Can not get btyes from hash\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 15276,
+      "length": 47,
+      "value": "\"Invalid seeds, address must fall of the curve\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 15412,
+      "length": 21,
+      "value": "\"error.invalid.seeds\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "StringLiteral",
+      "offset": 15444,
+      "length": 48,
+      "value": "\"Invalid seeds, address must fall off the curve\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "Array",
+      "offset": 15623,
+      "length": 3,
+      "value": "[1]"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 15692,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 15965,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16007,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16051,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16135,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16167,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16501,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16542,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16660,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16666,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16722,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16830,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16851,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Presentation\/RegisterPresentationUseCase.swift",
+      "kind": "IntegerLiteral",
+      "offset": 16925,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Identity\/Remote\/SubjectWallet509Request.swift",
@@ -43570,73 +44677,143 @@
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 3859,
+      "length": 25,
+      "value": "\"publickey uncompressed2\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3899,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 3937,
+      "length": 2,
+      "value": "65"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "Array",
-      "offset": 4200,
+      "offset": 4304,
       "length": 102,
       "value": "[0x30, 0x77, 0x02, 0x01, 0x01, 0x04, 0x20]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "Array",
-      "offset": 4376,
+      "offset": 4480,
       "length": 189,
       "value": "[0xA0, 0x0A, 0x06, 0x08, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x03, 0x01, 0x07, 0xA1, 0x44, 0x03, 0x42]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "Array",
-      "offset": 4928,
+      "offset": 5032,
       "length": 486,
       "value": "[0x30, 0x59, 0x30, 0x13, 0x06, 0x07, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x02, 0x01, 0x06, 0x08, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x03, 0x01, 0x07, 0x03, 0x42, 0x00]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "IntegerLiteral",
-      "offset": 5751,
+      "offset": 5855,
       "length": 2,
       "value": "25"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "IntegerLiteral",
-      "offset": 6055,
+      "offset": 6159,
       "length": 2,
       "value": "64"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 6109,
+      "offset": 6213,
       "length": 4,
       "value": "\"\n\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 6130,
+      "offset": 6234,
       "length": 34,
       "value": "\"-----BEGIN EC PRIVATE KEY-----\n\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "StringLiteral",
-      "offset": 6181,
+      "offset": 6285,
       "length": 32,
       "value": "\"\n-----END EC PRIVATE KEY-----\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "IntegerLiteral",
-      "offset": 6402,
+      "offset": 6506,
       "length": 4,
       "value": "0x00"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
       "kind": "IntegerLiteral",
-      "offset": 6446,
+      "offset": 6550,
       "length": 1,
       "value": "2"
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 6685,
+      "length": 10,
+      "value": "\"-private\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 6776,
+      "length": 9,
+      "value": "\"-public\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 6912,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 6918,
+      "length": 10,
+      "value": "\"-private\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 7075,
+      "length": 2,
+      "value": "\"\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "StringLiteral",
+      "offset": 7081,
+      "length": 9,
+      "value": "\"-public\""
+    },
+    {
+      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/GenericKeystore.swift",
+      "kind": "Array",
+      "offset": 7127,
+      "length": 6,
+      "value": "[0x00]"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/User\/DeleteUserUseCase.swift",
@@ -44012,36 +45189,36 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/CSR\/CSRManager.swift",
       "kind": "StringLiteral",
-      "offset": 5596,
+      "offset": 5602,
       "length": 91,
       "value": "\"Error creating keys occured: \""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/CSR\/CSRManager.swift",
       "kind": "StringLiteral",
-      "offset": 5664,
+      "offset": 5670,
       "length": 1,
       "value": "\", keys weren't created\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/CSR\/CSRManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 5988,
+      "offset": 6009,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/CSR\/CSRManager.swift",
       "kind": "StringLiteral",
-      "offset": 6161,
+      "offset": 6188,
       "length": 58,
       "value": "\"Error getting publicKey fron keychain occured: \""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/CSR\/CSRManager.swift",
       "kind": "StringLiteral",
-      "offset": 6218,
-      "length": 2,
+      "offset": 6245,
+      "length": 17,
       "value": "\"\""
     },
     {
@@ -44726,35 +45903,35 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/User\/GetUserUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7031,
+      "offset": 7140,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/User\/GetUserUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7153,
+      "offset": 7262,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/User\/GetUserUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7277,
+      "offset": 7386,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/User\/GetUserUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7405,
+      "offset": 7514,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/User\/GetUserUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 7509,
+      "offset": 7618,
       "length": 2,
       "value": "\"\""
     },
@@ -45286,49 +46463,42 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
       "kind": "BooleanLiteral",
-      "offset": 2834,
+      "offset": 2830,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
-      "kind": "StringLiteral",
-      "offset": 3165,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 3196,
+      "offset": 3259,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
       "kind": "IntegerLiteral",
-      "offset": 3209,
+      "offset": 3272,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3225,
+      "offset": 3288,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3360,
+      "offset": 3423,
       "length": 49,
       "value": "\"New identity has been generated \""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Domain\/Identity\/CreateIdentityUseCase.swift",
       "kind": "StringLiteral",
-      "offset": 3408,
+      "offset": 3471,
       "length": 2,
       "value": "\"\""
     },
