@@ -1,7 +1,6 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 5.9.2 (swiftlang-5.9.2.2.56 clang-1500.1.0.2.5)
-// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -module-name DefinitiveIDWalletLibrary
-// swift-module-flags-ignorable: -enable-bare-slash-regex
+// swift-compiler-version: Apple Swift version 5.10 (swiftlang-5.10.0.13 clang-1500.3.9.4)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name DefinitiveIDWalletLibrary
 import Alamofire
 import BigInt
 import CommonCrypto
@@ -670,11 +669,11 @@ extension Alamofire.DataRequest {
   public func responseString(encoding: Swift.String.Encoding? = nil) -> Alamofire.AFDataResponse<Swift.String>
 }
 extension Alamofire.DownloadRequest {
-  public func response() -> Alamofire.AFDownloadResponse<Foundation.URL?>
-  public func response<T>(responseSerializer: T) -> Alamofire.AFDownloadResponse<T.SerializedObject> where T : Alamofire.DownloadResponseSerializerProtocol
-  public func responseData() -> Alamofire.AFDownloadResponse<Foundation.Data>
-  public func responseJSON(options: Foundation.JSONSerialization.ReadingOptions = .allowFragments) -> Alamofire.AFDownloadResponse<Any>
-  public func responseString(encoding: Swift.String.Encoding? = nil) -> Alamofire.AFDownloadResponse<Swift.String>
+  final public func response() -> Alamofire.AFDownloadResponse<Foundation.URL?>
+  final public func response<T>(responseSerializer: T) -> Alamofire.AFDownloadResponse<T.SerializedObject> where T : Alamofire.DownloadResponseSerializerProtocol
+  final public func responseData() -> Alamofire.AFDownloadResponse<Foundation.Data>
+  final public func responseJSON(options: Foundation.JSONSerialization.ReadingOptions = .allowFragments) -> Alamofire.AFDownloadResponse<Any>
+  final public func responseString(encoding: Swift.String.Encoding? = nil) -> Alamofire.AFDownloadResponse<Swift.String>
 }
 public struct ErrorResponse : Swift.Codable {
   public let productSpecificErrorMessage: Swift.String?
