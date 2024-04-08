@@ -21,9 +21,9 @@ let package = Package(
         .package(url: "https://github.com/ZipArchive/ZipArchive.git",
                  .exactItem("2.4.3")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
-                 .exactItem("5.6.4")),
+                 .exactItem("5.9.1")),
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
-                 .upToNextMajor(from: "0.14.1")),
+                 .upToNextMajor(from: "0.15.0")),
         /*.package(url: "https://github.com/jackiehu/SwiftLog.git",
                  .upToNextMajor(from: "0.8.0")),*/
         .package(url: "https://github.com/1024jp/GzipSwift.git",
