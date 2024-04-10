@@ -69,6 +69,16 @@ public enum Base58 {
   public static func base58Encode(_ bytes: [Swift.UInt8]) -> Swift.String
   public static func base58Decode(_ input: Swift.String) -> [Swift.UInt8]?
 }
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class DocumentCaptureViewController : UIKit.UIViewController {
+  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any], documents: [Swift.String])
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
+  @objc deinit
+}
+extension DefinitiveIDWalletLibrary.DocumentCaptureViewController : VDDocumentCapture.VDDocumentCaptureProtocol {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDDocumentCapture.VDCaptureType, andDocument document: [VDDocumentCapture.VDDocument]!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentAllFinished(_ processFinished: Swift.Bool)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDDocumentCapture.VDCaptureType)
+}
 public struct Country : Swift.Decodable {
   public let name: Swift.String
   public let code: Swift.String
@@ -94,47 +104,6 @@ extension Alamofire.DataResponse : Swift.CustomStringConvertible, Swift.CustomDe
   public var debugDescription: Swift.String {
     get
   }
-}
-public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
-  public typealias UIViewControllerType = DefinitiveIDWalletLibrary.DocumentCaptureViewController
-  @SwiftUI.Binding @_projectedValueProperty($frontPhoto) public var frontPhoto: Foundation.Data {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $frontPhoto: SwiftUI.Binding<Foundation.Data> {
-    get
-  }
-  @SwiftUI.Binding @_projectedValueProperty($backPhoto) public var backPhoto: Foundation.Data {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $backPhoto: SwiftUI.Binding<Foundation.Data> {
-    get
-  }
-  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
-    get
-  }
-  public init(frontPhoto: SwiftUI.Binding<Foundation.Data>, backPhoto: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUI.Binding<Swift.Bool>)
-  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context)
-  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.DocumentCaptureViewController
-  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Coordinator
-  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
-    @objc deinit
-  }
-  public typealias Body = Swift.Never
 }
 public struct SendSMSOTPData {
   public let encodedTelephone: Swift.String
@@ -285,6 +254,47 @@ public protocol LogHandler {
   subscript(metadataKey _: Swift.String) -> Logging.Logger.Metadata.Value? { get set }
   var metadata: Logging.Logger.Metadata { get set }
   var logLevel: Logging.Logger.Level { get set }
+}
+public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
+  public typealias UIViewControllerType = DefinitiveIDWalletLibrary.DocumentCaptureViewController
+  @SwiftUI.Binding @_projectedValueProperty($frontPhoto) public var frontPhoto: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $frontPhoto: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($backPhoto) public var backPhoto: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $backPhoto: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
+    get
+  }
+  public init(frontPhoto: SwiftUI.Binding<Foundation.Data>, backPhoto: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUI.Binding<Swift.Bool>)
+  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context)
+  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.DocumentCaptureViewController
+  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Coordinator
+  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
+    @objc deinit
+  }
+  public typealias Body = Swift.Never
 }
 @_hasMissingDesignatedInitializers public class PresentationTransactionManager {
   @objc deinit
@@ -651,16 +661,6 @@ public class DefinitiveIDController {
   public func loginSAML(firebaseToken: Swift.String) throws
   @objc deinit
 }
-@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class DocumentCaptureViewController : UIKit.UIViewController {
-  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any], documents: [Swift.String])
-  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
-  @objc deinit
-}
-extension DefinitiveIDWalletLibrary.DocumentCaptureViewController : VDDocumentCapture.VDDocumentCaptureProtocol {
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDDocumentCapture.VDCaptureType, andDocument document: [VDDocumentCapture.VDDocument]!)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentAllFinished(_ processFinished: Swift.Bool)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDDocumentCapture.VDCaptureType)
-}
 extension Alamofire.DataRequest {
   public func response() -> Alamofire.AFDataResponse<Foundation.Data?>
   public func response<T>(responseSerializer: T) -> Alamofire.AFDataResponse<T.SerializedObject> where T : Alamofire.DataResponseSerializerProtocol
@@ -669,11 +669,11 @@ extension Alamofire.DataRequest {
   public func responseString(encoding: Swift.String.Encoding? = nil) -> Alamofire.AFDataResponse<Swift.String>
 }
 extension Alamofire.DownloadRequest {
-  final public func response() -> Alamofire.AFDownloadResponse<Foundation.URL?>
-  final public func response<T>(responseSerializer: T) -> Alamofire.AFDownloadResponse<T.SerializedObject> where T : Alamofire.DownloadResponseSerializerProtocol
-  final public func responseData() -> Alamofire.AFDownloadResponse<Foundation.Data>
-  final public func responseJSON(options: Foundation.JSONSerialization.ReadingOptions = .allowFragments) -> Alamofire.AFDownloadResponse<Any>
-  final public func responseString(encoding: Swift.String.Encoding? = nil) -> Alamofire.AFDownloadResponse<Swift.String>
+  public func response() -> Alamofire.AFDownloadResponse<Foundation.URL?>
+  public func response<T>(responseSerializer: T) -> Alamofire.AFDownloadResponse<T.SerializedObject> where T : Alamofire.DownloadResponseSerializerProtocol
+  public func responseData() -> Alamofire.AFDownloadResponse<Foundation.Data>
+  public func responseJSON(options: Foundation.JSONSerialization.ReadingOptions = .allowFragments) -> Alamofire.AFDownloadResponse<Any>
+  public func responseString(encoding: Swift.String.Encoding? = nil) -> Alamofire.AFDownloadResponse<Swift.String>
 }
 public struct ErrorResponse : Swift.Codable {
   public let productSpecificErrorMessage: Swift.String?
