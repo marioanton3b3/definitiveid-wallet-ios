@@ -11,6 +11,11 @@ let package = Package(
             name: "DefinitiveID",
             targets: [
                 "DefinitiveID",
+            ]
+        ),
+        .library(
+            name: "DefinitiveIDCapture",
+            targets: [
                 "DefinitiveIDCapture"
             ]
         ),
