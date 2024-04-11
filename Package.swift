@@ -9,7 +9,10 @@ let package = Package(
     products: [
         .library(
             name: "DefinitiveID",
-            targets: ["DefinitiveID"]),
+            targets: [
+                "DefinitiveID",
+                "DefinitiveIDCapture"
+            ]),
     ],
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
@@ -25,13 +28,13 @@ let package = Package(
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .upToNextMajor(from: "0.15.0")),
         /*.package(url: "https://github.com/jackiehu/SwiftLog.git",
-                 .upToNextMajor(from: "0.8.0")),*/
+         .upToNextMajor(from: "0.8.0")),*/
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  .upToNextMajor(from: "6.0.1")),
         /*.package(url: "https://github.com/groue/GRDB.swift.git",
-                 .upToNextMajor(from: "5.26.1")),*/
+         .upToNextMajor(from: "5.26.1")),*/
         /*.package(url: "https://github.com/dagronf/QRCode.git",
-                 .upToNextMajor(from: "17.0.0"))*/
+         .upToNextMajor(from: "17.0.0"))*/
     ],
     targets: [
         .binaryTarget(
@@ -51,6 +54,15 @@ let package = Package(
                 .product(name: "Gzip", package: "GzipSwift"),
                 //.product(name: "GRDB", package: "GRDB.swift"),
                 //.product(name: "QRCode", package: "QRCode")
+            ]
+        ),
+        .binaryTarget(
+            name: "DefinitiveIDCaptureLibrary",
+            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
+        .target(
+            name: "DefinitiveIDCapture",
+            dependencies: [
+                "DefinitiveIDCaptureLibrary"
             ]
         )
     ]

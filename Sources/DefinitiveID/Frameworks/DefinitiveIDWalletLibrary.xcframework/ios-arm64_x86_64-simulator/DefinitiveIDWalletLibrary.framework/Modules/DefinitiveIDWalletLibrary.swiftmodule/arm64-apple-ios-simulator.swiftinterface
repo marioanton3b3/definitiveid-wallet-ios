@@ -22,11 +22,8 @@ import SQLite
 import Security
 import Swift
 import SwiftJWT
-import SwiftUI
 import UIKit
 import UniformTypeIdentifiers
-import VDDocumentCapture
-import VDPhotoSelfieCapture
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
@@ -54,16 +51,6 @@ public enum PresentationStatus : Swift.String {
   public var rawValue: Swift.String {
     get
   }
-}
-@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class PhotoSelfieCaptureViewController : UIKit.UIViewController {
-  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any])
-  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
-  @objc deinit
-}
-extension DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewController : VDPhotoSelfieCaptureProtocol {
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(withLiveDetection photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(_ photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieAllFinished(_ processFinished: Swift.Bool)
 }
 public enum Base58 {
   public static func base58Encode(_ bytes: [Swift.UInt8]) -> Swift.String
@@ -94,47 +81,6 @@ extension Alamofire.DataResponse : Swift.CustomStringConvertible, Swift.CustomDe
   public var debugDescription: Swift.String {
     get
   }
-}
-public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
-  public typealias UIViewControllerType = DefinitiveIDWalletLibrary.DocumentCaptureViewController
-  @SwiftUI.Binding @_projectedValueProperty($frontPhoto) public var frontPhoto: Foundation.Data {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $frontPhoto: SwiftUI.Binding<Foundation.Data> {
-    get
-  }
-  @SwiftUI.Binding @_projectedValueProperty($backPhoto) public var backPhoto: Foundation.Data {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $backPhoto: SwiftUI.Binding<Foundation.Data> {
-    get
-  }
-  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
-    get
-  }
-  public init(frontPhoto: SwiftUI.Binding<Foundation.Data>, backPhoto: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUI.Binding<Swift.Bool>)
-  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context)
-  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.DocumentCaptureViewController
-  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Coordinator
-  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
-    @objc deinit
-  }
-  public typealias Body = Swift.Never
 }
 public struct SendSMSOTPData {
   public let encodedTelephone: Swift.String
@@ -508,37 +454,6 @@ public struct ExceptionList {
   public static let AUTHORIZATION_TOO_MANY_REQUEST: (code: Swift.String, description: Swift.String)
   public static let AUTH_MINIMUM_TIME_BETWEEN_RETRIES: (code: Swift.String, description: Swift.String)
 }
-public struct PhotoSelfieCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
-  public typealias UIViewControllerType = DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewController
-  @SwiftUI.Binding @_projectedValueProperty($photoSelfie) public var photoSelfie: Foundation.Data {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $photoSelfie: SwiftUI.Binding<Foundation.Data> {
-    get
-  }
-  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
-    get
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating set
-    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
-    nonmutating _modify
-  }
-  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
-    get
-  }
-  public init(photoSelfie: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], isFinished: SwiftUI.Binding<Swift.Bool>)
-  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.Context)
-  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewController
-  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.Coordinator
-  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
-    @objc deinit
-  }
-  public typealias Body = Swift.Never
-}
 public struct KdfParamsV3 : Swift.Decodable, Swift.Encodable {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
@@ -650,16 +565,6 @@ public class DefinitiveIDController {
   public func verifyKYCStepTwo(facePhotoSelfie: [Swift.UInt8], token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func loginSAML(firebaseToken: Swift.String) throws
   @objc deinit
-}
-@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class DocumentCaptureViewController : UIKit.UIViewController {
-  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any], documents: [Swift.String])
-  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
-  @objc deinit
-}
-extension DefinitiveIDWalletLibrary.DocumentCaptureViewController : VDDocumentCaptureProtocol {
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDCaptureType, andDocument document: [VDDocument]!)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentAllFinished(_ processFinished: Swift.Bool)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDCaptureType)
 }
 extension Alamofire.DataRequest {
   public func response() -> Alamofire.AFDataResponse<Foundation.Data?>

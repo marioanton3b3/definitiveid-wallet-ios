@@ -1,0 +1,11 @@
+framework module DefinitiveIDCaptureLibrary {
+  umbrella header "DefinitiveIDCaptureLibrary.h"
+  export *
+
+  module * { export * }
+}
+
+module DefinitiveIDCaptureLibrary.Swift {
+  header "DefinitiveIDCaptureLibrary-Swift.h"
+  requires objc
+}
