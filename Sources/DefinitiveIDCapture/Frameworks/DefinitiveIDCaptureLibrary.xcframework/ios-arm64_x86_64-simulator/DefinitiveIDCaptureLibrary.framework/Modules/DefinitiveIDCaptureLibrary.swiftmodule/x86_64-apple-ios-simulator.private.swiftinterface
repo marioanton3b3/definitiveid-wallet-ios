@@ -16,10 +16,10 @@ import _SwiftConcurrencyShims
   @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
   @objc deinit
 }
-extension DefinitiveIDCaptureLibrary.DocumentCaptureViewController : VDDocumentCapture.VDDocumentCaptureProtocol {
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDDocumentCapture.VDCaptureType, andDocument document: [VDDocumentCapture.VDDocument]!)
+extension DefinitiveIDCaptureLibrary.DocumentCaptureViewController : VDDocumentCaptureProtocol {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDCaptureType, andDocument document: [VDDocument]!)
   @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentAllFinished(_ processFinished: Swift.Bool)
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDDocumentCapture.VDCaptureType)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDCaptureType)
 }
 public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
   public typealias UIViewControllerType = DefinitiveIDCaptureLibrary.DocumentCaptureViewController
@@ -102,7 +102,7 @@ public class DefinitiveIDCaptureLibrary {
   @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
   @objc deinit
 }
-extension DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController : VDPhotoSelfieCapture.VDPhotoSelfieCaptureProtocol {
+extension DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController : VDPhotoSelfieCaptureProtocol {
   @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(withLiveDetection photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
   @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(_ photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
   @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieAllFinished(_ processFinished: Swift.Bool)

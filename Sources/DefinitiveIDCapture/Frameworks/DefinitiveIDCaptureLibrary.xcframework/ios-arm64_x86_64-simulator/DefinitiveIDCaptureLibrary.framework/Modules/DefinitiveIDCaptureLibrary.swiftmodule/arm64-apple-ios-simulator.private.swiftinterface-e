@@ -1,0 +1,109 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 5.10 (swiftlang-5.10.0.13 clang-1500.3.9.4)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name DefinitiveIDCaptureLibrary
+@_exported import DefinitiveIDCaptureLibrary
+import Foundation
+import Swift
+import SwiftUI
+import UIKit
+import VDDocumentCapture
+import VDPhotoSelfieCapture
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class DocumentCaptureViewController : UIKit.UIViewController {
+  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any], documents: [Swift.String])
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
+  @objc deinit
+}
+extension DefinitiveIDCaptureLibrary.DocumentCaptureViewController : VDDocumentCapture.VDDocumentCaptureProtocol {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentCaptured(_ imageData: Foundation.Data!, with captureType: VDDocumentCapture.VDCaptureType, andDocument document: [VDDocumentCapture.VDDocument]!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdDocumentAllFinished(_ processFinished: Swift.Bool)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdTimeWithoutPhotoTaken(_ seconds: Swift.Int32, with capture: VDDocumentCapture.VDCaptureType)
+}
+public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
+  public typealias UIViewControllerType = DefinitiveIDCaptureLibrary.DocumentCaptureViewController
+  @SwiftUI.Binding @_projectedValueProperty($frontPhoto) public var frontPhoto: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $frontPhoto: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($backPhoto) public var backPhoto: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $backPhoto: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
+    get
+  }
+  public init(frontPhoto: SwiftUI.Binding<Foundation.Data>, backPhoto: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUI.Binding<Swift.Bool>)
+  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.Context)
+  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.Context) -> DefinitiveIDCaptureLibrary.DocumentCaptureViewController
+  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.Coordinator
+  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
+    @objc deinit
+  }
+  public typealias Body = Swift.Never
+}
+public struct PhotoSelfieCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
+  public typealias UIViewControllerType = DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController
+  @SwiftUI.Binding @_projectedValueProperty($photoSelfie) public var photoSelfie: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $photoSelfie: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $isFinished: SwiftUI.Binding<Swift.Bool> {
+    get
+  }
+  public init(photoSelfie: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], isFinished: SwiftUI.Binding<Swift.Bool>)
+  @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.Context)
+  @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.Context) -> DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController
+  @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.Coordinator
+  @objc @_hasMissingDesignatedInitializers public class Coordinator : ObjectiveC.NSObject {
+    @objc deinit
+  }
+  public typealias Body = Swift.Never
+}
+public class DefinitiveIDCaptureLibrary {
+  public init()
+  @objc deinit
+}
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor(unsafe) public class PhotoSelfieCaptureViewController : UIKit.UIViewController {
+  @_Concurrency.MainActor(unsafe) public init(configuration: [Swift.String : Any])
+  @_Concurrency.MainActor(unsafe) @objc override dynamic public func viewDidAppear(_ animated: Swift.Bool)
+  @objc deinit
+}
+extension DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController : VDPhotoSelfieCaptureProtocol {
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(withLiveDetection photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(_ photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieAllFinished(_ processFinished: Swift.Bool)
+}

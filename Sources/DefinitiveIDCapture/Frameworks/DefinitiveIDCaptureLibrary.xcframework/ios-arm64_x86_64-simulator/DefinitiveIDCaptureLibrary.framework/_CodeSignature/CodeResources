@@ -6,7 +6,7 @@
 	<dict>
 		<key>Frameworks/ImageProcessing.framework/ImageProcessing</key>
 		<data>
-		m0hqE3b62KdLcxn5txUIMzxv+C0=
+		iiBqkiAxhuLpbUc8i4VJxuF/Vkk=
 		</data>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Frameworks/ImageProcessing.framework/_CodeSignature/CodeResources</key>
 		<data>
-		RzNokJnOWlhtB5nKGGNH8HuHrPI=
+		8yqNplKBuJ8YpgKnN3OJLC7epPw=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/DocumentImageViewController.nib</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/VDDocumentCapture</key>
 		<data>
-		+TxaIEOlcsWPZAKzIaGxEYSiWs0=
+		ZX2l02wP483e4GhCroYSXpOel80=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
-		Yn1nZtk8nB4wyW7Qm/cZpmxk7+8=
+		CiJWwl1UuuN6gH/kf9E22rAPf/s=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/circle.png</key>
 		<data>
@@ -3282,7 +3282,7 @@
 		</data>
 		<key>Frameworks/VDLibrary.framework/VDLibrary</key>
 		<data>
-		3yhvnjmL8eyccXZ1gqFhWCw7NZI=
+		XicS72oVwwqU2Cl79Ai3JOqF5EA=
 		</data>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
 		<data>
@@ -3310,7 +3310,7 @@
 		</data>
 		<key>Frameworks/VDLibrary.framework/_CodeSignature/CodeResources</key>
 		<data>
-		MirKjc2VPOmwve4CQh+mFEHDQ7M=
+		Z8vVbe0HpaBA30FXjRaSMtC6N0A=
 		</data>
 		<key>Frameworks/VDLibrary.framework/es_PE_IDCard_2013-obverse-tm.jpg</key>
 		<data>
@@ -3366,11 +3366,11 @@
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/VDPhotoSelfieCapture</key>
 		<data>
-		3bweGTma7rwTVO3AcjFxPc5wifA=
+		rNhRR5ygi7JK7u3rV8dR2+fSKrg=
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
-		TIjumM9yjxRUa3SvzPXrA2AqrAc=
+		r//XXkcXvx85LmQM6vASFbqcymM=
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/arrow_0.png</key>
 		<data>
@@ -3563,7 +3563,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			mvJMh1AtAzyXHB/ps9UCxeMCOxzf6n+coZ7J2Qy5eFo=
+			GDjZ0zmUudZvO8a7K6O9syfEtE4PxdO8JJr6Twb2FtE=
 			</data>
 		</dict>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
@@ -3577,7 +3577,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hVe/ST4Tr4fo/az4TX0h2i3v92ds8tbvC2PgejdOGKM=
+			XiMQ9p0qyHzeweAIgp+g9oJ15SnVrnGztprYvAa3gdA=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/DocumentImageViewController.nib</key>
@@ -3661,14 +3661,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			D36b/kik/iyGkRg3X2CmUm+x3uZGTk+lGRAgBoxQjuk=
+			zQOzKE1W2QSI1efo16ifTXFGuZa3Rk/YzC/YJMMuhT4=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YkQfP/1E9BY+eAg5EADbLJKC7qrI6wuRd9jIlVcI6XY=
+			7/9fA9nib9PwbrffwTC3wIjtB2JX9F0hezLVTPfF7gw=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/circle.png</key>
@@ -9296,7 +9296,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			bdAAlzcKZFltuH0fbEuORmJ4++clQG2JMUmkjMzrYzw=
+			qZtOZ97yLD2HWCcFQp65mZqOZy4Lt4FloAD8PZTPioA=
 			</data>
 		</dict>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
@@ -9345,7 +9345,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			8C0Q7aWNJA+IacdU7TmTXxv/dM5mT5hEIYdIRRtjQ98=
+			M1S41EQHGIRn7wODYnD/3fiMOy7CgDta88rcJRgppeo=
 			</data>
 		</dict>
 		<key>Frameworks/VDLibrary.framework/es_PE_IDCard_2013-obverse-tm.jpg</key>
@@ -9443,14 +9443,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Gg2LOaIm6aZez52YU2VadBJnW8PW8M5Ef8JGOSHBthI=
+			Nsh41ohgWKf+ZcUdYEe3vQNXIiexo5giM0yUlRmzFlQ=
 			</data>
 		</dict>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ecDY0Q6ETO8YTNsr/BsEeKPn0EFP4LgpeXyvxY0kPLk=
+			zDy2fzjtG3OEPFMt79pr5caHsxxdGkRIFWPCvrRY5Zw=
 			</data>
 		</dict>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/arrow_0.png</key>
