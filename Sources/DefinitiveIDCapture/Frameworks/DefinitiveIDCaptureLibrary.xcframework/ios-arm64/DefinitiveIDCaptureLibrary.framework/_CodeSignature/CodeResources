@@ -6,7 +6,7 @@
 	<dict>
 		<key>Frameworks/ImageProcessing.framework/ImageProcessing</key>
 		<data>
-		8d8RsJcfDxGAWxPkBV6dZTt3n3Q=
+		A3swIseurLSqAe7umtbsQT9fww8=
 		</data>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/VDDocumentCapture</key>
 		<data>
-		BnhQvATBwC1PnzRBtTaO99NOETM=
+		pdKQu8Gc2vyHvOEttGWIAxvaMuI=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3282,7 +3282,7 @@
 		</data>
 		<key>Frameworks/VDLibrary.framework/VDLibrary</key>
 		<data>
-		8iXNlkmFFnGNg1y6aqZuDVR64G0=
+		QlejRq2EtdJpxX1HqMzVtKoa4Uo=
 		</data>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
 		<data>
@@ -3366,7 +3366,7 @@
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/VDPhotoSelfieCapture</key>
 		<data>
-		cqfO28I13ykbr88nFxyeGgDChLE=
+		AZZuDROC0Y4qG9GOtjDfT6m0Uvg=
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3543,7 +3543,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			HA8m8qYXeVx/diDDExbXb5/MhCUtyUZHSkbdHALe/Tk=
+			0StwcZeAtQjNR6696MgISWn1piAPFcKKklTNmbv9p8c=
 			</data>
 		</dict>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
@@ -3641,7 +3641,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			DsvdM2XHU6Fuc4/ViX/lhj5nVR/9er7lVfphK+9W0Hw=
+			GqSEEv44phB4ueiQqBwvuXNaQNdJctc/C3STfgzmbBQ=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
@@ -9276,7 +9276,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			QhTSd1+EG5op7h4lJ2tnIfYFxlLX9JJZoYX0IxZhSww=
+			leXmabho4DSnlmO0wBp571nBr5ktsl/B97Usb4N4vlg=
 			</data>
 		</dict>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
@@ -9423,7 +9423,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			N+/XE4WkR3eSs2m3jidKakQ0HOAyT6yprVdMCbNTnpc=
+			d+5x92eRDW0l1RfpgbsJhnkUK08HOi9S4sPibR2Ka6M=
 			</data>
 		</dict>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
