@@ -12,7 +12,8 @@ let package = Package(
             targets: [
                 "DefinitiveID",
                 "DefinitiveIDCapture"
-            ]),
+            ]
+        ),
     ],
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
@@ -39,7 +40,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
-            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
+            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"
+        ),
         .target(
             name: "DefinitiveID",
             dependencies: [
@@ -58,7 +60,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "DefinitiveIDCaptureLibrary",
-            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
+            path: "Sources/DefinitiveIDCapture/Frameworks/DefinitiveIDCaptureLibrary.xcframework"
+        ),
         .target(
             name: "DefinitiveIDCapture",
             dependencies: [
