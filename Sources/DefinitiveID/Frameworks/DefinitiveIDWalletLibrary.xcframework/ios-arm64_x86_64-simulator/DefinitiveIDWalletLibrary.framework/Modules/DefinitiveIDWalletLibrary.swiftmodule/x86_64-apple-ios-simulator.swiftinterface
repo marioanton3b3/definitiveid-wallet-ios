@@ -5,6 +5,7 @@ import Alamofire
 import BigInt
 import CommonCrypto
 import Compression
+import CoreData
 import CoreGraphics
 import CoreImage
 import CryptoKit
@@ -12,13 +13,13 @@ import CryptoSwift
 import CryptorECC
 @_exported import DefinitiveIDWalletLibrary
 import Foundation
-import GRDB
 import Gzip
 import ImageIO
 import LocalAuthentication
 import Logging
 import MobileCoreServices
 import SQLite
+import SQLite3
 import Security
 import Swift
 import SwiftJWT
@@ -27,10 +28,35 @@ import UIKit
 import UniformTypeIdentifiers
 import VDDocumentCapture
 import VDPhotoSelfieCapture
+import Web3Core
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import web3swift
+extension DefinitiveIDWalletLibrary.ServiceProviderModelCD {
+  @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<DefinitiveIDWalletLibrary.ServiceProviderModelCD>
+  @objc @NSManaged dynamic public var did: Swift.String {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var logo: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var name: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var publicKey: Swift.String {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var idServiceProviderNSNumber: Foundation.NSNumber? {
+    @objc get
+    @objc set
+  }
+  @objc override dynamic public func willSave()
+}
 public struct Presentation {
   public let idPresentation: Swift.Int64?
   public let idHash: Swift.String?
@@ -61,8 +87,9 @@ public enum PresentationStatus : Swift.String {
   @objc deinit
 }
 extension DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewController : VDPhotoSelfieCaptureProtocol {
-  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(withLiveDetection photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
   @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(_ photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieCaptured(withLiveDetection photoSelfieData: Foundation.Data!, andFace face: Foundation.Data!)
+  @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoChallengeVideoCaptured(_ videoChallenges: Foundation.Data!, andFile file: Foundation.Data!)
   @_Concurrency.MainActor(unsafe) @objc dynamic public func vdPhotoSelfieAllFinished(_ processFinished: Swift.Bool)
 }
 public enum Base58 {
@@ -87,12 +114,27 @@ public enum SubjectItem {
   public func buildCSRAndReturnString(_ publicKeyBits: Foundation.Data, privateKey: Security.SecKey, publicKey: Security.SecKey? = nil) -> Swift.String?
   @objc deinit
 }
+@objc @_inheritsConvenienceInitializers public class PresentationModelCD : CoreData.NSManagedObject {
+  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+  @objc deinit
+}
 extension Alamofire.DataResponse : Swift.CustomStringConvertible, Swift.CustomDebugStringConvertible {
   public var description: Swift.String {
     get
   }
   public var debugDescription: Swift.String {
     get
+  }
+}
+extension DefinitiveIDWalletLibrary.PresentationXCredentialModelCD {
+  @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<DefinitiveIDWalletLibrary.PresentationXCredentialModelCD>
+  @objc @NSManaged dynamic public var idCredential: Swift.Int64 {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var idPresentation: Swift.Int64 {
+    @objc get
+    @objc set
   }
 }
 public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerRepresentable {
@@ -136,11 +178,16 @@ public struct DocumentCaptureViewRepresentable : SwiftUI.UIViewControllerReprese
   }
   public typealias Body = Swift.Never
 }
+@objc @_inheritsConvenienceInitializers public class CredentialModelCD : CoreData.NSManagedObject {
+  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+  @objc deinit
+}
 public struct SendSMSOTPData {
   public let encodedTelephone: Swift.String
   public let tokenData: DefinitiveIDWalletLibrary.TokenData
 }
 public struct TokenClaims : SwiftJWT.Claims {
+  public let challengeToken: Swift.String?
   public let sub: Swift.String
   public let iss: Swift.String
   public let exp: Foundation.Date?
@@ -148,6 +195,15 @@ public struct TokenClaims : SwiftJWT.Claims {
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
+public enum LiveMode : Swift.String {
+  case NONE, SIMPLE, PRO
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
+#warning("nonce se ha puesto en Int64, esto no podría ser exacto en plataformas de 32bits, desde el 2013 no hay plataformas apple que sean 32bits, validar que valores debería tener este nonce")
 infix operator >>> : BitwiseShiftPrecedence
 public struct User : Swift.Codable {
   public var idHash: Swift.String?
@@ -224,11 +280,13 @@ public struct User : Swift.Codable {
   public var payHashCreditCard: Swift.String?
   public var payHashBizum: Swift.String?
   public var payHashPaypal: Swift.String?
+  public var firebaseToken: Swift.String?
+  public var reference: Swift.String?
   public var dictionaryParameters: Swift.Dictionary<Swift.String, Any> {
     get
   }
-  public init(agreeCommercialCommunications: Swift.Bool? = nil, loginName: Swift.String? = nil, password: Swift.String, name: Swift.String? = nil, firstSurname: Swift.String? = nil, secondSurname: Swift.String? = nil, nif: Swift.String? = nil, email: Swift.String? = nil, address: Swift.String? = nil, city: Swift.String? = nil, postalCode: Swift.String? = nil, province: Swift.String? = nil, country: Swift.String? = nil, telephone: Swift.String? = nil, birthDate: Swift.String? = nil, idExternal: Swift.String? = nil, telephone2: Swift.String? = nil, language: Swift.String? = nil, accountType: Swift.String? = nil, sex: Swift.String? = nil, provinceCode: Swift.String? = nil, bank: Swift.String? = nil, bankBranch: Swift.String? = nil, bankAccountControlDigit: Swift.String? = nil, bankAccount: Swift.String? = nil, bankIBANCode: Swift.String? = nil, bankReference: Swift.String? = nil, partnerCreateDate: Swift.String? = nil, partnerLastUpdateDate: Swift.String? = nil, subscriptionNumber: Swift.String? = nil, subscriptionOldNumber: Swift.String? = nil, subscriptionType: Swift.String? = nil, subscriptionFrequency: Swift.String? = nil, subscriptionPaidState: Swift.String? = nil, subscriptionAccessType: Swift.String? = nil, subscriptionAccessTypeDescription: Swift.String? = nil, subscriptionAreaName: Swift.String? = nil, subscriptionAreaDoors: Swift.String? = nil, subscriptionSectorName: Swift.String? = nil, subscriptionLocation: Swift.String? = nil, subscriptionRow: Swift.String? = nil, subscriptionSeat: Swift.String? = nil, subscriptionAcquisitionDate: Swift.String? = nil, subscriptionPermission: Swift.String? = nil, remarks: Swift.String? = nil, spouse: Swift.String? = nil, childrenNumber: Swift.String? = nil, photo: Foundation.Data? = nil, qr: Foundation.Data? = nil, userOrigin: Swift.String? = nil, subscriptionNotAfter: Swift.String? = nil, subscriptionNotBefore: Swift.String? = nil, issuer: DefinitiveIDWalletLibrary.EntityData? = nil, serviceProvider: [DefinitiveIDWalletLibrary.EntityData]? = nil, emailVerified: Swift.Bool? = nil, telephoneVerified: Swift.Bool? = nil, subscriptionMarkedPrice: Swift.String? = nil, subscriptionDiscount: Swift.String? = nil, subscriptionSellingPrice: Swift.String? = nil, payCreditCardNotAfter: Swift.String? = nil, payCreditCardLastDigits: Swift.String? = nil, payCreditCardType: Swift.String? = nil, kycMainDataVerified: Swift.Bool? = nil, kycAddressVerified: Swift.Bool? = nil, payHashCreditCard: Swift.String? = nil, payHashBizum: Swift.String? = nil, payHashPaypal: Swift.String? = nil)
-  public init(loginName: Swift.String? = nil, name: Swift.String? = nil, firstSurname: Swift.String? = nil, secondSurname: Swift.String? = nil, nif: Swift.String? = nil, email: Swift.String? = nil, address: Swift.String? = nil, city: Swift.String? = nil, postalCode: Swift.String? = nil, province: Swift.String? = nil, country: Swift.String? = nil, telephone: Swift.String? = nil, birthDate: Swift.String? = nil, idExternal: Swift.String? = nil, telephone2: Swift.String? = nil, language: Swift.String? = nil, accountType: Swift.String? = nil, sex: Swift.String? = nil, provinceCode: Swift.String? = nil, bank: Swift.String? = nil, bankBranch: Swift.String? = nil, bankAccountControlDigit: Swift.String? = nil, bankAccount: Swift.String? = nil, bankIBANCode: Swift.String? = nil, bankReference: Swift.String? = nil, partnerCreateDate: Swift.String? = nil, partnerLastUpdateDate: Swift.String? = nil, subscriptionNumber: Swift.String? = nil, subscriptionOldNumber: Swift.String? = nil, subscriptionType: Swift.String? = nil, subscriptionFrequency: Swift.String? = nil, subscriptionPaidState: Swift.String? = nil, subscriptionAccessType: Swift.String? = nil, subscriptionAccessTypeDescription: Swift.String? = nil, subscriptionAreaName: Swift.String? = nil, subscriptionAreaDoors: Swift.String? = nil, subscriptionSectorName: Swift.String? = nil, subscriptionLocation: Swift.String? = nil, subscriptionRow: Swift.String? = nil, subscriptionSeat: Swift.String? = nil, subscriptionAcquisitionDate: Swift.String? = nil, subscriptionPermission: Swift.String? = nil, remarks: Swift.String? = nil, spouse: Swift.String? = nil, childrenNumber: Swift.String? = nil, photo: Foundation.Data? = nil, qr: Foundation.Data? = nil, userOrigin: Swift.String? = nil, subscriptionNotAfter: Swift.String? = nil, subscriptionNotBefore: Swift.String? = nil, issuer: DefinitiveIDWalletLibrary.EntityData? = nil, serviceProvider: [DefinitiveIDWalletLibrary.EntityData]? = nil, emailVerified: Swift.Bool? = nil, telephoneVerified: Swift.Bool? = nil, subscriptionMarkedPrice: Swift.String? = nil, subscriptionDiscount: Swift.String? = nil, subscriptionSellingPrice: Swift.String? = nil, payCreditCardNotAfter: Swift.String? = nil, payCreditCardLastDigits: Swift.String? = nil, payCreditCardType: Swift.String? = nil, kycMainDataVerified: Swift.Bool? = nil, kycAddressVerified: Swift.Bool? = nil, payHashCreditCard: Swift.String? = nil, payHashBizum: Swift.String? = nil, payHashPaypal: Swift.String? = nil)
+  public init(agreeCommercialCommunications: Swift.Bool? = nil, loginName: Swift.String? = nil, password: Swift.String, name: Swift.String? = nil, firstSurname: Swift.String? = nil, secondSurname: Swift.String? = nil, nif: Swift.String? = nil, email: Swift.String? = nil, address: Swift.String? = nil, city: Swift.String? = nil, postalCode: Swift.String? = nil, province: Swift.String? = nil, country: Swift.String? = nil, telephone: Swift.String? = nil, birthDate: Swift.String? = nil, idExternal: Swift.String? = nil, telephone2: Swift.String? = nil, language: Swift.String? = nil, accountType: Swift.String? = nil, sex: Swift.String? = nil, provinceCode: Swift.String? = nil, bank: Swift.String? = nil, bankBranch: Swift.String? = nil, bankAccountControlDigit: Swift.String? = nil, bankAccount: Swift.String? = nil, bankIBANCode: Swift.String? = nil, bankReference: Swift.String? = nil, partnerCreateDate: Swift.String? = nil, partnerLastUpdateDate: Swift.String? = nil, subscriptionNumber: Swift.String? = nil, subscriptionOldNumber: Swift.String? = nil, subscriptionType: Swift.String? = nil, subscriptionFrequency: Swift.String? = nil, subscriptionPaidState: Swift.String? = nil, subscriptionAccessType: Swift.String? = nil, subscriptionAccessTypeDescription: Swift.String? = nil, subscriptionAreaName: Swift.String? = nil, subscriptionAreaDoors: Swift.String? = nil, subscriptionSectorName: Swift.String? = nil, subscriptionLocation: Swift.String? = nil, subscriptionRow: Swift.String? = nil, subscriptionSeat: Swift.String? = nil, subscriptionAcquisitionDate: Swift.String? = nil, subscriptionPermission: Swift.String? = nil, remarks: Swift.String? = nil, spouse: Swift.String? = nil, childrenNumber: Swift.String? = nil, photo: Foundation.Data? = nil, qr: Foundation.Data? = nil, userOrigin: Swift.String? = nil, subscriptionNotAfter: Swift.String? = nil, subscriptionNotBefore: Swift.String? = nil, issuer: DefinitiveIDWalletLibrary.EntityData? = nil, serviceProvider: [DefinitiveIDWalletLibrary.EntityData]? = nil, emailVerified: Swift.Bool? = nil, telephoneVerified: Swift.Bool? = nil, subscriptionMarkedPrice: Swift.String? = nil, subscriptionDiscount: Swift.String? = nil, subscriptionSellingPrice: Swift.String? = nil, payCreditCardNotAfter: Swift.String? = nil, payCreditCardLastDigits: Swift.String? = nil, payCreditCardType: Swift.String? = nil, kycMainDataVerified: Swift.Bool? = nil, kycAddressVerified: Swift.Bool? = nil, payHashCreditCard: Swift.String? = nil, payHashBizum: Swift.String? = nil, payHashPaypal: Swift.String? = nil, firebaseToken: Swift.String? = nil, reference: Swift.String? = nil)
+  public init(loginName: Swift.String? = nil, name: Swift.String? = nil, firstSurname: Swift.String? = nil, secondSurname: Swift.String? = nil, nif: Swift.String? = nil, email: Swift.String? = nil, address: Swift.String? = nil, city: Swift.String? = nil, postalCode: Swift.String? = nil, province: Swift.String? = nil, country: Swift.String? = nil, telephone: Swift.String? = nil, birthDate: Swift.String? = nil, idExternal: Swift.String? = nil, telephone2: Swift.String? = nil, language: Swift.String? = nil, accountType: Swift.String? = nil, sex: Swift.String? = nil, provinceCode: Swift.String? = nil, bank: Swift.String? = nil, bankBranch: Swift.String? = nil, bankAccountControlDigit: Swift.String? = nil, bankAccount: Swift.String? = nil, bankIBANCode: Swift.String? = nil, bankReference: Swift.String? = nil, partnerCreateDate: Swift.String? = nil, partnerLastUpdateDate: Swift.String? = nil, subscriptionNumber: Swift.String? = nil, subscriptionOldNumber: Swift.String? = nil, subscriptionType: Swift.String? = nil, subscriptionFrequency: Swift.String? = nil, subscriptionPaidState: Swift.String? = nil, subscriptionAccessType: Swift.String? = nil, subscriptionAccessTypeDescription: Swift.String? = nil, subscriptionAreaName: Swift.String? = nil, subscriptionAreaDoors: Swift.String? = nil, subscriptionSectorName: Swift.String? = nil, subscriptionLocation: Swift.String? = nil, subscriptionRow: Swift.String? = nil, subscriptionSeat: Swift.String? = nil, subscriptionAcquisitionDate: Swift.String? = nil, subscriptionPermission: Swift.String? = nil, remarks: Swift.String? = nil, spouse: Swift.String? = nil, childrenNumber: Swift.String? = nil, photo: Foundation.Data? = nil, qr: Foundation.Data? = nil, userOrigin: Swift.String? = nil, subscriptionNotAfter: Swift.String? = nil, subscriptionNotBefore: Swift.String? = nil, issuer: DefinitiveIDWalletLibrary.EntityData? = nil, serviceProvider: [DefinitiveIDWalletLibrary.EntityData]? = nil, emailVerified: Swift.Bool? = nil, telephoneVerified: Swift.Bool? = nil, subscriptionMarkedPrice: Swift.String? = nil, subscriptionDiscount: Swift.String? = nil, subscriptionSellingPrice: Swift.String? = nil, payCreditCardNotAfter: Swift.String? = nil, payCreditCardLastDigits: Swift.String? = nil, payCreditCardType: Swift.String? = nil, kycMainDataVerified: Swift.Bool? = nil, kycAddressVerified: Swift.Bool? = nil, payHashCreditCard: Swift.String? = nil, payHashBizum: Swift.String? = nil, payHashPaypal: Swift.String? = nil, firebaseToken: Swift.String? = nil, reference: Swift.String? = nil)
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -241,6 +299,14 @@ public struct EntityData : Swift.Codable {
   public var logo: Foundation.Data?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
+}
+@_inheritsConvenienceInitializers @objc(ServiceProviderModelCD) public class ServiceProviderModelCD : CoreData.NSManagedObject {
+  public var idServiceProvider: Swift.Int64? {
+    get
+    set
+  }
+  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+  @objc deinit
 }
 public struct ApplicationResponse : Swift.Codable {
   public let name: Swift.String?
@@ -280,6 +346,10 @@ public enum CryptoError : Swift.Error {
   case signingError
   case walletError
 }
+public struct InfoResponse : Swift.Codable {
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
 public protocol LogHandler {
   func log(level: Logging.Logger.Level, message: Logging.Logger.Message, metadata: Logging.Logger.Metadata?, file: Swift.String, function: Swift.String, line: Swift.UInt)
   subscript(metadataKey _: Swift.String) -> Logging.Logger.Metadata.Value? { get set }
@@ -293,6 +363,7 @@ public enum TokenType : Swift.String {
   case VERIFY_USER_EMAIL_OTP
   case SEND_USER_SMS_OTP
   case AUTHENTICATE_GUEST_USER
+  case CHALLENGE_VERIDAS
   case UNKNOW
   public init?(rawValue: Swift.String)
   public typealias RawValue = Swift.String
@@ -310,7 +381,7 @@ public struct Credential : Swift.Hashable {
   public let idHash: Swift.String?
   public let subjectDid: Swift.String?
   public let name: Swift.String?
-  public let value: Swift.String?
+  public var value: Swift.String?
   public let levelOfAssurance: Swift.Int64?
   public let notBeforeDate: Foundation.Date?
   public let notAfterDate: Foundation.Date?
@@ -333,9 +404,6 @@ public enum CredentialStatus : Swift.String {
   public var rawValue: Swift.String {
     get
   }
-}
-@_hasMissingDesignatedInitializers public class DatabaseManager {
-  @objc deinit
 }
 public enum KeyAlgorithm {
   case rsa(signatureType: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature), ec(signatureType: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature)
@@ -407,6 +475,172 @@ public struct LibraryInfo : Swift.CustomDebugStringConvertible {
   public var debugDescription: Swift.String {
     get
   }
+}
+extension DefinitiveIDWalletLibrary.CredentialModelCD {
+  @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<DefinitiveIDWalletLibrary.CredentialModelCD>
+  @objc @NSManaged dynamic public var credentialHash: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var credentialJwt: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var idCredential: Swift.Int64 {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var idHash: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var issuerDid: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var issuerStatus: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var levelOfAssurance: Swift.Int64 {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var name: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var notAfterDate: Foundation.Date? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var notBeforeDate: Foundation.Date? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var registerDate: Foundation.Date? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var subjectDid: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var subjectStatus: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var value: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var presentationModelCD: DefinitiveIDWalletLibrary.PresentationModelCD? {
+    @objc get
+    @objc set
+  }
+  @objc override dynamic public func willSave()
+}
+extension DefinitiveIDWalletLibrary.IdentityModelCD {
+  @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<DefinitiveIDWalletLibrary.IdentityModelCD>
+  @objc @NSManaged dynamic public var did: Swift.String {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var jwtKeyStore: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var password: Swift.String {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var wallet: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var idIdentityNSNumber: Foundation.NSNumber? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var issuerIdNSNumber: Foundation.NSNumber {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var nonceNSNumber: Foundation.NSNumber? {
+    @objc get
+    @objc set
+  }
+  @objc override dynamic public func willSave()
+}
+extension DefinitiveIDWalletLibrary.PresentationModelCD {
+  @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<DefinitiveIDWalletLibrary.PresentationModelCD>
+  @objc @NSManaged dynamic public var idHash: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var idPresentation: Swift.Int64 {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var name: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var notAfterDate: Foundation.Date? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var notBeforeDate: Foundation.Date? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var presentationHash: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var presentationJwt: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var purpose: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var registerDate: Foundation.Date? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var serviceProviderDid: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var serviceProviderStatus: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var subjectDid: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var subjectStatus: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var credentialsModelCD: Foundation.NSSet? {
+    @objc get
+    @objc set
+  }
+  @objc override dynamic public func willSave()
+}
+extension DefinitiveIDWalletLibrary.PresentationModelCD {
+  @objc(addCredentialsModelCDObject:) @NSManaged dynamic public func addToCredentialsModelCD(_ value: DefinitiveIDWalletLibrary.CredentialModelCD)
+  @objc(removeCredentialsModelCDObject:) @NSManaged dynamic public func removeFromCredentialsModelCD(_ value: DefinitiveIDWalletLibrary.CredentialModelCD)
+  @objc(addCredentialsModelCD:) @NSManaged dynamic public func addToCredentialsModelCD(_ values: Foundation.NSSet)
+  @objc(removeCredentialsModelCD:) @NSManaged dynamic public func removeFromCredentialsModelCD(_ values: Foundation.NSSet)
+}
+@objc @_inheritsConvenienceInitializers public class PresentationXCredentialModelCD : CoreData.NSManagedObject {
+  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+  @objc deinit
 }
 public struct SendEmailOTPData {
   public let tokenData: DefinitiveIDWalletLibrary.TokenData
@@ -525,6 +759,36 @@ public struct PhotoSelfieCaptureViewRepresentable : SwiftUI.UIViewControllerRepr
   public var $photoSelfie: SwiftUI.Binding<Foundation.Data> {
     get
   }
+  @SwiftUI.Binding @_projectedValueProperty($photoSelfieSmile) public var photoSelfieSmile: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $photoSelfieSmile: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($videoSelfie) public var videoSelfie: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $videoSelfie: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
+  @SwiftUI.Binding @_projectedValueProperty($videoSelfieAnnotations) public var videoSelfieAnnotations: Foundation.Data {
+    get
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating set
+    @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
+    nonmutating _modify
+  }
+  public var $videoSelfieAnnotations: SwiftUI.Binding<Foundation.Data> {
+    get
+  }
   @SwiftUI.Binding @_projectedValueProperty($isFinished) public var isFinished: Swift.Bool {
     get
     @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
@@ -535,7 +799,7 @@ public struct PhotoSelfieCaptureViewRepresentable : SwiftUI.UIViewControllerRepr
   public var $isFinished: SwiftUI.Binding<Swift.Bool> {
     get
   }
-  public init(photoSelfie: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], isFinished: SwiftUI.Binding<Swift.Bool>)
+  public init(photoSelfie: SwiftUI.Binding<Foundation.Data>, photoSelfieSmile: SwiftUI.Binding<Foundation.Data>, videoSelfie: SwiftUI.Binding<Foundation.Data>, videoSelfieAnnotations: SwiftUI.Binding<Foundation.Data>, configuration: [Swift.String : Any], isFinished: SwiftUI.Binding<Swift.Bool>)
   @_Concurrency.MainActor(unsafe) public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.Context)
   @_Concurrency.MainActor(unsafe) public func makeUIViewController(context: DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewController
   @_Concurrency.MainActor(unsafe) public func makeCoordinator() -> DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewRepresentable.Coordinator
@@ -608,6 +872,22 @@ public enum CharactersGroup {
   public func generatePassword(includeNumbers: Swift.Bool = true, includePunctuation: Swift.Bool = true, includeSymbols: Swift.Bool = true, length: Swift.Int = 16) -> Swift.String
   @objc deinit
 }
+@objc @_inheritsConvenienceInitializers public class IdentityModelCD : CoreData.NSManagedObject {
+  public var idIdentity: Swift.Int64? {
+    get
+    set
+  }
+  public var issuerId: Swift.Int64 {
+    get
+    set
+  }
+  public var nonce: Swift.Int64? {
+    get
+    set
+  }
+  @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
+  @objc deinit
+}
 public struct PresentationRequest {
   public var jwt: DefinitiveIDWalletLibrary.PresentationRequestClaims?
   public var jwtRaw: Swift.String
@@ -651,8 +931,8 @@ public class DefinitiveIDController {
   public func verifyEmailOTP(otp: Swift.String, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func sendSMSOTP(token: Swift.String) throws -> DefinitiveIDWalletLibrary.SendSMSOTPData
   public func verifySMSOTP(otp: Swift.String, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
-  public func verifyKYCStepOne(identityCardFrontPhoto: [Swift.UInt8], identityCardBackPhoto: [Swift.UInt8], token: Swift.String) throws -> DefinitiveIDWalletLibrary.TokenData
-  public func verifyKYCStepTwo(facePhotoSelfie: [Swift.UInt8], token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
+  public func verifyKYCStepOne(identityCardFrontPhoto: [Swift.UInt8], identityCardBackPhoto: [Swift.UInt8], token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
+  public func verifyKYCStepTwo(facePhotoSelfie: [Swift.UInt8], facePhotoSelfieAlive: [Swift.UInt8]? = nil, faceVideoSelfie: [Swift.UInt8]? = nil, faceVideoAnnotations: [Swift.UInt8]? = nil, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func loginSAML(firebaseToken: Swift.String) throws
   @objc deinit
 }
@@ -691,6 +971,9 @@ public struct ErrorResponse : Swift.Codable {
 extension DefinitiveIDWalletLibrary.PresentationStatus : Swift.Equatable {}
 extension DefinitiveIDWalletLibrary.PresentationStatus : Swift.Hashable {}
 extension DefinitiveIDWalletLibrary.PresentationStatus : Swift.RawRepresentable {}
+extension DefinitiveIDWalletLibrary.LiveMode : Swift.Equatable {}
+extension DefinitiveIDWalletLibrary.LiveMode : Swift.Hashable {}
+extension DefinitiveIDWalletLibrary.LiveMode : Swift.RawRepresentable {}
 extension DefinitiveIDWalletLibrary.TokenType : Swift.Equatable {}
 extension DefinitiveIDWalletLibrary.TokenType : Swift.Hashable {}
 extension DefinitiveIDWalletLibrary.TokenType : Swift.RawRepresentable {}

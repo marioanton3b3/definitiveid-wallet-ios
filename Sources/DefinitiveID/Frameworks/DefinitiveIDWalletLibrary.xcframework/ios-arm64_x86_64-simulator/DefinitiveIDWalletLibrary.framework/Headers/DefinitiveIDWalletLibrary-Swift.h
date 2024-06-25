@@ -277,6 +277,7 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import CoreData;
 @import Foundation;
 @import ObjectiveC;
 @import UIKit;
@@ -308,8 +309,38 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary25CertificateSigningRequest")
 - (nonnull instancetype)init;
 @end
 
-@class NSCoder;
+@class NSEntityDescription;
+@class NSManagedObjectContext;
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary17CredentialModelCD")
+@interface CredentialModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
 @class NSString;
+@class NSDate;
+@class PresentationModelCD;
+
+@interface CredentialModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nullable credentialHash;
+@property (nonatomic, copy) NSString * _Nullable credentialJwt;
+@property (nonatomic) int64_t idCredential;
+@property (nonatomic, copy) NSString * _Nullable idHash;
+@property (nonatomic, copy) NSString * _Nullable issuerDid;
+@property (nonatomic, copy) NSString * _Nullable issuerStatus;
+@property (nonatomic) int64_t levelOfAssurance;
+@property (nonatomic, copy) NSString * _Nullable name;
+@property (nonatomic, copy) NSDate * _Nullable notAfterDate;
+@property (nonatomic, copy) NSDate * _Nullable notBeforeDate;
+@property (nonatomic, copy) NSDate * _Nullable registerDate;
+@property (nonatomic, copy) NSString * _Nullable subjectDid;
+@property (nonatomic, copy) NSString * _Nullable subjectStatus;
+@property (nonatomic, copy) NSString * _Nullable value;
+@property (nonatomic, strong) PresentationModelCD * _Nullable presentationModelCD;
+- (void)willSave;
+@end
+
+@class NSCoder;
 @class NSBundle;
 
 SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary29DocumentCaptureViewController")
@@ -329,6 +360,25 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary29DocumentCaptureViewController")
 @end
 
 
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary15IdentityModelCD")
+@interface IdentityModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSNumber;
+
+@interface IdentityModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nonnull did;
+@property (nonatomic, copy) NSString * _Nullable jwtKeyStore;
+@property (nonatomic, copy) NSString * _Nonnull password;
+@property (nonatomic, copy) NSString * _Nullable wallet;
+@property (nonatomic, strong) NSNumber * _Nullable idIdentityNSNumber;
+@property (nonatomic, strong) NSNumber * _Nonnull issuerIdNSNumber;
+@property (nonatomic, strong) NSNumber * _Nullable nonceNSNumber;
+- (void)willSave;
+@end
+
+
 SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewController")
 @interface PhotoSelfieCaptureViewController : UIViewController
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)aDecoder SWIFT_UNAVAILABLE;
@@ -338,9 +388,72 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewController")
 
 
 @interface PhotoSelfieCaptureViewController (SWIFT_EXTENSION(DefinitiveIDWalletLibrary)) <VDPhotoSelfieCaptureProtocol>
-- (void)VDPhotoSelfieCapturedWithLiveDetection:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
 - (void)VDPhotoSelfieCaptured:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
+- (void)VDPhotoSelfieCapturedWithLiveDetection:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
+- (void)VDPhotoChallengeVideoCaptured:(NSData * _Null_unspecified)videoChallenges andFile:(NSData * _Null_unspecified)file;
 - (void)VDPhotoSelfieAllFinished:(BOOL)processFinished;
+@end
+
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary19PresentationModelCD")
+@interface PresentationModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSSet;
+
+@interface PresentationModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+- (void)addCredentialsModelCDObject:(CredentialModelCD * _Nonnull)value;
+- (void)removeCredentialsModelCDObject:(CredentialModelCD * _Nonnull)value;
+- (void)addCredentialsModelCD:(NSSet * _Nonnull)values;
+- (void)removeCredentialsModelCD:(NSSet * _Nonnull)values;
+@end
+
+
+@interface PresentationModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nullable idHash;
+@property (nonatomic) int64_t idPresentation;
+@property (nonatomic, copy) NSString * _Nullable name;
+@property (nonatomic, copy) NSDate * _Nullable notAfterDate;
+@property (nonatomic, copy) NSDate * _Nullable notBeforeDate;
+@property (nonatomic, copy) NSString * _Nullable presentationHash;
+@property (nonatomic, copy) NSString * _Nullable presentationJwt;
+@property (nonatomic, copy) NSString * _Nullable purpose;
+@property (nonatomic, copy) NSDate * _Nullable registerDate;
+@property (nonatomic, copy) NSString * _Nullable serviceProviderDid;
+@property (nonatomic, copy) NSString * _Nullable serviceProviderStatus;
+@property (nonatomic, copy) NSString * _Nullable subjectDid;
+@property (nonatomic, copy) NSString * _Nullable subjectStatus;
+@property (nonatomic, strong) NSSet * _Nullable credentialsModelCD;
+- (void)willSave;
+@end
+
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary30PresentationXCredentialModelCD")
+@interface PresentationXCredentialModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+
+@interface PresentationXCredentialModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic) int64_t idCredential;
+@property (nonatomic) int64_t idPresentation;
+@end
+
+
+SWIFT_CLASS_NAMED("ServiceProviderModelCD")
+@interface ServiceProviderModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+
+@interface ServiceProviderModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nonnull did;
+@property (nonatomic, copy) NSString * _Nullable logo;
+@property (nonatomic, copy) NSString * _Nullable name;
+@property (nonatomic, copy) NSString * _Nonnull publicKey;
+@property (nonatomic, strong) NSNumber * _Nullable idServiceProviderNSNumber;
+- (void)willSave;
 @end
 
 #endif
@@ -630,6 +743,7 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #if __has_warning("-Watimport-in-framework-header")
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
+@import CoreData;
 @import Foundation;
 @import ObjectiveC;
 @import UIKit;
@@ -661,8 +775,38 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary25CertificateSigningRequest")
 - (nonnull instancetype)init;
 @end
 
-@class NSCoder;
+@class NSEntityDescription;
+@class NSManagedObjectContext;
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary17CredentialModelCD")
+@interface CredentialModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
 @class NSString;
+@class NSDate;
+@class PresentationModelCD;
+
+@interface CredentialModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nullable credentialHash;
+@property (nonatomic, copy) NSString * _Nullable credentialJwt;
+@property (nonatomic) int64_t idCredential;
+@property (nonatomic, copy) NSString * _Nullable idHash;
+@property (nonatomic, copy) NSString * _Nullable issuerDid;
+@property (nonatomic, copy) NSString * _Nullable issuerStatus;
+@property (nonatomic) int64_t levelOfAssurance;
+@property (nonatomic, copy) NSString * _Nullable name;
+@property (nonatomic, copy) NSDate * _Nullable notAfterDate;
+@property (nonatomic, copy) NSDate * _Nullable notBeforeDate;
+@property (nonatomic, copy) NSDate * _Nullable registerDate;
+@property (nonatomic, copy) NSString * _Nullable subjectDid;
+@property (nonatomic, copy) NSString * _Nullable subjectStatus;
+@property (nonatomic, copy) NSString * _Nullable value;
+@property (nonatomic, strong) PresentationModelCD * _Nullable presentationModelCD;
+- (void)willSave;
+@end
+
+@class NSCoder;
 @class NSBundle;
 
 SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary29DocumentCaptureViewController")
@@ -682,6 +826,25 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary29DocumentCaptureViewController")
 @end
 
 
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary15IdentityModelCD")
+@interface IdentityModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSNumber;
+
+@interface IdentityModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nonnull did;
+@property (nonatomic, copy) NSString * _Nullable jwtKeyStore;
+@property (nonatomic, copy) NSString * _Nonnull password;
+@property (nonatomic, copy) NSString * _Nullable wallet;
+@property (nonatomic, strong) NSNumber * _Nullable idIdentityNSNumber;
+@property (nonatomic, strong) NSNumber * _Nonnull issuerIdNSNumber;
+@property (nonatomic, strong) NSNumber * _Nullable nonceNSNumber;
+- (void)willSave;
+@end
+
+
 SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewController")
 @interface PhotoSelfieCaptureViewController : UIViewController
 - (nullable instancetype)initWithCoder:(NSCoder * _Nonnull)aDecoder SWIFT_UNAVAILABLE;
@@ -691,9 +854,72 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewController")
 
 
 @interface PhotoSelfieCaptureViewController (SWIFT_EXTENSION(DefinitiveIDWalletLibrary)) <VDPhotoSelfieCaptureProtocol>
-- (void)VDPhotoSelfieCapturedWithLiveDetection:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
 - (void)VDPhotoSelfieCaptured:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
+- (void)VDPhotoSelfieCapturedWithLiveDetection:(NSData * _Null_unspecified)photoSelfieData andFace:(NSData * _Null_unspecified)face;
+- (void)VDPhotoChallengeVideoCaptured:(NSData * _Null_unspecified)videoChallenges andFile:(NSData * _Null_unspecified)file;
 - (void)VDPhotoSelfieAllFinished:(BOOL)processFinished;
+@end
+
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary19PresentationModelCD")
+@interface PresentationModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NSSet;
+
+@interface PresentationModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+- (void)addCredentialsModelCDObject:(CredentialModelCD * _Nonnull)value;
+- (void)removeCredentialsModelCDObject:(CredentialModelCD * _Nonnull)value;
+- (void)addCredentialsModelCD:(NSSet * _Nonnull)values;
+- (void)removeCredentialsModelCD:(NSSet * _Nonnull)values;
+@end
+
+
+@interface PresentationModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nullable idHash;
+@property (nonatomic) int64_t idPresentation;
+@property (nonatomic, copy) NSString * _Nullable name;
+@property (nonatomic, copy) NSDate * _Nullable notAfterDate;
+@property (nonatomic, copy) NSDate * _Nullable notBeforeDate;
+@property (nonatomic, copy) NSString * _Nullable presentationHash;
+@property (nonatomic, copy) NSString * _Nullable presentationJwt;
+@property (nonatomic, copy) NSString * _Nullable purpose;
+@property (nonatomic, copy) NSDate * _Nullable registerDate;
+@property (nonatomic, copy) NSString * _Nullable serviceProviderDid;
+@property (nonatomic, copy) NSString * _Nullable serviceProviderStatus;
+@property (nonatomic, copy) NSString * _Nullable subjectDid;
+@property (nonatomic, copy) NSString * _Nullable subjectStatus;
+@property (nonatomic, strong) NSSet * _Nullable credentialsModelCD;
+- (void)willSave;
+@end
+
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary30PresentationXCredentialModelCD")
+@interface PresentationXCredentialModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+
+@interface PresentationXCredentialModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic) int64_t idCredential;
+@property (nonatomic) int64_t idPresentation;
+@end
+
+
+SWIFT_CLASS_NAMED("ServiceProviderModelCD")
+@interface ServiceProviderModelCD : NSManagedObject
+- (nonnull instancetype)initWithEntity:(NSEntityDescription * _Nonnull)entity insertIntoManagedObjectContext:(NSManagedObjectContext * _Nullable)context OBJC_DESIGNATED_INITIALIZER;
+@end
+
+
+@interface ServiceProviderModelCD (SWIFT_EXTENSION(DefinitiveIDWalletLibrary))
+@property (nonatomic, copy) NSString * _Nonnull did;
+@property (nonatomic, copy) NSString * _Nullable logo;
+@property (nonatomic, copy) NSString * _Nullable name;
+@property (nonatomic, copy) NSString * _Nonnull publicKey;
+@property (nonatomic, strong) NSNumber * _Nullable idServiceProviderNSNumber;
+- (void)willSave;
 @end
 
 #endif
