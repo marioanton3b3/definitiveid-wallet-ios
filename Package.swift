@@ -45,7 +45,6 @@ let package = Package(
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "Logging", package: "swift-log"),
-                .product(name: "CryptoSwift", package: "CryptoSwift"),
             ]
         )
     ]
