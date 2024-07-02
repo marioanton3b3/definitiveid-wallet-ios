@@ -40,6 +40,8 @@ let package = Package(
                  .upToNextMajor(from: "2.0.0")),
         .package(url: "https://github.com/Kitura/KituraContracts.git",
                  .upToNextMajor(from: "2.0.0")),
+        .package(url: "https://github.com/Kitura/LoggerAPI.git",
+                 .upToNextMajor(from: "2.0.0")),
     ],
     targets: [
         .binaryTarget(
@@ -63,6 +65,7 @@ let package = Package(
                 .product(name: "BlueECC", package: "BlueECC"),
                 .product(name: "BlueCryptor", package: "BlueCryptor"),
                 .product(name: "KituraContracts", package: "KituraContracts"),
+                .product(name: "LoggerAPI", package: "LoggerAPI"),
             ]
         )
     ]
