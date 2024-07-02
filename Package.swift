@@ -37,7 +37,7 @@ let package = Package(
         .package(url: "https://github.com/Kitura/BlueECC.git",
                  .upToNextMajor(from: "1.0.0")),
         .package(url: "https://github.com/Kitura/BlueCryptor.git",
-                 .upToNextMajor(from: "1.5.0")),
+                 .upToNextMajor(from: "2.0.0")),
     ],
     targets: [
         .binaryTarget(
