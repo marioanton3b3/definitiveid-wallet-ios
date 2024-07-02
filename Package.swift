@@ -28,8 +28,6 @@ let package = Package(
                  .upToNextMajor(from: "6.0.1")),
         .package(url: "https://github.com/apple/swift-log.git",
                  .exactItem("1.5.4")),
-        .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git",
-                 .upToNextMajor(from: "2.6.6")),
     ],
     targets: [
         .binaryTarget(
