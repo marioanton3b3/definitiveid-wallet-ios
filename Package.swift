@@ -26,6 +26,7 @@ let package = Package(
                  .upToNextMajor(from: "0.15.0")),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  .upToNextMajor(from: "6.0.1")),
+        .package(url: "https://github.com/apple/swift-log.git",.exactItem("1.5.4")),
     ],
     targets: [
         .binaryTarget(
@@ -39,9 +40,10 @@ let package = Package(
                 .product(name: "web3swift", package: "Web3swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "ZipArchive", package: "ZipArchive"),
-                .product(name: "Alamofire", package: "Alamofire"),
+                "Alamofire",
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
+                .product(name: "Logging", package: "swift-log")
             ]
         )
     ]
