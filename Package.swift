@@ -41,7 +41,7 @@ let package = Package(
                 .product(name: "web3swift", package: "Web3swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "ZipArchive", package: "ZipArchive"),
-                "Alamofire",
+                .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "Logging", package: "swift-log"),
