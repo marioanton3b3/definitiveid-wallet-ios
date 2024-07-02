@@ -26,13 +26,15 @@ let package = Package(
                  .upToNextMajor(from: "0.15.0")),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  .upToNextMajor(from: "6.0.1")),
-        .package(url: "https://github.com/apple/swift-log.git",.exactItem("1.5.4")),
-        .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git", .upToNextMajor(from: "1.8.2"))
+        .package(url: "https://github.com/apple/swift-log.git",
+                 .exactItem("1.5.4")),
+        .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git",
+                 .upToNextMajor(from: "1.8.2")),
     ],
     targets: [
         .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
-            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework")
+            path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
         .target(
             name: "DefinitiveID",
             dependencies: [
@@ -45,7 +47,7 @@ let package = Package(
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 .product(name: "Logging", package: "swift-log"),
-                .product(name: "CryptoSwift", package: "CryptoSwift")
+                .product(name: "CryptoSwift", package: "CryptoSwift"),
             ]
         )
     ]
