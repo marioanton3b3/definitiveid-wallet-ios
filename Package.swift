@@ -30,7 +30,7 @@ let package = Package(
                  .exactItem("1.5.4")),
         .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git",
                  .upToNextMajor(from: "1.0.0")),
-        .package(url: "https://https://github.com/mxcl/PromiseKit.git",
+        .package(url: "https://github.com/mxcl/PromiseKit.git",
                  .upToNextMajor(from: "1.0.0")),
     ],
     targets: [
