@@ -53,7 +53,7 @@ let package = Package(
                 .product(name: "Logging", package: "swift-log"),
                 .product(name: "CryptoSwift", package: "CryptoSwift"),
                 .product(name: "PromiseKit", package: "PromiseKit"),
-                .product(name: "CryptorRSA", package: "CryptorRSA"),
+                .product(name: "BlueRSA", package: "CryptorRSA"),
             ]
         )
     ]
