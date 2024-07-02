@@ -1,0 +1,2390 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "TopLevel",
+    "printedName": "TopLevel",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary"
+      },
+      {
+        "kind": "Import",
+        "name": "VDDocumentCapture",
+        "printedName": "VDDocumentCapture",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DocumentCaptureViewController",
+        "printedName": "DocumentCaptureViewController",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(configuration:documents:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DocumentCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC13configuration9documentsACSDySSypG_SaySSGtcfc",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC13configuration9documentsACSDySSypG_SaySSGtcfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "viewDidAppear",
+            "printedName": "viewDidAppear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController(im)viewDidAppear:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC13viewDidAppearyySbF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "overriding": true,
+            "objc_name": "viewDidAppear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(nibName:bundle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DocumentCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Bundle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bundle",
+                    "printedName": "Foundation.Bundle",
+                    "usr": "c:objc(cs)NSBundle"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController(im)initWithNibName:bundle:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC7nibName6bundleACSSSg_So8NSBundleCSgtcfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithNibName:bundle:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "vdDocumentCaptured",
+            "printedName": "vdDocumentCaptured(_:with:andDocument:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VDCaptureType",
+                "printedName": "VDDocumentCapture.VDCaptureType",
+                "usr": "c:@EA@VDCaptureType"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "[VDDocumentCapture.VDDocument]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[VDDocumentCapture.VDDocument]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "VDDocument",
+                        "printedName": "VDDocumentCapture.VDDocument",
+                        "usr": "c:objc(cs)VDDocument"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController(im)VDDocumentCaptured:withCaptureType:andDocument:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC02vdD8Captured_4with03andD0y10Foundation4DataVSg_So13VDCaptureTypeaSaySo10VDDocumentCGSgtF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "objc_name": "VDDocumentCaptured:withCaptureType:andDocument:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "vdDocumentAllFinished",
+            "printedName": "vdDocumentAllFinished(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController(im)VDDocumentAllFinished:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC02vdD11AllFinishedyySbF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "objc_name": "VDDocumentAllFinished:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "vdTimeWithoutPhotoTaken",
+            "printedName": "vdTimeWithoutPhotoTaken(_:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int32",
+                "printedName": "Swift.Int32",
+                "usr": "s:s5Int32V"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "VDCaptureType",
+                "printedName": "VDDocumentCapture.VDCaptureType",
+                "usr": "c:@EA@VDCaptureType"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController(im)VDTimeWithoutPhotoTaken:withCaptureType:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC23vdTimeWithoutPhotoTaken_4withys5Int32V_So13VDCaptureTypeatF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "objc_name": "VDTimeWithoutPhotoTaken:withCaptureType:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController",
+        "mangledName": "$s26DefinitiveIDCaptureLibrary29DocumentCaptureViewControllerC",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "Custom",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIViewController",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "UIKit.UIViewController",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DocumentCaptureViewRepresentable",
+        "printedName": "DocumentCaptureViewRepresentable",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "frontPhoto",
+            "printedName": "frontPhoto",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "ProjectedValueProperty",
+              "AccessControl",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvs",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvs",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvM",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvM",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$frontPhoto",
+            "printedName": "$frontPhoto",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$frontPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$frontPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Binding",
+                    "printedName": "SwiftUI.Binding<Foundation.Data>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:7SwiftUI7BindingV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$frontPhoto7SwiftUI7BindingVy10Foundation4DataVGvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$frontPhoto7SwiftUI7BindingVy10Foundation4DataVGvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "backPhoto",
+            "printedName": "backPhoto",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "ProjectedValueProperty",
+              "AccessControl",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvs",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvs",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvM",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvM",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$backPhoto",
+            "printedName": "$backPhoto",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Binding",
+                    "printedName": "SwiftUI.Binding<Foundation.Data>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:7SwiftUI7BindingV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isFinished",
+            "printedName": "isFinished",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "ProjectedValueProperty",
+              "AccessControl",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvs",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvs",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvM",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvM",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$isFinished",
+            "printedName": "$isFinished",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Binding",
+                    "printedName": "SwiftUI.Binding<Swift.Bool>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:7SwiftUI7BindingV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(frontPhoto:backPhoto:configuration:documents:isFinished:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DocumentCaptureViewRepresentable",
+                "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AOSDySSypGSaySSGAKySbGtcfc",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AOSDySSypGSaySSGAKySbGtcfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "updateUIViewController",
+            "printedName": "updateUIViewController(_:context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DocumentCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewControllerRepresentableContext",
+                "printedName": "SwiftUI.UIViewControllerRepresentableContext<DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DocumentCaptureViewRepresentable",
+                    "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable",
+                    "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV"
+                  }
+                ],
+                "usr": "s:7SwiftUI36UIViewControllerRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV22updateUIViewController_7contextyAA0defJ0C_7SwiftUI0ijG7ContextVyACGtF",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV22updateUIViewController_7contextyAA0defJ0C_7SwiftUI0ijG7ContextVyACGtF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "makeUIViewController",
+            "printedName": "makeUIViewController(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DocumentCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewControllerRepresentableContext",
+                "printedName": "SwiftUI.UIViewControllerRepresentableContext<DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DocumentCaptureViewRepresentable",
+                    "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable",
+                    "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV"
+                  }
+                ],
+                "usr": "s:7SwiftUI36UIViewControllerRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV20makeUIViewController7contextAA0defJ0C7SwiftUI0ijG7ContextVyACG_tF",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV20makeUIViewController7contextAA0defJ0C7SwiftUI0ijG7ContextVyACG_tF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "makeCoordinator",
+            "printedName": "makeCoordinator()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Coordinator",
+                "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.Coordinator",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV15makeCoordinatorAC0I0CyF",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV15makeCoordinatorAC0I0CyF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "Coordinator",
+            "printedName": "Coordinator",
+            "children": [
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Coordinator",
+                    "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.Coordinator",
+                    "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorC"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorCAEycfc",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorCAEycfc",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "overriding": true,
+                "implicit": true,
+                "objc_name": "init",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC",
+                  "Override"
+                ],
+                "init_kind": "Designated"
+              }
+            ],
+            "declKind": "Class",
+            "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorC",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorC",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "superclassUsr": "c:objc(cs)NSObject",
+            "hasMissingDesignatedInitializers": true,
+            "superclassNames": [
+              "ObjectiveC.NSObject"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CVarArg",
+                "printedName": "CVarArg",
+                "usr": "s:s7CVarArgP",
+                "mangledName": "$ss7CVarArgP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObservingPublishing",
+                "printedName": "_KeyValueCodingAndObservingPublishing",
+                "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+                "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObserving",
+                "printedName": "_KeyValueCodingAndObserving",
+                "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+                "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomStringConvertible",
+                "printedName": "CustomStringConvertible",
+                "usr": "s:s23CustomStringConvertibleP",
+                "mangledName": "$ss23CustomStringConvertibleP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomDebugStringConvertible",
+                "printedName": "CustomDebugStringConvertible",
+                "usr": "s:s28CustomDebugStringConvertibleP",
+                "mangledName": "$ss28CustomDebugStringConvertibleP"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV",
+        "mangledName": "$s26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UIViewControllerRepresentable",
+            "printedName": "UIViewControllerRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UIViewControllerType",
+                "printedName": "UIViewControllerType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DocumentCaptureViewController",
+                    "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewController",
+                    "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)DocumentCaptureViewController"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Coordinator",
+                "printedName": "Coordinator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Coordinator",
+                    "printedName": "DefinitiveIDCaptureLibrary.DocumentCaptureViewRepresentable.Coordinator",
+                    "usr": "s:26DefinitiveIDCaptureLibrary32DocumentCaptureViewRepresentableV11CoordinatorC"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI29UIViewControllerRepresentableP",
+            "mangledName": "$s7SwiftUI29UIViewControllerRepresentableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PhotoSelfieCaptureViewRepresentable",
+        "printedName": "PhotoSelfieCaptureViewRepresentable",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "photoSelfie",
+            "printedName": "photoSelfie",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Data",
+                "printedName": "Foundation.Data",
+                "usr": "s:10Foundation4DataV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "ProjectedValueProperty",
+              "AccessControl",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvs",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvs",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvM",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvM",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$photoSelfie",
+            "printedName": "$photoSelfie",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV06$photoE07SwiftUI7BindingVy10Foundation4DataVGvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV06$photoE07SwiftUI7BindingVy10Foundation4DataVGvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Binding",
+                    "printedName": "SwiftUI.Binding<Foundation.Data>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:7SwiftUI7BindingV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV06$photoE07SwiftUI7BindingVy10Foundation4DataVGvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV06$photoE07SwiftUI7BindingVy10Foundation4DataVGvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isFinished",
+            "printedName": "isFinished",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "ProjectedValueProperty",
+              "AccessControl",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvs",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvs",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvM",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvM",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "intro_Macosx": "10.15",
+                "intro_iOS": "13.0",
+                "intro_tvOS": "13.0",
+                "intro_watchOS": "6.0",
+                "declAttributes": [
+                  "Available",
+                  "Available",
+                  "Available",
+                  "Available"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$isFinished",
+            "printedName": "$isFinished",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvp",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvp",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Binding",
+                    "printedName": "SwiftUI.Binding<Swift.Bool>",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:7SwiftUI7BindingV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvg",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvg",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(photoSelfie:configuration:isFinished:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PhotoSelfieCaptureViewRepresentable",
+                "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Binding",
+                "printedName": "SwiftUI.Binding<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7SwiftUI7BindingV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE013configuration10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_SDySSypGAIySbGtcfc",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV05photoE013configuration10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_SDySSypGAIySbGtcfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "updateUIViewController",
+            "printedName": "updateUIViewController(_:context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "PhotoSelfieCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewControllerRepresentableContext",
+                "printedName": "SwiftUI.UIViewControllerRepresentableContext<DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PhotoSelfieCaptureViewRepresentable",
+                    "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable",
+                    "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV"
+                  }
+                ],
+                "usr": "s:7SwiftUI36UIViewControllerRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV22updateUIViewController_7contextyAA0defgK0C_7SwiftUI0jkH7ContextVyACGtF",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV22updateUIViewController_7contextyAA0defgK0C_7SwiftUI0jkH7ContextVyACGtF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "makeUIViewController",
+            "printedName": "makeUIViewController(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PhotoSelfieCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewControllerRepresentableContext",
+                "printedName": "SwiftUI.UIViewControllerRepresentableContext<DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PhotoSelfieCaptureViewRepresentable",
+                    "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable",
+                    "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV"
+                  }
+                ],
+                "usr": "s:7SwiftUI36UIViewControllerRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV20makeUIViewController7contextAA0defgK0C7SwiftUI0jkH7ContextVyACG_tF",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV20makeUIViewController7contextAA0defgK0C7SwiftUI0jkH7ContextVyACG_tF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "makeCoordinator",
+            "printedName": "makeCoordinator()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Coordinator",
+                "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.Coordinator",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorC"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV15makeCoordinatorAC0J0CyF",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV15makeCoordinatorAC0J0CyF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "Coordinator",
+            "printedName": "Coordinator",
+            "children": [
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Coordinator",
+                    "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.Coordinator",
+                    "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorC"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorCAEycfc",
+                "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorCAEycfc",
+                "moduleName": "DefinitiveIDCaptureLibrary",
+                "overriding": true,
+                "implicit": true,
+                "objc_name": "init",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC",
+                  "Override"
+                ],
+                "init_kind": "Designated"
+              }
+            ],
+            "declKind": "Class",
+            "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorC",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorC",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "superclassUsr": "c:objc(cs)NSObject",
+            "hasMissingDesignatedInitializers": true,
+            "superclassNames": [
+              "ObjectiveC.NSObject"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CVarArg",
+                "printedName": "CVarArg",
+                "usr": "s:s7CVarArgP",
+                "mangledName": "$ss7CVarArgP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObservingPublishing",
+                "printedName": "_KeyValueCodingAndObservingPublishing",
+                "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+                "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "_KeyValueCodingAndObserving",
+                "printedName": "_KeyValueCodingAndObserving",
+                "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+                "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomStringConvertible",
+                "printedName": "CustomStringConvertible",
+                "usr": "s:s23CustomStringConvertibleP",
+                "mangledName": "$ss23CustomStringConvertibleP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "CustomDebugStringConvertible",
+                "printedName": "CustomDebugStringConvertible",
+                "usr": "s:s28CustomDebugStringConvertibleP",
+                "mangledName": "$ss28CustomDebugStringConvertibleP"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV",
+        "mangledName": "$s26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UIViewControllerRepresentable",
+            "printedName": "UIViewControllerRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UIViewControllerType",
+                "printedName": "UIViewControllerType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "PhotoSelfieCaptureViewController",
+                    "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController",
+                    "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Coordinator",
+                "printedName": "Coordinator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Coordinator",
+                    "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewRepresentable.Coordinator",
+                    "usr": "s:26DefinitiveIDCaptureLibrary35PhotoSelfieCaptureViewRepresentableV11CoordinatorC"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI29UIViewControllerRepresentableP",
+            "mangledName": "$s7SwiftUI29UIViewControllerRepresentableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "DefinitiveIDCaptureLibrary",
+        "printedName": "DefinitiveIDCaptureLibrary",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "DefinitiveIDCaptureLibrary",
+                "printedName": "DefinitiveIDCaptureLibrary.DefinitiveIDCaptureLibrary",
+                "usr": "s:26DefinitiveIDCaptureLibraryAAC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26DefinitiveIDCaptureLibraryAACABycfc",
+            "mangledName": "$s26DefinitiveIDCaptureLibraryAACABycfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:26DefinitiveIDCaptureLibraryAAC",
+        "mangledName": "$s26DefinitiveIDCaptureLibraryAAC",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary"
+      },
+      {
+        "kind": "Import",
+        "name": "VDPhotoSelfieCapture",
+        "printedName": "VDPhotoSelfieCapture",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDCaptureLibrary"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "PhotoSelfieCaptureViewController",
+        "printedName": "PhotoSelfieCaptureViewController",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(configuration:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PhotoSelfieCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC13configurationACSDySSypG_tcfc",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC13configurationACSDySSypG_tcfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "declAttributes": [
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "viewDidAppear",
+            "printedName": "viewDidAppear(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController(im)viewDidAppear:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC13viewDidAppearyySbF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "overriding": true,
+            "objc_name": "viewDidAppear:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(nibName:bundle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "PhotoSelfieCaptureViewController",
+                "printedName": "DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController",
+                "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Bundle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bundle",
+                    "printedName": "Foundation.Bundle",
+                    "usr": "c:objc(cs)NSBundle"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController(im)initWithNibName:bundle:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC7nibName6bundleACSSSg_So8NSBundleCSgtcfc",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithNibName:bundle:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "vdPhotoSelfieCaptured",
+            "printedName": "vdPhotoSelfieCaptured(withLiveDetection:andFace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController(im)VDPhotoSelfieCapturedWithLiveDetection:andFace:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC02vddE8Captured17withLiveDetection7andFacey10Foundation4DataVSg_AJtF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "objc_name": "VDPhotoSelfieCapturedWithLiveDetection:andFace:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "vdPhotoSelfieCaptured",
+            "printedName": "vdPhotoSelfieCaptured(_:andFace:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController(im)VDPhotoSelfieCaptured:andFace:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC02vddE8Captured_7andFacey10Foundation4DataVSg_AItF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "objc_name": "VDPhotoSelfieCaptured:andFace:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "vdPhotoSelfieAllFinished",
+            "printedName": "vdPhotoSelfieAllFinished(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController(im)VDPhotoSelfieAllFinished:",
+            "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC02vddE11AllFinishedyySbF",
+            "moduleName": "DefinitiveIDCaptureLibrary",
+            "objc_name": "VDPhotoSelfieAllFinished:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Custom",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@DefinitiveIDCaptureLibrary@objc(cs)PhotoSelfieCaptureViewController",
+        "mangledName": "$s26DefinitiveIDCaptureLibrary32PhotoSelfieCaptureViewControllerC",
+        "moduleName": "DefinitiveIDCaptureLibrary",
+        "declAttributes": [
+          "Custom",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIViewController",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "UIKit.UIViewController",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/fjnavarro\/Desktop\/Wise04_22\/DefinitiveIDCaptureLibraryIOS\/DefinitiveIDCaptureLibrary\/DocumentCapture\/DocumentCaptureViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 266,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/fjnavarro\/Desktop\/Wise04_22\/DefinitiveIDCaptureLibraryIOS\/DefinitiveIDCaptureLibrary\/DocumentCapture\/DocumentCaptureViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 181,
+      "length": 29,
+      "value": "\"DefinitiveIDCaptureLibrary.DocumentCaptureViewController\""
+    },
+    {
+      "filePath": "\/Users\/fjnavarro\/Desktop\/Wise04_22\/DefinitiveIDCaptureLibraryIOS\/DefinitiveIDCaptureLibrary\/DocumentCapture\/DocumentCaptureViewRepresentable.swift",
+      "kind": "StringLiteral",
+      "offset": 1451,
+      "length": 11,
+      "value": "\"DefinitiveIDCaptureLibrary.Coordinator\""
+    },
+    {
+      "filePath": "\/Users\/fjnavarro\/Desktop\/Wise04_22\/DefinitiveIDCaptureLibraryIOS\/DefinitiveIDCaptureLibrary\/PhotoSelfieCapture\/PhotoSelfieCaptureViewRepresentable.swift",
+      "kind": "StringLiteral",
+      "offset": 1251,
+      "length": 11,
+      "value": "\"DefinitiveIDCaptureLibrary.Coordinator\""
+    },
+    {
+      "filePath": "\/Users\/fjnavarro\/Desktop\/Wise04_22\/DefinitiveIDCaptureLibraryIOS\/DefinitiveIDCaptureLibrary\/PhotoSelfieCapture\/PhotoSelfieCaptureViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 270,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/fjnavarro\/Desktop\/Wise04_22\/DefinitiveIDCaptureLibraryIOS\/DefinitiveIDCaptureLibrary\/PhotoSelfieCapture\/PhotoSelfieCaptureViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 182,
+      "length": 32,
+      "value": "\"DefinitiveIDCaptureLibrary.PhotoSelfieCaptureViewController\""
+    }
+  ]
+}
