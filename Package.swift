@@ -34,6 +34,8 @@ let package = Package(
                  .upToNextMajor(from: "1.0.0")),
         .package(url: "https://github.com/Kitura/BlueRSA.git",
                  .upToNextMajor(from: "1.0.0")),
+        .package(url: "https://github.com/Kitura/BlueECC.git",
+                 .upToNextMajor(from: "1.0.0")),
     ],
     targets: [
         .binaryTarget(
@@ -54,6 +56,7 @@ let package = Package(
                 .product(name: "CryptoSwift", package: "CryptoSwift"),
                 .product(name: "PromiseKit", package: "PromiseKit"),
                 .product(name: "BlueRSA", package: "BlueRSA"),
+                .product(name: "BlueECC", package: "BlueECC"),
             ]
         )
     ]
