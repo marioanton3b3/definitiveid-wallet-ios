@@ -25,7 +25,7 @@ let package = Package(
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  .exactItem("6.0.1")),
         .package(url: "https://github.com/Boilertalk/secp256k1.swift.git", 
-                 .upToNextMajor(from: "0.1.0"),
+                 .upToNextMajor(from: "0.1.0")),
     ],
     targets: [
         .binaryTarget(
