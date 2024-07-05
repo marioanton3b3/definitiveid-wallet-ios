@@ -36,12 +36,12 @@ let package = Package(
             dependencies: [
                 "DefinitiveIDWalletLibrary",
                 .product(name: "Starscream", package: "Starscream"),
+                .product(name: "secp256k1", package: "secp256k1"),
                 .product(name: "web3swift", package: "Web3swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
-                .product(name: "secp256k1", package: "secp256k1"),
             ]
         )
     ]
