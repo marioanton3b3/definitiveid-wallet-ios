@@ -24,7 +24,7 @@ let package = Package(
                  .exactItem("0.15.0")),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  .exactItem("6.0.1")),
-        .package(url: "https://github.com/krzyzanowskim/CryptoSwift.git",
+        /*.package(url: "https://github.com/krzyzanowskim/CryptoSwift.git",
                  .exactItem("1.5.1")),
         .package(url: "https://github.com/mxcl/PromiseKit.git",
                  .exactItem("1.0.0")),
@@ -43,7 +43,7 @@ let package = Package(
         .package(url: "https://github.com/ZipArchive/ZipArchive.git",
                  .exactItem("2.4.3")),
         .package(url: "https://github.com/apple/swift-log.git",
-                 .exactItem("1.5.4")),
+                 .exactItem("1.5.4")),*/
     ],
     targets: [
         .binaryTarget(
@@ -56,11 +56,10 @@ let package = Package(
                 .product(name: "Starscream", package: "Starscream"),
                 .product(name: "web3swift", package: "Web3swift"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
-                .product(name: "ZipArchive", package: "ZipArchive"),
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
-                .product(name: "Logging", package: "swift-log"),
+                /*.product(name: "Logging", package: "swift-log"),
                 .product(name: "CryptoSwift", package: "CryptoSwift"),
                 .product(name: "PromiseKit", package: "PromiseKit"),
                 .product(name: "BlueRSA", package: "BlueRSA"),
@@ -69,6 +68,7 @@ let package = Package(
                 .product(name: "KituraContracts", package: "KituraContracts"),
                 .product(name: "LoggerAPI", package: "LoggerAPI"),
                 .product(name: "BigInt", package: "BigInt"),
+                .product(name: "ZipArchive", package: "ZipArchive"),*/
             ]
         )
     ]
