@@ -34,7 +34,7 @@ let package = Package(
             dependencies: [
                 "DefinitiveIDWalletLibrary",
                 .product(name: "Starscream", package: "Starscream"),
-                .product(name: "web3swift", package: "Web3swift"),
+                "web3swift",
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
