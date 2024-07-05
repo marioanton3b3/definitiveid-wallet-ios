@@ -43,7 +43,7 @@ let package = Package(
         .package(url: "https://github.com/Kitura/LoggerAPI.git",
                  .upToNextMajor(from: "2.0.0")),
         .package(url: "https://github.com/attaswift/BigInt.git",
-                 .exactItem(from: "5.3.0")),
+                 .exactItem("5.3.0")),
     ],
     targets: [
         .binaryTarget(
