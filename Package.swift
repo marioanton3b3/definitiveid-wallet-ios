@@ -42,6 +42,8 @@ let package = Package(
                  .upToNextMajor(from: "2.0.1")),
         .package(url: "https://github.com/Kitura/LoggerAPI.git",
                  .upToNextMajor(from: "2.0.0")),
+        .package(url: "https://github.com/attaswift/BigInt.git",
+                 .exactItem(from: "5.3.0")),
     ],
     targets: [
         .binaryTarget(
@@ -66,6 +68,7 @@ let package = Package(
                 .product(name: "BlueCryptor", package: "BlueCryptor"),
                 .product(name: "KituraContracts", package: "KituraContracts"),
                 .product(name: "LoggerAPI", package: "LoggerAPI"),
+                .product(name: "BigInt", package: "BigInt"),
             ]
         )
     ]
