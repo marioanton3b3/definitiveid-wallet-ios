@@ -31,7 +31,7 @@ let package = Package(
         .package(url: "https://github.com/Kitura/BlueRSA.git",
                  .exactItem("1.0.201")),
         .package(url: "https://github.com/Kitura/BlueECC.git",
-                 .exactItem("1.0.201")),
+                 .exactItem("1.2.201")),
         .package(url: "https://github.com/Kitura/BlueCryptor.git",
                  .exactItem("2.0.2")),
         .package(url: "https://github.com/Kitura/KituraContracts.git",
