@@ -33,8 +33,8 @@ let package = Package(
             name: "DefinitiveID",
             dependencies: [
                 "DefinitiveIDWalletLibrary",
-                .product(name: "Starscream", package: "Starscream"),
                 "web3swift",
+                .product(name: "Starscream", package: "Starscream"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
