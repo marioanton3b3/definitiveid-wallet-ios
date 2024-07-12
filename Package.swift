@@ -15,7 +15,7 @@ let package = Package(
         .package(url: "https://github.com/daltoniam/Starscream.git",
                  .upToNextMajor(from: "4.0.4")),
         .package(url: "https://github.com/web3swift-team/web3swift.git",
-                 .exactItem("3.2.0")),
+                 .exactItem("3.1.2")),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  .exactItem("4.0.1")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
