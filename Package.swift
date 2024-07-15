@@ -14,10 +14,8 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
                  .upToNextMajor(from: "4.0.4")),
-        /*.package(url: "https://github.com/WiseTrust/web3swift",
-                 branch: "3.2.1_fixed"),*/
         .package(url: "https://github.com/web3swift-team/web3swift",
-                 exact: "3.1.0"),
+                 exact: "3.1.2"),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  exact: "4.0.1"),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
@@ -26,14 +24,6 @@ let package = Package(
                  exact: "0.15.0"),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  exact: "6.0.1"),
-        /*.package(url: "https://github.com/Kitura/Swift-JWT.git",
-                 .exactItem("4.0.1")),
-        .package(url: "https://github.com/Alamofire/Alamofire.git",
-                 .exactItem("5.9.1")),
-        .package(url: "https://github.com/stephencelis/SQLite.swift.git",
-                 .exactItem("0.15.0")),
-        .package(url: "https://github.com/1024jp/GzipSwift.git",
-                 .exactItem("6.0.1")),*/
     ],
     targets: [
         .binaryTarget(

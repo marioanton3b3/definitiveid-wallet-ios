@@ -3514,7 +3514,7 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		JF8gibqf2CqvXw+USLxc/x1cEmk=
+		xi3bvcmFJLj+rS004dQZZ9CJbpo=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -3530,11 +3530,11 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3MEdeL9TVcFlo7rsO8ffNi16YfA=
+		tuP95hHakU4R/P8D7TULkl4NePE=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		JF8gibqf2CqvXw+USLxc/x1cEmk=
+		xi3bvcmFJLj+rS004dQZZ9CJbpo=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -3550,7 +3550,7 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		3+xYZI0TSVOcFTMiG2c3J+QjC78=
+		BGMaQInY3065OjpJ2E33xDGcy6A=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -9703,7 +9703,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kTiU+ClkpAAaEPEGkEe8UqSm4kIp/z1zstLmXLPk0JQ=
+			7KQaavHOVPyAFCeQiy04akFGMRAxZkjhBihS4CHd4Fo=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -9731,14 +9731,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			g0XRLjNJmX55vO36x70uvcNP8B7xAT190vndi1dWUCU=
+			u9aRHcBSmZQgeHx5PEeLFGnyRPclIhHmtFmbedoInsI=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			kTiU+ClkpAAaEPEGkEe8UqSm4kIp/z1zstLmXLPk0JQ=
+			7KQaavHOVPyAFCeQiy04akFGMRAxZkjhBihS4CHd4Fo=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -9766,7 +9766,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			KRutkLksxYpo78sZ5NWwJIg8uoBY8Mc6ZVRXF5G52go=
+			lRyC/bjaxpDG9WMuUUyO1WtljYvOcWLuaIGCw07RQfI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
