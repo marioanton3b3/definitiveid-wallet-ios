@@ -14,16 +14,24 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
                  .upToNextMajor(from: "4.0.4")),
-        /*.package(url: "https://github.com/web3swift-team/web3swift.git",
-                 .exactItem("3.1.2")),*/
+        .package(url: "https://github.com/web3swift-team/web3swift.git",
+                 exact: "3.1.2"),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
+                 exact: "4.0.1"),
+        .package(url: "https://github.com/Alamofire/Alamofire.git",
+                 exact: "5.9.1"),
+        .package(url: "https://github.com/stephencelis/SQLite.swift.git",
+                 exact: "0.15.0"),
+        .package(url: "https://github.com/1024jp/GzipSwift.git",
+                 exact: "6.0.1"),
+        /*.package(url: "https://github.com/Kitura/Swift-JWT.git",
                  .exactItem("4.0.1")),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
                  .exactItem("5.9.1")),
         .package(url: "https://github.com/stephencelis/SQLite.swift.git",
                  .exactItem("0.15.0")),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
-                 .exactItem("6.0.1")),
+                 .exactItem("6.0.1")),*/
     ],
     targets: [
         .binaryTarget(
@@ -33,7 +41,7 @@ let package = Package(
             name: "DefinitiveID",
             dependencies: [
                 "DefinitiveIDWalletLibrary",
-                //"web3swift",
+                "web3swift",
                 .product(name: "Starscream", package: "Starscream"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "Alamofire", package: "Alamofire"),
