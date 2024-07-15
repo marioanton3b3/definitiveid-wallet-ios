@@ -14,10 +14,10 @@ let package = Package(
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
                  .upToNextMajor(from: "4.0.4")),
-        /*.package(url: "https://github.com/WiseTrust/web3swift",
-                 branch: "3.2.1_fixed"),*/
-        .package(url: "https://github.com/web3swift-team/web3swift",
-                 exact: "3.1.1"),
+        .package(url: "https://github.com/WiseTrust/web3swift",
+                 branch: "3.2.1_fixed"),
+        /*.package(url: "https://github.com/web3swift-team/web3swift",
+                 exact: "3.1.1"),*/
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  exact: "4.0.1"),
         .package(url: "https://github.com/Alamofire/Alamofire.git",
