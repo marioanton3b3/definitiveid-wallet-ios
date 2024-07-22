@@ -13,7 +13,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/daltoniam/Starscream.git",
-                 .upToNextMajor(from: "4.0.4")),
+                 .upToNextMajor(from: "4.0.8")),
         .package(url: "https://github.com/web3swift-team/web3swift",
                  exact: "3.1.2"),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
