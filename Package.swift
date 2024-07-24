@@ -12,8 +12,6 @@ let package = Package(
             targets: ["DefinitiveID"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/daltoniam/Starscream.git",
-                 .upToNextMajor(from: "4.0.8")),
         .package(url: "https://github.com/web3swift-team/web3swift",
                  exact: "3.1.2"),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
@@ -34,7 +32,6 @@ let package = Package(
             dependencies: [
                 "DefinitiveIDWalletLibrary",
                 "web3swift",
-                .product(name: "Starscream", package: "Starscream"),
                 .product(name: "SwiftJWT", package: "Swift-JWT"),
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
