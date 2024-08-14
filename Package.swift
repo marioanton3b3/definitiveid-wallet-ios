@@ -24,6 +24,8 @@ let package = Package(
                  exact: "0.15.0"),
         .package(url: "https://github.com/1024jp/GzipSwift.git",
                  exact: "6.0.1"),
+        .package(url: "https://github.com/AndyQ/NFCPassportReader.git",
+                 exact: "2.1.1"),
     ],
     targets: [
         .binaryTarget(
@@ -39,6 +41,7 @@ let package = Package(
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
+                "NFCPassportReader"
             ]
         )
     ]
