@@ -278,6 +278,7 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
 @import CoreData;
+@import CoreNFC;
 @import Foundation;
 @import ObjectiveC;
 @import UIKit;
@@ -376,6 +377,23 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary15IdentityModelCD")
 @property (nonatomic, strong) NSNumber * _Nonnull issuerIdNSNumber;
 @property (nonatomic, strong) NSNumber * _Nullable nonceNSNumber;
 - (void)willSave;
+@end
+
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary10NFCManager")
+@interface NFCManager : NSObject
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NFCNDEFReaderSession;
+@class NFCNDEFMessage;
+@protocol NFCNDEFTag;
+
+@interface NFCManager (SWIFT_EXTENSION(DefinitiveIDWalletLibrary)) <NFCNDEFReaderSessionDelegate>
+- (void)readerSession:(NFCNDEFReaderSession * _Nonnull)session didInvalidateWithError:(NSError * _Nonnull)error;
+- (void)readerSessionDidBecomeActive:(NFCNDEFReaderSession * _Nonnull)session;
+- (void)readerSession:(NFCNDEFReaderSession * _Nonnull)session didDetectNDEFs:(NSArray<NFCNDEFMessage *> * _Nonnull)messages;
+- (void)readerSession:(NFCNDEFReaderSession * _Nonnull)session didDetectTags:(NSArray<id <NFCNDEFTag>> * _Nonnull)tags;
 @end
 
 
@@ -744,6 +762,7 @@ typedef unsigned int swift_uint4  __attribute__((__ext_vector_type__(4)));
 #pragma clang diagnostic ignored "-Watimport-in-framework-header"
 #endif
 @import CoreData;
+@import CoreNFC;
 @import Foundation;
 @import ObjectiveC;
 @import UIKit;
@@ -842,6 +861,23 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary15IdentityModelCD")
 @property (nonatomic, strong) NSNumber * _Nonnull issuerIdNSNumber;
 @property (nonatomic, strong) NSNumber * _Nullable nonceNSNumber;
 - (void)willSave;
+@end
+
+
+SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary10NFCManager")
+@interface NFCManager : NSObject
+- (nonnull instancetype)init OBJC_DESIGNATED_INITIALIZER;
+@end
+
+@class NFCNDEFReaderSession;
+@class NFCNDEFMessage;
+@protocol NFCNDEFTag;
+
+@interface NFCManager (SWIFT_EXTENSION(DefinitiveIDWalletLibrary)) <NFCNDEFReaderSessionDelegate>
+- (void)readerSession:(NFCNDEFReaderSession * _Nonnull)session didInvalidateWithError:(NSError * _Nonnull)error;
+- (void)readerSessionDidBecomeActive:(NFCNDEFReaderSession * _Nonnull)session;
+- (void)readerSession:(NFCNDEFReaderSession * _Nonnull)session didDetectNDEFs:(NSArray<NFCNDEFMessage *> * _Nonnull)messages;
+- (void)readerSession:(NFCNDEFReaderSession * _Nonnull)session didDetectTags:(NSArray<id <NFCNDEFTag>> * _Nonnull)tags;
 @end
 
 
