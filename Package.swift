@@ -12,7 +12,7 @@ let package = Package(
             targets: ["DefinitiveID"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/web3swift-team/web3swift",
+        .package(url: "https://github.com/WiseTrust/web3swift.git",
                  exact: "3.2.1"),
         .package(url: "https://github.com/Kitura/Swift-JWT.git",
                  exact: "4.0.1"),
