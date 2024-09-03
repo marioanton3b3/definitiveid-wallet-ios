@@ -6,7 +6,7 @@
 	<dict>
 		<key>Frameworks/ImageProcessing.framework/ImageProcessing</key>
 		<data>
-		DucusNkr2s5pZogRRd2uN6Fk5LI=
+		JLAJBs1TPjpPD484fFYkv6JnDRg=
 		</data>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/VDDocumentCapture</key>
 		<data>
-		acpAXBMwKS21fITj+xUfXgxHOPI=
+		whT9ld/BmSoeBwg8PSy7J3A0ug0=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3282,7 +3282,7 @@
 		</data>
 		<key>Frameworks/VDLibrary.framework/VDLibrary</key>
 		<data>
-		oCB0YU40SmGYvyi0Kkg+jWO0Yh0=
+		wEnBvCGKieim29xkVzz1JHjOyPg=
 		</data>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
 		<data>
@@ -3366,7 +3366,7 @@
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/VDPhotoSelfieCapture</key>
 		<data>
-		pl7SEe4bVO7VtBVU8OyYWOjF7Gs=
+		YslpzsDJSLcflf8QJ+adQxT1zR4=
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3530,7 +3530,7 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		lxuViLx4d4NzCNUfKTO3Pn0XtbA=
+		LEHKyZl7A7rLDce8eI/yKI8ZpLI=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -3551,7 +3551,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			kBEAk5qZXYo8MYp2dF++VzWRUGLqkyPkM1yy5hfpwY8=
+			OQiJ0UhSxonsJFWmZHrmBYOUMNUfVH1kUx+m4zrkI3w=
 			</data>
 		</dict>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
@@ -3649,7 +3649,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			60dKPpQr+9kRXB9iQEorazYausF2GOAtF9tiF/9bgkU=
+			tOR3ZgsZ1Od++GIbrH0inIQlJe3qKTfw/csNy7XNbgE=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
@@ -9284,7 +9284,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			X3d7Juc8MyIPf45BuJpFy1oAVSHGkz1C4gSsw9FybiY=
+			EY5u12BldCz/dW1ot7KUvhClJGny2YG+6TYW+QXGQDg=
 			</data>
 		</dict>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
@@ -9431,7 +9431,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			+2tpMEOwdwG7CDbX8hF/9bZMyuKePNDWN/IsyvkMrzQ=
+			KA0fcUqM7SfwFm5CoisOU3FXYf04X5GfQtyUNjzGdEw=
 			</data>
 		</dict>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
@@ -9711,7 +9711,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Sn16/IDgPzRdNpS85KhLDAYkr2SynLs2ZrYujr1WaX4=
+			vI23p0LZbD9imoJEU2koi4bT+u03HUK0YVlyEwbXVnM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
