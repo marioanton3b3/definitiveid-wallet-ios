@@ -19941,6 +19941,776 @@
           },
           {
             "kind": "Var",
+            "name": "birthPlaceCityCode",
+            "printedName": "birthPlaceCityCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityCodeSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "birthPlaceCityName",
+            "printedName": "birthPlaceCityName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV18birthPlaceCityNameSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "birthPlaceRegionCode",
+            "printedName": "birthPlaceRegionCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceRegionCodeSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "birthPlaceregionName",
+            "printedName": "birthPlaceregionName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV20birthPlaceregionNameSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "birthPlaceCountryCode",
+            "printedName": "birthPlaceCountryCode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlaceCountryCodeSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "birthPlacecountryName",
+            "printedName": "birthPlacecountryName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21birthPlacecountryNameSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "kycBirthPlaceVerified",
+            "printedName": "kycBirthPlaceVerified",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV21kycBirthPlaceVerifiedSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "dictionaryParameters",
             "printedName": "dictionaryParameters",
             "children": [
@@ -20008,7 +20778,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(agreeCommercialCommunications:loginName:password:name:firstSurname:secondSurname:nif:email:address:city:postalCode:province:country:telephone:birthDate:idExternal:telephone2:language:accountType:sex:provinceCode:bank:bankBranch:bankAccountControlDigit:bankAccount:bankIBANCode:bankReference:partnerCreateDate:partnerLastUpdateDate:subscriptionNumber:subscriptionOldNumber:subscriptionType:subscriptionFrequency:subscriptionPaidState:subscriptionAccessType:subscriptionAccessTypeDescription:subscriptionAreaName:subscriptionAreaDoors:subscriptionSectorName:subscriptionLocation:subscriptionRow:subscriptionSeat:subscriptionAcquisitionDate:subscriptionPermission:remarks:spouse:childrenNumber:photo:qr:userOrigin:subscriptionNotAfter:subscriptionNotBefore:issuer:serviceProvider:emailVerified:telephoneVerified:subscriptionMarkedPrice:subscriptionDiscount:subscriptionSellingPrice:payCreditCardNotAfter:payCreditCardLastDigits:payCreditCardType:kycMainDataVerified:kycAddressVerified:payHashCreditCard:payHashBizum:payHashPaypal:firebaseToken:reference:handwrittenSignature:)",
+            "printedName": "init(agreeCommercialCommunications:loginName:password:name:firstSurname:secondSurname:nif:email:address:city:postalCode:province:country:telephone:birthDate:idExternal:telephone2:language:accountType:sex:provinceCode:bank:bankBranch:bankAccountControlDigit:bankAccount:bankIBANCode:bankReference:partnerCreateDate:partnerLastUpdateDate:subscriptionNumber:subscriptionOldNumber:subscriptionType:subscriptionFrequency:subscriptionPaidState:subscriptionAccessType:subscriptionAccessTypeDescription:subscriptionAreaName:subscriptionAreaDoors:subscriptionSectorName:subscriptionLocation:subscriptionRow:subscriptionSeat:subscriptionAcquisitionDate:subscriptionPermission:remarks:spouse:childrenNumber:photo:qr:userOrigin:subscriptionNotAfter:subscriptionNotBefore:issuer:serviceProvider:emailVerified:telephoneVerified:subscriptionMarkedPrice:subscriptionDiscount:subscriptionSellingPrice:payCreditCardNotAfter:payCreditCardLastDigits:payCreditCardType:kycMainDataVerified:kycAddressVerified:payHashCreditCard:payHashBizum:payHashPaypal:firebaseToken:reference:handwrittenSignature:birthPlaceCityCode:birthPlaceCityName:birthPlaceRegionCode:birthPlaceregionName:birthPlaceCountryCode:birthPlacecountryName:kycBirthPlaceVerified:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -21064,11 +21834,116 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignatureACSbSg_SSSgSSA47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_10Foundation4DataVSgA51_A47_A47_A47_AA10EntityDataVSgSayA53_GSgA46_A46_A47_A47_A47_A47_A47_A47_A46_A46_A47_A47_A47_A47_A47_A51_tcfc",
-            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignatureACSbSg_SSSgSSA47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_A47_10Foundation4DataVSgA51_A47_A47_A47_AA10EntityDataVSgSayA53_GSgA46_A46_A47_A47_A47_A47_A47_A47_A46_A46_A47_A47_A47_A47_A47_A51_tcfc",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0x9PlaceCityT00x9PlaceCityI00x11PlaceRegionT00x11PlaceregionI00x12PlaceCountryT00x12PlacecountryI021kycBirthPlaceVerifiedACSbSg_SSSgSSA54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_10Foundation4DataVSgA58_A54_A54_A54_AA10EntityDataVSgSayA60_GSgA53_A53_A54_A54_A54_A54_A54_A54_A53_A53_A54_A54_A54_A54_A54_A58_A54_A54_A54_A54_A54_A54_A54_tcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0x9PlaceCityT00x9PlaceCityI00x11PlaceRegionT00x11PlaceregionI00x12PlaceCountryT00x12PlacecountryI021kycBirthPlaceVerifiedACSbSg_SSSgSSA54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_A54_10Foundation4DataVSgA58_A54_A54_A54_AA10EntityDataVSgSayA60_GSgA53_A53_A54_A54_A54_A54_A54_A54_A53_A53_A54_A54_A54_A54_A54_A58_A54_A54_A54_A54_A54_A54_A54_tcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl"
@@ -21078,7 +21953,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(loginName:name:firstSurname:secondSurname:nif:email:address:city:postalCode:province:country:telephone:birthDate:idExternal:telephone2:language:accountType:sex:provinceCode:bank:bankBranch:bankAccountControlDigit:bankAccount:bankIBANCode:bankReference:partnerCreateDate:partnerLastUpdateDate:subscriptionNumber:subscriptionOldNumber:subscriptionType:subscriptionFrequency:subscriptionPaidState:subscriptionAccessType:subscriptionAccessTypeDescription:subscriptionAreaName:subscriptionAreaDoors:subscriptionSectorName:subscriptionLocation:subscriptionRow:subscriptionSeat:subscriptionAcquisitionDate:subscriptionPermission:remarks:spouse:childrenNumber:photo:qr:userOrigin:subscriptionNotAfter:subscriptionNotBefore:issuer:serviceProvider:emailVerified:telephoneVerified:subscriptionMarkedPrice:subscriptionDiscount:subscriptionSellingPrice:payCreditCardNotAfter:payCreditCardLastDigits:payCreditCardType:kycMainDataVerified:kycAddressVerified:payHashCreditCard:payHashBizum:payHashPaypal:firebaseToken:reference:handwrittenSignature:)",
+            "printedName": "init(loginName:name:firstSurname:secondSurname:nif:email:address:city:postalCode:province:country:telephone:birthDate:idExternal:telephone2:language:accountType:sex:provinceCode:bank:bankBranch:bankAccountControlDigit:bankAccount:bankIBANCode:bankReference:partnerCreateDate:partnerLastUpdateDate:subscriptionNumber:subscriptionOldNumber:subscriptionType:subscriptionFrequency:subscriptionPaidState:subscriptionAccessType:subscriptionAccessTypeDescription:subscriptionAreaName:subscriptionAreaDoors:subscriptionSectorName:subscriptionLocation:subscriptionRow:subscriptionSeat:subscriptionAcquisitionDate:subscriptionPermission:remarks:spouse:childrenNumber:photo:qr:userOrigin:subscriptionNotAfter:subscriptionNotBefore:issuer:serviceProvider:emailVerified:telephoneVerified:subscriptionMarkedPrice:subscriptionDiscount:subscriptionSellingPrice:payCreditCardNotAfter:payCreditCardLastDigits:payCreditCardType:kycMainDataVerified:kycAddressVerified:payHashCreditCard:payHashBizum:payHashPaypal:firebaseToken:reference:handwrittenSignature:birthPlaceCityCode:birthPlaceCityName:birthPlaceRegionCode:birthPlaceregionName:birthPlaceCountryCode:birthPlacecountryName:kycBirthPlaceVerified:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -22113,11 +22988,116 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignatureACSSSg_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_10Foundation4DataVSgA48_A44_A44_A44_AA10EntityDataVSgSayA50_GSgSbSgA54_A44_A44_A44_A44_A44_A44_A54_A54_A44_A44_A44_A44_A44_A48_tcfc",
-            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignatureACSSSg_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_A44_10Foundation4DataVSgA48_A44_A44_A44_AA10EntityDataVSgSayA50_GSgSbSgA54_A44_A44_A44_A44_A44_A44_A54_A54_A44_A44_A44_A44_A44_A48_tcfc",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0t9PlaceCityP00t9PlaceCityF00t11PlaceRegionP00t11PlaceregionF00t12PlaceCountryP00t12PlacecountryF021kycBirthPlaceVerifiedACSSSg_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_10Foundation4DataVSgA55_A51_A51_A51_AA10EntityDataVSgSayA57_GSgSbSgA61_A51_A51_A51_A51_A51_A51_A61_A61_A51_A51_A51_A51_A51_A55_A51_A51_A51_A51_A51_A51_A51_tcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0t9PlaceCityP00t9PlaceCityF00t11PlaceRegionP00t11PlaceregionF00t12PlaceCountryP00t12PlacecountryF021kycBirthPlaceVerifiedACSSSg_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_10Foundation4DataVSgA55_A51_A51_A51_AA10EntityDataVSgSayA57_GSgSbSgA61_A51_A51_A51_A51_A51_A51_A61_A61_A51_A51_A51_A51_A51_A55_A51_A51_A51_A51_A51_A51_A51_tcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
