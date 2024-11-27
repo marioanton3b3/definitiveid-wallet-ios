@@ -1,8 +1,8 @@
 {
   "ABIRoot": {
     "kind": "Root",
-    "name": "TopLevel",
-    "printedName": "TopLevel",
+    "name": "DefinitiveIDWalletLibrary",
+    "printedName": "DefinitiveIDWalletLibrary",
     "children": [
       {
         "kind": "Import",
@@ -534,6 +534,20 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -1688,6 +1702,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -2001,6 +2031,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -2112,6 +2156,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewControllerC13configurationACSDySSypG_tcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -2143,6 +2188,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "Override",
               "AccessControl"
@@ -2199,6 +2245,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "Override"
             ],
@@ -2251,6 +2298,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl",
               "RawDocComment"
@@ -2305,6 +2353,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl",
               "RawDocComment"
@@ -2359,6 +2408,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl",
               "RawDocComment"
@@ -2391,6 +2441,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -2403,6 +2454,7 @@
         "mangledName": "$s25DefinitiveIDWalletLibrary32PhotoSelfieCaptureViewControllerC",
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
+          "Preconcurrency",
           "Custom",
           "AccessControl",
           "ObjC"
@@ -2415,6 +2467,20 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -4248,6 +4314,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -4399,6 +4481,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -4658,6 +4756,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -5146,6 +5258,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -5580,6 +5708,20 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -7317,6 +7459,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -7784,6 +7940,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
@@ -7928,6 +8098,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10frontPhoto10Foundation4DataVvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -8041,6 +8213,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV11$frontPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -8088,6 +8264,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -8201,6 +8379,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -8248,6 +8430,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10isFinishedSbvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -8361,6 +8545,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -8483,6 +8671,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AOSDySSypGSaySSGAKySbGtcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "AccessControl"
             ],
             "init_kind": "Designated"
@@ -8523,6 +8713,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV22updateUIViewController_7contextyAA0defJ0C_7SwiftUI0ijG7ContextVyACGtF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -8559,6 +8750,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV20makeUIViewController7contextAA0defJ0C7SwiftUI0ijG7ContextVyACG_tF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -8581,6 +8773,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV15makeCoordinatorAC0I0CyF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -8632,6 +8825,20 @@
               "ObjectiveC.NSObject"
             ],
             "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
               {
                 "kind": "Conformance",
                 "name": "Equatable",
@@ -8689,9 +8896,25 @@
         "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV",
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
+          "Preconcurrency",
+          "Custom",
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "UIViewControllerRepresentable",
@@ -8748,6 +8971,13 @@
             ],
             "usr": "s:7SwiftUI4ViewP",
             "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -10549,6 +10779,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -10785,6 +11029,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -11123,6 +11383,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Claims",
             "printedName": "Claims",
             "usr": "s:8SwiftJWT6ClaimsP",
@@ -11352,6 +11626,20 @@
         ],
         "enumRawTypeName": "String",
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -23167,6 +23455,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -23906,6 +24208,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -24657,6 +24973,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -25185,6 +25515,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -25574,6 +25918,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -26407,6 +26767,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Error",
             "printedName": "Error",
             "usr": "s:s5ErrorP",
@@ -26487,6 +26861,20 @@
           "RawDocComment"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -26969,6 +27357,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          }
         ]
       },
       {
@@ -27176,7 +27580,23 @@
         "declAttributes": [
           "AccessControl"
         ],
-        "hasMissingDesignatedInitializers": true
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -27462,6 +27882,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -27658,6 +28092,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -28691,6 +29141,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Hashable",
             "printedName": "Hashable",
             "usr": "s:SH",
@@ -28977,6 +29441,20 @@
         ],
         "enumRawTypeName": "String",
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -29681,6 +30159,20 @@
             "conformances": [
               {
                 "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
                 "name": "Equatable",
                 "printedName": "Equatable",
                 "usr": "s:SQ",
@@ -29792,6 +30284,22 @@
         "declAttributes": [
           "AccessControl",
           "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -30057,6 +30565,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Claims",
@@ -30459,6 +30981,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -30714,6 +31250,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -31044,6 +31594,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "CustomDebugStringConvertible",
             "printedName": "CustomDebugStringConvertible",
             "usr": "s:s28CustomDebugStringConvertibleP",
@@ -31218,6 +31782,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -31426,6 +32006,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -31836,6 +32432,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -31997,6 +32607,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -32401,6 +33027,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Error",
@@ -39148,6 +39788,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -39240,6 +39896,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -39274,6 +39946,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV05photoE010Foundation4DataVvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -39387,6 +40061,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV06$photoE07SwiftUI7BindingVy10Foundation4DataVGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -39434,6 +40112,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV05photoE5Smile10Foundation4DataVvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -39547,6 +40227,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV06$photoE5Smile7SwiftUI7BindingVy10Foundation4DataVGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -39594,6 +40278,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV05videoE010Foundation4DataVvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -39707,6 +40393,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV06$videoE07SwiftUI7BindingVy10Foundation4DataVGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -39754,6 +40444,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV05videoE11Annotations10Foundation4DataVvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -39867,6 +40559,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV06$videoE11Annotations7SwiftUI7BindingVy10Foundation4DataVGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -39914,6 +40610,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV10isFinishedSbvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "ProjectedValueProperty",
               "AccessControl",
               "Custom"
@@ -40027,6 +40725,10 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV11$isFinished7SwiftUI7BindingVySbGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
             "accessors": [
               {
                 "kind": "Accessor",
@@ -40163,6 +40865,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV05photoE00iE5Smile05videoE00kE11Annotations13configuration10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_A3PSDySSypGALySbGtcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
+              "Custom",
               "AccessControl"
             ],
             "init_kind": "Designated"
@@ -40203,6 +40907,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV22updateUIViewController_7contextyAA0defgK0C_7SwiftUI0jkH7ContextVyACGtF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -40239,6 +40944,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV20makeUIViewController7contextAA0defgK0C7SwiftUI0jkH7ContextVyACG_tF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -40261,6 +40967,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV15makeCoordinatorAC0J0CyF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -40312,6 +41019,20 @@
               "ObjectiveC.NSObject"
             ],
             "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
               {
                 "kind": "Conformance",
                 "name": "Equatable",
@@ -40369,9 +41090,25 @@
         "mangledName": "$s25DefinitiveIDWalletLibrary35PhotoSelfieCaptureViewRepresentableV",
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
+          "Preconcurrency",
+          "Custom",
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "UIViewControllerRepresentable",
@@ -40428,6 +41165,13 @@
             ],
             "usr": "s:7SwiftUI4ViewP",
             "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
           }
         ]
       },
@@ -40506,6 +41250,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -40589,6 +41347,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -40668,6 +41440,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -40844,6 +41630,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Encodable",
             "printedName": "Encodable",
             "usr": "s:SE",
@@ -40923,6 +41723,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Decodable",
@@ -41339,6 +42153,20 @@
           "AccessControl"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "AbstractKeystoreParams",
@@ -41872,6 +42700,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "AbstractKeystoreParams",
             "printedName": "AbstractKeystoreParams",
             "usr": "s:25DefinitiveIDWalletLibrary22AbstractKeystoreParamsP",
@@ -42307,6 +43149,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -42476,7 +43332,23 @@
         "declAttributes": [
           "AccessControl"
         ],
-        "hasMissingDesignatedInitializers": true
+        "hasMissingDesignatedInitializers": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -43563,6 +44435,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -44265,6 +45151,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -45936,7 +46838,8 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC12readPassport13supportNumber11dateOfBirth0iJ6ExpiryAA0F0VSS_10Foundation4DateVALtYaKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "throwing": true,
             "funcSelfKind": "NonMutating"
@@ -45948,6 +46851,22 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
         ]
       },
       {
@@ -46029,6 +46948,7 @@
             "mangledName": "$s25DefinitiveIDWalletLibrary29DocumentCaptureViewControllerC13configuration9documentsACSDySSypG_SaySSGtcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -46060,6 +46980,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "Override",
               "AccessControl"
@@ -46116,6 +47037,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "Override"
             ],
@@ -46182,6 +47104,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -46213,6 +47136,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -46250,6 +47174,7 @@
             "declAttributes": [
               "Dynamic",
               "ObjC",
+              "Preconcurrency",
               "Custom",
               "AccessControl"
             ],
@@ -46262,6 +47187,7 @@
         "mangledName": "$s25DefinitiveIDWalletLibrary29DocumentCaptureViewControllerC",
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
+          "Preconcurrency",
           "Custom",
           "AccessControl",
           "ObjC"
@@ -46274,6 +47200,20 @@
           "ObjectiveC.NSObject"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -46710,6 +47650,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Decodable",
             "printedName": "Decodable",
             "usr": "s:Se",
@@ -46856,6 +47810,20 @@
         "sugared_genericSig": "<Success, Failure where Failure : Swift.Error>",
         "isExternal": true,
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "CustomStringConvertible",
@@ -47109,6 +48077,20 @@
           "Alamofire.Request"
         ],
         "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
           {
             "kind": "Conformance",
             "name": "Equatable",
@@ -47379,6 +48361,20 @@
         "conformances": [
           {
             "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
             "name": "Equatable",
             "printedName": "Equatable",
             "usr": "s:SQ",
@@ -47419,32 +48415,11 @@
       "value": "\"REVOKED\""
     },
     {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/Presentation.swift",
-      "kind": "StringLiteral",
-      "offset": 817,
-      "length": 18,
-      "value": "\"DELETEDBYSUBJECT\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/Presentation.swift",
-      "kind": "StringLiteral",
-      "offset": 854,
-      "length": 9,
-      "value": "\"REVOKED\""
-    },
-    {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/PhotoSelfieCaptureViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 271,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/PhotoSelfieCaptureViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 183,
-      "length": 32,
-      "value": "\"DefinitiveIDWalletLibrary.PhotoSelfieCaptureViewController\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Extensions\/String+Ext.swift",
@@ -47473,20 +48448,6 @@
       "offset": 2678,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
-      "kind": "StringLiteral",
-      "offset": 6414,
-      "length": 12,
-      "value": "\"text\/plain\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
-      "kind": "StringLiteral",
-      "offset": 6435,
-      "length": 18,
-      "value": "\"application\/json\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
@@ -47538,34 +48499,6 @@
       "value": "\"ANDORRA_ID\""
     },
     {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
-      "kind": "StringLiteral",
-      "offset": 180,
-      "length": 9,
-      "value": "\"WISE_ID\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
-      "kind": "StringLiteral",
-      "offset": 202,
-      "length": 13,
-      "value": "\"ALASTRIA_ID\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
-      "kind": "StringLiteral",
-      "offset": 227,
-      "length": 12,
-      "value": "\"ANDORRA_ID\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Pkcs12Manager.swift",
-      "kind": "StringLiteral",
-      "offset": 232,
-      "length": 13,
-      "value": "\"DefinitiveIDWalletLibrary.Pkcs12Manager\""
-    },
-    {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 2135,
@@ -47591,7 +48524,7 @@
       "kind": "StringLiteral",
       "offset": 236,
       "length": 7,
-      "value": "\"6.0.1\""
+      "value": "\"6.1.1\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
@@ -48168,74 +49101,11 @@
       "value": "\"_name\""
     },
     {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/RSAKeystore.swift",
-      "kind": "StringLiteral",
-      "offset": 151,
-      "length": 11,
-      "value": "\"DefinitiveIDWalletLibrary.RSAKeystore\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/DocumentCaptureViewRepresentable.swift",
-      "kind": "StringLiteral",
-      "offset": 1451,
-      "length": 11,
-      "value": "\"DefinitiveIDWalletLibrary.Coordinator\""
-    },
-    {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
       "offset": 1635,
       "length": 3,
       "value": "128"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 204,
-      "length": 6,
-      "value": "\"🔍\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 232,
-      "length": 6,
-      "value": "\"🐛\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 259,
-      "length": 8,
-      "value": "\"ℹ️\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 290,
-      "length": 6,
-      "value": "\"📌\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 320,
-      "length": 8,
-      "value": "\"⚠️\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 350,
-      "length": 5,
-      "value": "\"❌\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
-      "kind": "StringLiteral",
-      "offset": 380,
-      "length": 6,
-      "value": "\"🚨\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
@@ -48427,34 +49297,6 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
-      "kind": "StringLiteral",
-      "offset": 218,
-      "length": 13,
-      "value": "\"DefinitiveIDWalletLibrary.WalletManager\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
-      "kind": "StringLiteral",
-      "offset": 173,
-      "length": 6,
-      "value": "\"NONE\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
-      "kind": "StringLiteral",
-      "offset": 190,
-      "length": 8,
-      "value": "\"SIMPLE\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
-      "kind": "StringLiteral",
-      "offset": 206,
-      "length": 5,
-      "value": "\"PRO\""
-    },
-    {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
       "kind": "StringLiteral",
       "offset": 173,
@@ -48497,13 +49339,6 @@
       "value": "\"@context\""
     },
     {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationJWT.swift",
-      "kind": "StringLiteral",
-      "offset": 755,
-      "length": 10,
-      "value": "\"@context\""
-    },
-    {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Extensions\/Date+Ext.swift",
       "kind": "StringLiteral",
       "offset": 192,
@@ -48516,41 +49351,6 @@
       "offset": 230,
       "length": 5,
       "value": "-3600"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
-      "kind": "StringLiteral",
-      "offset": 189,
-      "length": 23,
-      "value": "\"VERIFY_USER_EMAIL_OTP\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
-      "kind": "StringLiteral",
-      "offset": 242,
-      "length": 19,
-      "value": "\"SEND_USER_SMS_OTP\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
-      "kind": "StringLiteral",
-      "offset": 297,
-      "length": 25,
-      "value": "\"AUTHENTICATE_GUEST_USER\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
-      "kind": "StringLiteral",
-      "offset": 352,
-      "length": 14,
-      "value": "\"SELFIE_TOKEN\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
-      "kind": "StringLiteral",
-      "offset": 385,
-      "length": 8,
-      "value": "\"UNKNOW\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
@@ -48667,20 +49467,6 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
       "kind": "StringLiteral",
-      "offset": 759,
-      "length": 10,
-      "value": "\"@context\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
-      "kind": "StringLiteral",
-      "offset": 1070,
-      "length": 10,
-      "value": "\"@context\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
-      "kind": "StringLiteral",
       "offset": 1070,
       "length": 10,
       "value": "\"@context\""
@@ -48691,13 +49477,6 @@
       "offset": 251,
       "length": 36,
       "value": "\"com.wise.DefinitiveIDWalletLibrary\""
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Credential\/Remote\/CredentialJWT.swift",
-      "kind": "StringLiteral",
-      "offset": 584,
-      "length": 10,
-      "value": "\"@context\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Credential\/Remote\/CredentialJWT.swift",
@@ -48726,13 +49505,6 @@
       "offset": 1392,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/PhotoSelfieCaptureViewRepresentable.swift",
-      "kind": "StringLiteral",
-      "offset": 1632,
-      "length": 11,
-      "value": "\"DefinitiveIDWalletLibrary.Coordinator\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/KeystoreParamsV4.swift",
@@ -48824,13 +49596,6 @@
       "offset": 266,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/DocumentCaptureViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 181,
-      "length": 29,
-      "value": "\"DefinitiveIDWalletLibrary.DocumentCaptureViewController\""
     }
   ]
 }
