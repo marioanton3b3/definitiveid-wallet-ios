@@ -39780,6 +39780,79 @@
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Var",
+            "name": "CALLBACK_URL_SCHEME_NOT_SECURE",
+            "printedName": "CALLBACK_URL_SCHEME_NOT_SECURE",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Tuple",
+                "printedName": "(code: Swift.String, description: Swift.String)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary13ExceptionListV30CALLBACK_URL_SCHEME_NOT_SECURESS4code_SS11descriptiontvpZ",
+            "mangledName": "$s25DefinitiveIDWalletLibrary13ExceptionListV30CALLBACK_URL_SCHEME_NOT_SECURESS4code_SS11descriptiontvpZ",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(code: Swift.String, description: Swift.String)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary13ExceptionListV30CALLBACK_URL_SCHEME_NOT_SECURESS4code_SS11descriptiontvgZ",
+                "mangledName": "$s25DefinitiveIDWalletLibrary13ExceptionListV30CALLBACK_URL_SCHEME_NOT_SECURESS4code_SS11descriptiontvgZ",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "static": true,
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Struct",

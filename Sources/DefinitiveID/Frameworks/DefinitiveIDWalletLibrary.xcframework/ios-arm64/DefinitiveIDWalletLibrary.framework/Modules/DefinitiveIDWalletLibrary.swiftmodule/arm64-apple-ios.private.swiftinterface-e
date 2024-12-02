@@ -818,6 +818,7 @@ public struct ExceptionList {
   public static let PSC_ACCESS_DENIED: (code: Swift.String, description: Swift.String)
   public static let PSC_CERTIFICATE_ISSUANCE_ERROR: (code: Swift.String, description: Swift.String)
   public static let CREDENTIAL_FIELD_CREDENTIALKEYSFILTER_MANDATORY: (code: Swift.String, description: Swift.String)
+  public static let CALLBACK_URL_SCHEME_NOT_SECURE: (code: Swift.String, description: Swift.String)
 }
 public class PassportReaderWrapper {
   public init()
