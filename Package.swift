@@ -29,6 +29,26 @@ let package = Package(
         .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
             path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
+        .binaryTarget(
+            name: "ImageProcessing",
+            path: "Sources/DefinitiveID/Frameworks/ImageProcessing.xcframework"
+        ),
+        .binaryTarget(
+            name: "VDDocumentCapture",
+            path: "Sources/DefinitiveID/Frameworks/VDDocumentCapture.xcframework"
+        ),
+        .binaryTarget(
+            name: "VDLibrary",
+            path: "Sources/DefinitiveID/Frameworks/VDLibrary.xcframework"
+        ),
+        .binaryTarget(
+            name: "VDPhotoSelfieCapture",
+            path: "Sources/DefinitiveID/Frameworks/VDPhotoSelfieCapture.xcframework"
+        ),
+        .binaryTarget(
+            name: "SSZipArchive",
+            path: "Sources/DefinitiveID/Frameworks/SSZipArchive.xcframework"
+        ),
         .target(
             name: "DefinitiveID",
             dependencies: [
@@ -38,7 +58,12 @@ let package = Package(
                 .product(name: "Alamofire", package: "Alamofire"),
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
-                "NFCPassportReader"
+                "NFCPassportReader",
+                "ImageProcessing",
+                "VDDocumentCapture",
+                "VDLibrary",
+                "VDPhotoSelfieCapture",
+                "SSZipArchive"
             ]
         )
     ]
