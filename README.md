@@ -43,17 +43,14 @@ dependencies: [
     .package(url: "https://github.com/WiseTrust/DefinitiveIDWalletLibraryIOS", from: "5.1.3")
 ]
 ```
-Además de esto en [CocoaPods](https://cocoapods.org) necesitamos añadir:
+Además de esto necesitamos agregar manualmente las siguientes dependencias:
 
 ```ruby
- pod 'GRDB.swift' , '~> 5.26.1'
- pod 'SSZipArchive', '2.4.3'
- pod 'secp256k1.swift'
- ```
-Luego ejecutar:
-
-```ruby
-pod install
+ "ImageProcessing",
+ "VDDocumentCapture",
+ "VDLibrary",
+ "VDPhotoSelfieCapture",
+ "SSZipArchive"
  ```
 
 
