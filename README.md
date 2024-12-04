@@ -40,7 +40,7 @@ Agregar DefinitiveIDWalletLibrary como dependencia es tan fácil como agregarlo 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/WiseTrust/DefinitiveIDWalletLibraryIOS", from: "5.1.3")
+    .package(url: "https://github.com/WiseTrust/DefinitiveIDWalletLibraryIOS", from: "6.1.1")
 ]
 ```
 Además de esto necesitamos agregar manualmente las siguientes dependencias:
