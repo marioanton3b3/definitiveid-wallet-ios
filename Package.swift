@@ -26,10 +26,10 @@ let package = Package(
                  exact: "2.1.1"),
     ],
     targets: [
-        /*.binaryTarget(
+        .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
             path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
-        .binaryTarget(
+        /*.binaryTarget(
             name: "ImageProcessing",
             path: "Sources/DefinitiveID/Frameworks/ImageProcessing.xcframework"
         ),
