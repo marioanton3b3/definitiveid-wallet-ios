@@ -29,7 +29,7 @@ let package = Package(
         .binaryTarget(
             name: "DefinitiveIDWalletLibrary",
             path: "Sources/DefinitiveID/Frameworks/DefinitiveIDWalletLibrary.xcframework"),
-        .binaryTarget(
+        /*.binaryTarget(
             name: "ImageProcessing",
             path: "Sources/DefinitiveID/Frameworks/ImageProcessing.xcframework"
         ),
@@ -48,7 +48,7 @@ let package = Package(
         .binaryTarget(
             name: "SSZipArchive",
             path: "Sources/DefinitiveID/Frameworks/SSZipArchive.xcframework"
-        ),
+        ),*/
         .target(
             name: "DefinitiveID",
             dependencies: [
@@ -59,11 +59,11 @@ let package = Package(
                 .product(name: "SQLite", package: "SQLite.swift"),
                 .product(name: "Gzip", package: "GzipSwift"),
                 "NFCPassportReader",
-                "ImageProcessing",
+                /*"ImageProcessing",
                 "VDDocumentCapture",
                 "VDLibrary",
                 "VDPhotoSelfieCapture",
-                "SSZipArchive"
+                "SSZipArchive"*/
             ]
         )
     ]
