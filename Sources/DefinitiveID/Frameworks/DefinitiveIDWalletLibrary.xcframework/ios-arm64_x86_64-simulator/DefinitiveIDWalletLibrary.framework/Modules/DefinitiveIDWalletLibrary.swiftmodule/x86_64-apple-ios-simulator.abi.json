@@ -48504,35 +48504,35 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 475,
+      "offset": 479,
       "length": 20,
       "value": "\"walletlib.services\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "BooleanLiteral",
-      "offset": 1367,
+      "offset": 1421,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "BooleanLiteral",
-      "offset": 2678,
+      "offset": 2732,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6414,
+      "offset": 6609,
       "length": 12,
       "value": "\"text\/plain\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6435,
+      "offset": 6630,
       "length": 18,
       "value": "\"application\/json\""
     },
