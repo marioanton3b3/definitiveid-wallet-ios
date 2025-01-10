@@ -20999,6 +20999,116 @@
           },
           {
             "kind": "Var",
+            "name": "events",
+            "printedName": "events",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EventResult",
+                    "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                    "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventResult",
+                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventResult",
+                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "dictionaryParameters",
             "printedName": "dictionaryParameters",
             "children": [
@@ -29552,6 +29662,491 @@
         "moduleName": "DefinitiveIDWalletLibrary",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EventResult",
+        "printedName": "EventResult",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EventResult",
+                "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV6encode2toys7Encoder_p_tKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV",
+        "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LocaleResult",
+        "printedName": "LocaleResult",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocaleResult",
+                "printedName": "DefinitiveIDWalletLibrary.LocaleResult",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV6encode2toys7Encoder_p_tKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV",
+        "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TicketTypeResult",
+        "printedName": "TicketTypeResult",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TicketTypeResult",
+                "printedName": "DefinitiveIDWalletLibrary.TicketTypeResult",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV6encode2toys7Encoder_p_tKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV",
+        "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TicketResult",
+        "printedName": "TicketResult",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TicketResult",
+                "printedName": "DefinitiveIDWalletLibrary.TicketResult",
+                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV6encode2toys7Encoder_p_tKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV",
+        "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "EventsContainer",
+        "printedName": "EventsContainer",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EventsContainer",
+                "printedName": "DefinitiveIDWalletLibrary.EventsContainer",
+                "usr": "s:25DefinitiveIDWalletLibrary15EventsContainerV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:25DefinitiveIDWalletLibrary15EventsContainerV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary15EventsContainerV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary15EventsContainerV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary15EventsContainerV6encode2toys7Encoder_p_tKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:25DefinitiveIDWalletLibrary15EventsContainerV",
+        "mangledName": "$s25DefinitiveIDWalletLibrary15EventsContainerV",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          }
         ]
       },
       {

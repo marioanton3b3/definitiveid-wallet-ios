@@ -343,6 +343,7 @@ public struct User : Swift.Codable {
   public var birthPlaceCountryCode: Swift.String?
   public var birthPlacecountryName: Swift.String?
   public var kycBirthPlaceVerified: Swift.String?
+  public var events: DefinitiveIDWalletLibrary.EventResult?
   public var dictionaryParameters: Swift.Dictionary<Swift.String, Any> {
     get
   }
@@ -465,6 +466,26 @@ public enum CredentialStatus : Swift.String {
   public var rawValue: Swift.String {
     get
   }
+}
+public struct EventResult : Swift.Codable {
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct LocaleResult : Swift.Codable {
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct TicketTypeResult : Swift.Codable {
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct TicketResult : Swift.Codable {
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
+public struct EventsContainer : Swift.Codable {
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
 }
 public enum KeyAlgorithm {
   case rsa(signatureType: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature), ec(signatureType: DefinitiveIDWalletLibrary.KeyAlgorithm.Signature)
