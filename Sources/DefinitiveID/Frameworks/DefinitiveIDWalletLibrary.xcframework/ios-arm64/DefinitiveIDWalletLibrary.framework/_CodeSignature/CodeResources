@@ -6,7 +6,7 @@
 	<dict>
 		<key>Frameworks/ImageProcessing.framework/ImageProcessing</key>
 		<data>
-		ZpYMrGVL3/73qk+vICUZ3PeLVG4=
+		b7A8dz5Q+1v50eiJiFzPt3yTWPE=
 		</data>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/VDDocumentCapture</key>
 		<data>
-		AN2QISqLF0kmWMxRipH/geA6CoI=
+		1aZA7CE4XBVl9a+HHfEp2jR4Hqo=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3282,7 +3282,7 @@
 		</data>
 		<key>Frameworks/VDLibrary.framework/VDLibrary</key>
 		<data>
-		IDP5aWF3o9J6SyKHKC4Pg+p6Bi0=
+		gPAI0rjvo9cl0hZ+q/8028ZkroE=
 		</data>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
 		<data>
@@ -3366,7 +3366,7 @@
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/VDPhotoSelfieCapture</key>
 		<data>
-		J0t4QK/tbIdNO+RzzlqsbZSkvPk=
+		eQfJMaJOaFIQr6vZ1KLcntHsYvs=
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3514,11 +3514,11 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		4oGt3QIuLDkzw+jgvxrmY+yL6Ak=
+		fH6kHxRkQyE7VS4veB8l2r6wQ5s=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		5G4oV79/hsmmnYlsEqj3whhdc88=
+		kXltisncX255vZNlITC5A8oq3Fo=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
@@ -3526,11 +3526,11 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		5G4oV79/hsmmnYlsEqj3whhdc88=
+		kXltisncX255vZNlITC5A8oq3Fo=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		XGRAkwdfXeSpaJt+92rbAU1nF9g=
+		zOxXo7MBXV8exy8LClqhmWKr7Xc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -3551,7 +3551,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xilYUKsQvICBmH1psrvXeFX2y75rQnZORs7AZ2V7PAM=
+			4ltnOGHnURkz8flncNhz1DbBOZb70d/Pm/X0qb4aL3c=
 			</data>
 		</dict>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
@@ -3649,7 +3649,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PXr52THl3LDCzoJjYBoto/C1IY4s2HQJ9yOBm0XPKN0=
+			eHDiF5HDdch7g9TU3RAuA6/qih7bGXWdUtgSz6DoJSU=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
@@ -9284,7 +9284,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			F13t1JUMlXnYq0HW0o5GTd85qpeAKB7UDL/yCsD5XSQ=
+			8vcY8N5emAMc6q0cRCPpmZxC6fg8h0N1pd9x3NIh9hk=
 			</data>
 		</dict>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
@@ -9431,7 +9431,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			2bzdbfEG58T/Wu2sX5vkKZfJgR4oxyFz/BXHxvQgV9g=
+			qO7ENSRrqZgJwQUYGYx20rwjGXhGV6FkZi5PScDo0AM=
 			</data>
 		</dict>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
@@ -9683,14 +9683,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			MFJr6WGpNeiw/86wpmXt7BPapCnosRwHml8SoxR6d3U=
+			GlHHNXuCaXcvv8kI3rEvQvrVekQVA/T0IA+5m62Vuho=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			z9V6RefAgC/Ab9FcS2tT3gt7LCGLwZRw4mds3QfGfXs=
+			E66+WyRB85uvE6If9pOwZIIR74RPKbiFE8J2+cigeOY=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftdoc</key>
@@ -9704,14 +9704,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			z9V6RefAgC/Ab9FcS2tT3gt7LCGLwZRw4mds3QfGfXs=
+			E66+WyRB85uvE6If9pOwZIIR74RPKbiFE8J2+cigeOY=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			C2/T5a+niIrwrybpg/UD8+uwDFh5GmcjR+2CShdx/Cc=
+			78anY0xi1Hi2i75WLSsnrNO0iz+IKF5SaTGMTpcB2zM=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

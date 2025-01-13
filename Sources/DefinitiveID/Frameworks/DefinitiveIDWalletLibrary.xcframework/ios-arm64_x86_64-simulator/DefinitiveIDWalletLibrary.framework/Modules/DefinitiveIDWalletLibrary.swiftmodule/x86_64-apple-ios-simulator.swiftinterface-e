@@ -473,8 +473,8 @@ public struct EventResult : Swift.Codable {
   public var description: Swift.String?
   public var status: Swift.String?
   public var place: DefinitiveIDWalletLibrary.LocaleResult?
-  public var notBeforeDate: Foundation.Date?
-  public var notAfterDate: Foundation.Date?
+  public var notBeforeDate: Swift.String?
+  public var notAfterDate: Swift.String?
   public var taxType: Swift.String?
   public var taxRate: Swift.Float?
   public var feeRate: Swift.Float?
@@ -491,8 +491,8 @@ public struct LocaleResult : Swift.Codable {
   public var regionName: Swift.String?
   public var cityCode: Swift.String?
   public var cityName: Swift.String?
-  public var notBeforeDate: Foundation.Date?
-  public var notAfterDate: Foundation.Date?
+  public var notBeforeDate: Swift.String?
+  public var notAfterDate: Swift.String?
   public var taxType: Swift.String?
   public var taxRate: Swift.Float?
   public var feeRate: Swift.Float?
@@ -515,7 +515,7 @@ public struct TicketTypeResult : Swift.Codable {
 public struct TicketResult : Swift.Codable {
   public var idHash: Swift.String?
   public var status: Swift.String?
-  public var creationDate: Foundation.Date?
+  public var creationDate: Swift.String?
   public var section: Swift.String?
   public var row: Swift.String?
   public var seat: Swift.String?
