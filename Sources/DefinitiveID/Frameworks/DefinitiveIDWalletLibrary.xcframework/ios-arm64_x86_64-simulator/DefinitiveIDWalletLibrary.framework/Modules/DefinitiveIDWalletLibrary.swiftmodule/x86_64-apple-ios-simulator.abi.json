@@ -30802,21 +30802,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Foundation.Data?",
+                "printedName": "Swift.String?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -30833,21 +30833,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -30865,21 +30865,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -30896,8 +30896,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImage10Foundation4DataVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV9logoImageSSSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -30912,21 +30912,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Foundation.Data?",
+                "printedName": "Swift.String?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -30943,21 +30943,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -30975,21 +30975,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -31006,8 +31006,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImage10Foundation4DataVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV13featuredImageSSSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -32595,21 +32595,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Foundation.Data?",
+                "printedName": "Swift.String?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -32626,21 +32626,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -32658,21 +32658,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -32689,8 +32689,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImage10Foundation4DataVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV9logoImageSSSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -32705,21 +32705,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Foundation.Data?",
+                "printedName": "Swift.String?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -32736,21 +32736,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -32768,21 +32768,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -32799,8 +32799,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImage10Foundation4DataVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12LocaleResultV13featuredImageSSSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -33460,21 +33460,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Foundation.Data?",
+                "printedName": "Swift.String?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -33491,21 +33491,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -33523,21 +33523,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -33554,8 +33554,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImage10Foundation4DataVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -34325,21 +34325,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "Foundation.Data?",
+                "printedName": "Swift.String?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -34356,21 +34356,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -34388,21 +34388,21 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "Foundation.Data?",
+                    "printedName": "Swift.String?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -34419,8 +34419,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImage10Foundation4DataVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary12TicketResultV13featuredImageSSSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
