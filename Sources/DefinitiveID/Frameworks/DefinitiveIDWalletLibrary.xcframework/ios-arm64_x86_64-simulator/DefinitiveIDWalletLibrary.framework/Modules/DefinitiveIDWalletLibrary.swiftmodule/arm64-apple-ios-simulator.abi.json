@@ -21005,21 +21005,29 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                "printedName": "[DefinitiveIDWalletLibrary.EventResult]?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "EventResult",
-                    "printedName": "DefinitiveIDWalletLibrary.EventResult",
-                    "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                    "name": "Array",
+                    "printedName": "[DefinitiveIDWalletLibrary.EventResult]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventResult",
+                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                      }
+                    ],
+                    "usr": "s:Sa"
                   }
                 ],
                 "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvp",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "HasInitialValue",
@@ -21036,21 +21044,29 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                    "printedName": "[DefinitiveIDWalletLibrary.EventResult]?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "EventResult",
-                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
-                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                        "name": "Array",
+                        "printedName": "[DefinitiveIDWalletLibrary.EventResult]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "EventResult",
+                            "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                          }
+                        ],
+                        "usr": "s:Sa"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvg",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -21068,21 +21084,29 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Optional",
-                    "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                    "printedName": "[DefinitiveIDWalletLibrary.EventResult]?",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "EventResult",
-                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
-                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                        "name": "Array",
+                        "printedName": "[DefinitiveIDWalletLibrary.EventResult]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "EventResult",
+                            "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                          }
+                        ],
+                        "usr": "s:Sa"
                       }
                     ],
                     "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvs",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "set"
@@ -21099,8 +21123,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsAA11EventResultVSgvM",
+                "usr": "s:25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary4UserV6eventsSayAA11EventResultVGSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
@@ -22341,13 +22365,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
-                "printedName": "DefinitiveIDWalletLibrary.EventResult?",
+                "printedName": "[DefinitiveIDWalletLibrary.EventResult]?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "EventResult",
-                    "printedName": "DefinitiveIDWalletLibrary.EventResult",
-                    "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                    "name": "Array",
+                    "printedName": "[DefinitiveIDWalletLibrary.EventResult]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventResult",
+                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                      }
+                    ],
+                    "usr": "s:Sa"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -22355,8 +22387,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0x9PlaceCityT00x9PlaceCityI00x11PlaceRegionT00x11PlaceregionI00x12PlaceCountryT00x12PlacecountryI021kycBirthPlaceVerified6eventsACSbSg_SSSgSSA55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_10Foundation4DataVSgA59_A55_A55_A55_AA10EntityDataVSgSayA61_GSgA54_A54_A55_A55_A55_A55_A55_A55_A54_A54_A55_A55_A55_A55_A55_A59_A55_A55_A55_A55_A55_A55_A55_AA11EventResultVSgtcfc",
-            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0x9PlaceCityT00x9PlaceCityI00x11PlaceRegionT00x11PlaceregionI00x12PlaceCountryT00x12PlacecountryI021kycBirthPlaceVerified6eventsACSbSg_SSSgSSA55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_10Foundation4DataVSgA59_A55_A55_A55_AA10EntityDataVSgSayA61_GSgA54_A54_A55_A55_A55_A55_A55_A55_A54_A54_A55_A55_A55_A55_A55_A59_A55_A55_A55_A55_A55_A55_A55_AA11EventResultVSgtcfc",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0x9PlaceCityT00x9PlaceCityI00x11PlaceRegionT00x11PlaceregionI00x12PlaceCountryT00x12PlacecountryI021kycBirthPlaceVerified6eventsACSbSg_SSSgSSA55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_10Foundation4DataVSgA59_A55_A55_A55_AA10EntityDataVSgSayA61_GSgA54_A54_A55_A55_A55_A55_A55_A55_A54_A54_A55_A55_A55_A55_A55_A59_A55_A55_A55_A55_A55_A55_A55_SayAA11EventResultVGSgtcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV29agreeCommercialCommunications9loginName8password4name12firstSurname06secondM03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0uT04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateY0017partnerLastUpdateY018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaI021subscriptionAreaDoors018subscriptionSectorI020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionY022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0P8Verified0W8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0x9PlaceCityT00x9PlaceCityI00x11PlaceRegionT00x11PlaceregionI00x12PlaceCountryT00x12PlacecountryI021kycBirthPlaceVerified6eventsACSbSg_SSSgSSA55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_A55_10Foundation4DataVSgA59_A55_A55_A55_AA10EntityDataVSgSayA61_GSgA54_A54_A55_A55_A55_A55_A55_A55_A54_A54_A55_A55_A55_A55_A55_A59_A55_A55_A55_A55_A55_A55_A55_SayAA11EventResultVGSgtcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl"
@@ -31149,140 +31181,6 @@
             ]
           },
           {
-            "kind": "Var",
-            "name": "tickets",
-            "printedName": "tickets",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "[DefinitiveIDWalletLibrary.TicketResult]?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Array",
-                    "printedName": "[DefinitiveIDWalletLibrary.TicketResult]",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "TicketResult",
-                        "printedName": "DefinitiveIDWalletLibrary.TicketResult",
-                        "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
-                      }
-                    ],
-                    "usr": "s:Sa"
-                  }
-                ],
-                "usr": "s:Sq"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvp",
-            "moduleName": "DefinitiveIDWalletLibrary",
-            "declAttributes": [
-              "HasInitialValue",
-              "HasStorage",
-              "AccessControl"
-            ],
-            "hasStorage": true,
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "[DefinitiveIDWalletLibrary.TicketResult]?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Array",
-                        "printedName": "[DefinitiveIDWalletLibrary.TicketResult]",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "TicketResult",
-                            "printedName": "DefinitiveIDWalletLibrary.TicketResult",
-                            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
-                          }
-                        ],
-                        "usr": "s:Sa"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvg",
-                "moduleName": "DefinitiveIDWalletLibrary",
-                "implicit": true,
-                "accessorKind": "get"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Set",
-                "printedName": "Set()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  },
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "[DefinitiveIDWalletLibrary.TicketResult]?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Array",
-                        "printedName": "[DefinitiveIDWalletLibrary.TicketResult]",
-                        "children": [
-                          {
-                            "kind": "TypeNominal",
-                            "name": "TicketResult",
-                            "printedName": "DefinitiveIDWalletLibrary.TicketResult",
-                            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
-                          }
-                        ],
-                        "usr": "s:Sa"
-                      }
-                    ],
-                    "usr": "s:Sq"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvs",
-                "moduleName": "DefinitiveIDWalletLibrary",
-                "implicit": true,
-                "accessorKind": "set"
-              },
-              {
-                "kind": "Accessor",
-                "name": "Modify",
-                "printedName": "Modify()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary11EventResultV7ticketsSayAA06TicketE0VGSgvM",
-                "moduleName": "DefinitiveIDWalletLibrary",
-                "implicit": true,
-                "accessorKind": "_modify"
-              }
-            ]
-          },
-          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(from:)",
@@ -33556,6 +33454,140 @@
                 "declKind": "Accessor",
                 "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvM",
                 "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV13featuredImageSSSgvM",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "tickets",
+            "printedName": "tickets",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[DefinitiveIDWalletLibrary.TicketResult]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[DefinitiveIDWalletLibrary.TicketResult]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TicketResult",
+                        "printedName": "DefinitiveIDWalletLibrary.TicketResult",
+                        "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvp",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[DefinitiveIDWalletLibrary.TicketResult]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[DefinitiveIDWalletLibrary.TicketResult]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "TicketResult",
+                            "printedName": "DefinitiveIDWalletLibrary.TicketResult",
+                            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvg",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[DefinitiveIDWalletLibrary.TicketResult]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[DefinitiveIDWalletLibrary.TicketResult]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "TicketResult",
+                            "printedName": "DefinitiveIDWalletLibrary.TicketResult",
+                            "usr": "s:25DefinitiveIDWalletLibrary12TicketResultV"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvs",
+                "moduleName": "DefinitiveIDWalletLibrary",
+                "implicit": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary16TicketTypeResultV7ticketsSayAA0dF0VGSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "_modify"
