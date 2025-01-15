@@ -478,8 +478,8 @@ public struct EventResult : Swift.Codable {
   public var taxType: Swift.String?
   public var taxRate: Swift.Float?
   public var feeRate: Swift.Float?
-  public var logoImage: Swift.String?
-  public var featuredImage: Swift.String?
+  public var logoImage: Foundation.Data?
+  public var featuredImage: Foundation.Data?
   public var ticketTypes: [DefinitiveIDWalletLibrary.TicketTypeResult]?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
@@ -496,8 +496,8 @@ public struct LocaleResult : Swift.Codable {
   public var taxType: Swift.String?
   public var taxRate: Swift.Float?
   public var feeRate: Swift.Float?
-  public var logoImage: Swift.String?
-  public var featuredImage: Swift.String?
+  public var logoImage: Foundation.Data?
+  public var featuredImage: Foundation.Data?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -507,7 +507,7 @@ public struct TicketTypeResult : Swift.Codable {
   public var description: Swift.String?
   public var fiatPrice: Swift.Float?
   public var cryptoPrice: Swift.Float?
-  public var featuredImage: Swift.String?
+  public var featuredImage: Foundation.Data?
   public var tickets: [DefinitiveIDWalletLibrary.TicketResult]?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
@@ -519,7 +519,7 @@ public struct TicketResult : Swift.Codable {
   public var section: Swift.String?
   public var row: Swift.String?
   public var seat: Swift.String?
-  public var featuredImage: Swift.String?
+  public var featuredImage: Foundation.Data?
   public func encode(to encoder: any Swift.Encoder) throws
   public init(from decoder: any Swift.Decoder) throws
 }
@@ -1049,7 +1049,7 @@ public class DefinitiveIDController {
   public func deleteUser() throws
   public func getMyApplication() throws -> [DefinitiveIDWalletLibrary.EntityData]
   public func createIdentity() throws -> Swift.String?
-  public func listCredentials(did: Swift.String, status: DefinitiveIDWalletLibrary.CredentialStatus? = nil) throws -> [DefinitiveIDWalletLibrary.Credential]
+  public func listCredentials(did: Swift.String, status: DefinitiveIDWalletLibrary.CredentialStatus? = nil, forceCredentialUpdate: Swift.Bool? = false) throws -> [DefinitiveIDWalletLibrary.Credential]
   public func searchCredentials(did: Swift.String, name: Swift.String, status: DefinitiveIDWalletLibrary.CredentialStatus? = nil) throws -> [DefinitiveIDWalletLibrary.Credential]
   public func getCandidateCredential(token: Swift.String? = nil) throws -> [DefinitiveIDWalletLibrary.Credential]
   public func registerCredentials(did: Swift.String, credentialName: Swift.String, credentialKeysFilter: [Swift.String : Swift.String]? = nil, token: Swift.String? = nil) throws
