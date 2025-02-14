@@ -8068,6 +8068,16 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "DefinitiveIDWalletLibrary",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -51541,7 +51551,7 @@
           {
             "kind": "Function",
             "name": "registerPresentationQR",
-            "printedName": "registerPresentationQR(did:credentialsNameList:serviceProviderDid:presentationNotValidAfterDate:qrCodeImageWidth:qrCodeImageHeight:)",
+            "printedName": "registerPresentationQR(did:credentialsIdHashList:serviceProviderDid:presentationNotValidAfterDate:qrCodeImageWidth:qrCodeImageHeight:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -51579,9 +51589,18 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "String",
-                "printedName": "Swift.String",
-                "usr": "s:SS"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -51621,8 +51640,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC22registerPresentationQR3did19credentialsNameList18serviceProviderDid29presentationNotValidAfterDate16qrCodeImageWidth0tuV6HeightSays5UInt8VGSS_SaySSGSS10Foundation0S0VSiSgARtKF",
-            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC22registerPresentationQR3did19credentialsNameList18serviceProviderDid29presentationNotValidAfterDate16qrCodeImageWidth0tuV6HeightSays5UInt8VGSS_SaySSGSS10Foundation0S0VSiSgARtKF",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC22registerPresentationQR3did21credentialsIdHashList18serviceProviderDid29presentationNotValidAfterDate16qrCodeImageWidth0uvW6HeightSays5UInt8VGSS_SaySSGSSSg10Foundation0T0VSiSgAStKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC22registerPresentationQR3did21credentialsIdHashList18serviceProviderDid29presentationNotValidAfterDate16qrCodeImageWidth0uvW6HeightSays5UInt8VGSS_SaySSGSSSg10Foundation0T0VSiSgAStKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
@@ -53764,14 +53783,14 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6609,
+      "offset": 6604,
       "length": 12,
       "value": "\"text\/plain\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6630,
+      "offset": 6625,
       "length": 18,
       "value": "\"application\/json\""
     },
@@ -53836,7 +53855,7 @@
       "kind": "StringLiteral",
       "offset": 236,
       "length": 7,
-      "value": "\"6.1.2\""
+      "value": "\"6.2.0\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
@@ -54898,14 +54917,14 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "IntegerLiteral",
-      "offset": 12381,
+      "offset": 12390,
       "length": 3,
       "value": "800"
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "IntegerLiteral",
-      "offset": 12412,
+      "offset": 12421,
       "length": 3,
       "value": "800"
     },

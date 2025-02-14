@@ -1063,7 +1063,7 @@ public class DefinitiveIDController {
   public func presentationRequest(did: Swift.String, presentationRequestJWT: Foundation.URL) throws -> DefinitiveIDWalletLibrary.PresentationRequest?
   public func registerPresentation(did: Swift.String, credentials: [Swift.String]) throws
   public func registerPresentationNFC(did: Swift.String, credentials: [DefinitiveIDWalletLibrary.Credential]) throws
-  public func registerPresentationQR(did: Swift.String, credentialsNameList: [Swift.String], serviceProviderDid: Swift.String, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
+  public func registerPresentationQR(did: Swift.String, credentialsIdHashList: [Swift.String], serviceProviderDid: Swift.String? = nil, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
   public func getLibraryInfo() -> DefinitiveIDWalletLibrary.LibraryInfo
   public func getCountries() throws -> [DefinitiveIDWalletLibrary.Country]
   public func getProvinces(countryCode: Swift.String) throws -> [Swift.String]
