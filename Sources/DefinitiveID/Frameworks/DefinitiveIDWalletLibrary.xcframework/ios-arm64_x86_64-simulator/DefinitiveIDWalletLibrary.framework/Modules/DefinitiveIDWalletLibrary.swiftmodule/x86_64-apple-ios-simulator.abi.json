@@ -53783,14 +53783,14 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6604,
+      "offset": 6633,
       "length": 12,
       "value": "\"text\/plain\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6625,
+      "offset": 6654,
       "length": 18,
       "value": "\"application\/json\""
     },
