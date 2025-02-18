@@ -426,7 +426,7 @@ public enum TokenType : Swift.String {
   case SEND_USER_SMS_OTP
   case AUTHENTICATE_GUEST_USER
   case CHALLENGE_VERIDAS
-  case UNKNOW
+  case UNKNOWN
   public init?(rawValue: Swift.String)
   public typealias RawValue = Swift.String
   public var rawValue: Swift.String {

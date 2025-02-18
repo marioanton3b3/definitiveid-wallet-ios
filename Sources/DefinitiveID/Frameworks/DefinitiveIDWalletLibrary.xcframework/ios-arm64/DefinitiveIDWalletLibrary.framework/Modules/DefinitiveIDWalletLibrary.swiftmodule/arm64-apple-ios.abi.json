@@ -27930,8 +27930,8 @@
           },
           {
             "kind": "Var",
-            "name": "UNKNOW",
-            "printedName": "UNKNOW",
+            "name": "UNKNOWN",
+            "printedName": "UNKNOWN",
             "children": [
               {
                 "kind": "TypeFunc",
@@ -27961,8 +27961,8 @@
               }
             ],
             "declKind": "EnumElement",
-            "usr": "s:25DefinitiveIDWalletLibrary9TokenTypeO6UNKNOWyA2CmF",
-            "mangledName": "$s25DefinitiveIDWalletLibrary9TokenTypeO6UNKNOWyA2CmF",
+            "usr": "s:25DefinitiveIDWalletLibrary9TokenTypeO7UNKNOWNyA2CmF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary9TokenTypeO7UNKNOWNyA2CmF",
             "moduleName": "DefinitiveIDWalletLibrary"
           },
           {
@@ -53783,14 +53783,14 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6635,
+      "offset": 6544,
       "length": 12,
       "value": "\"text\/plain\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
-      "offset": 6656,
+      "offset": 6565,
       "length": 18,
       "value": "\"application\/json\""
     },
@@ -54714,9 +54714,9 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
       "kind": "StringLiteral",
-      "offset": 385,
-      "length": 8,
-      "value": "\"UNKNOW\""
+      "offset": 386,
+      "length": 9,
+      "value": "\"UNKNOWN\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Extensions\/Data+Ext.swift",
@@ -54833,7 +54833,7 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 1542,
+      "offset": 1526,
       "length": 5,
       "value": "false"
     },
