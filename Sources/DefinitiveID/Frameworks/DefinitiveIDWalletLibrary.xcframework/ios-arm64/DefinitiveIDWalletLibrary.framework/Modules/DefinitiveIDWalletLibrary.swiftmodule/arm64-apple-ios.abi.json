@@ -22408,7 +22408,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(loginName:name:firstSurname:secondSurname:nif:email:address:city:postalCode:province:country:telephone:birthDate:idExternal:telephone2:language:accountType:sex:provinceCode:bank:bankBranch:bankAccountControlDigit:bankAccount:bankIBANCode:bankReference:partnerCreateDate:partnerLastUpdateDate:subscriptionNumber:subscriptionOldNumber:subscriptionType:subscriptionFrequency:subscriptionPaidState:subscriptionAccessType:subscriptionAccessTypeDescription:subscriptionAreaName:subscriptionAreaDoors:subscriptionSectorName:subscriptionLocation:subscriptionRow:subscriptionSeat:subscriptionAcquisitionDate:subscriptionPermission:remarks:spouse:childrenNumber:photo:qr:userOrigin:subscriptionNotAfter:subscriptionNotBefore:issuer:serviceProvider:emailVerified:telephoneVerified:subscriptionMarkedPrice:subscriptionDiscount:subscriptionSellingPrice:payCreditCardNotAfter:payCreditCardLastDigits:payCreditCardType:kycMainDataVerified:kycAddressVerified:payHashCreditCard:payHashBizum:payHashPaypal:firebaseToken:reference:handwrittenSignature:birthPlaceCityCode:birthPlaceCityName:birthPlaceRegionCode:birthPlaceRegionName:birthPlaceCountryCode:birthPlaceCountryName:kycBirthPlaceVerified:)",
+            "printedName": "init(loginName:name:firstSurname:secondSurname:nif:email:address:city:postalCode:province:country:telephone:birthDate:idExternal:telephone2:language:accountType:sex:provinceCode:bank:bankBranch:bankAccountControlDigit:bankAccount:bankIBANCode:bankReference:partnerCreateDate:partnerLastUpdateDate:subscriptionNumber:subscriptionOldNumber:subscriptionType:subscriptionFrequency:subscriptionPaidState:subscriptionAccessType:subscriptionAccessTypeDescription:subscriptionAreaName:subscriptionAreaDoors:subscriptionSectorName:subscriptionLocation:subscriptionRow:subscriptionSeat:subscriptionAcquisitionDate:subscriptionPermission:remarks:spouse:childrenNumber:photo:qr:userOrigin:subscriptionNotAfter:subscriptionNotBefore:issuer:serviceProvider:emailVerified:telephoneVerified:subscriptionMarkedPrice:subscriptionDiscount:subscriptionSellingPrice:payCreditCardNotAfter:payCreditCardLastDigits:payCreditCardType:kycMainDataVerified:kycAddressVerified:payHashCreditCard:payHashBizum:payHashPaypal:firebaseToken:reference:handwrittenSignature:birthPlaceCityCode:birthPlaceCityName:birthPlaceRegionCode:birthPlaceRegionName:birthPlaceCountryCode:birthPlaceCountryName:kycBirthPlaceVerified:events:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -23548,11 +23548,34 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[DefinitiveIDWalletLibrary.EventResult]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[DefinitiveIDWalletLibrary.EventResult]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventResult",
+                        "printedName": "DefinitiveIDWalletLibrary.EventResult",
+                        "usr": "s:25DefinitiveIDWalletLibrary11EventResultV"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0t9PlaceCityP00t9PlaceCityF00t11PlaceRegionP00t11PlaceRegionF00t12PlaceCountryP00t12PlaceCountryF021kycBirthPlaceVerifiedACSSSg_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_10Foundation4DataVSgA55_A51_A51_A51_AA10EntityDataVSgSayA57_GSgSbSgA61_A51_A51_A51_A51_A51_A51_A61_A61_A51_A51_A51_A51_A51_A55_A51_A51_A51_A51_A51_A51_A51_tcfc",
-            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0t9PlaceCityP00t9PlaceCityF00t11PlaceRegionP00t11PlaceRegionF00t12PlaceCountryP00t12PlaceCountryF021kycBirthPlaceVerifiedACSSSg_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_A51_10Foundation4DataVSgA55_A51_A51_A51_AA10EntityDataVSgSayA57_GSgSbSgA61_A51_A51_A51_A51_A51_A51_A61_A61_A51_A51_A51_A51_A51_A55_A51_A51_A51_A51_A51_A51_A51_tcfc",
+            "usr": "s:25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0t9PlaceCityP00t9PlaceCityF00t11PlaceRegionP00t11PlaceRegionF00t12PlaceCountryP00t12PlaceCountryF021kycBirthPlaceVerified6eventsACSSSg_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_10Foundation4DataVSgA56_A52_A52_A52_AA10EntityDataVSgSayA58_GSgSbSgA62_A52_A52_A52_A52_A52_A52_A62_A62_A52_A52_A52_A52_A52_A56_A52_A52_A52_A52_A52_A52_A52_SayAA11EventResultVGSgtcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary4UserV9loginName4name12firstSurname06secondI03nif5email7address4city10postalCode8province7country9telephone9birthDate10idExternal10telephone28language11accountType3sex0qP04bank10bankBranch23bankAccountControlDigit11bankAccount12bankIBANCode13bankReference013partnerCreateU0017partnerLastUpdateU018subscriptionNumber21subscriptionOldNumber16subscriptionType21subscriptionFrequency21subscriptionPaidState22subscriptionAccessType33subscriptionAccessTypeDescription016subscriptionAreaF021subscriptionAreaDoors018subscriptionSectorF020subscriptionLocation15subscriptionRow16subscriptionSeat023subscriptionAcquisitionU022subscriptionPermission7remarks6spouse14childrenNumber5photo2qr10userOrigin20subscriptionNotAfter21subscriptionNotBefore6issuer15serviceProvider0L8Verified0S8Verified23subscriptionMarkedPrice20subscriptionDiscount24subscriptionSellingPrice21payCreditCardNotAfter23payCreditCardLastDigits17payCreditCardType19kycMainDataVerified18kycAddressVerified17payHashCreditCard12payHashBizum13payHashPaypal13firebaseToken9reference20handwrittenSignature0t9PlaceCityP00t9PlaceCityF00t11PlaceRegionP00t11PlaceRegionF00t12PlaceCountryP00t12PlaceCountryF021kycBirthPlaceVerified6eventsACSSSg_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_A52_10Foundation4DataVSgA56_A52_A52_A52_AA10EntityDataVSgSayA58_GSgSbSgA62_A52_A52_A52_A52_A52_A52_A62_A62_A52_A52_A52_A52_A52_A56_A52_A52_A52_A52_A52_A52_A52_SayAA11EventResultVGSgtcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
@@ -54833,7 +54856,7 @@
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 1559,
+      "offset": 1609,
       "length": 5,
       "value": "false"
     },
