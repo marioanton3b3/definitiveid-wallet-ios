@@ -3514,7 +3514,7 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		B57ijqzky6g1bZvHUrvUbuODBzU=
+		Y1JQODtXMSgOGBSE8jEV92JiL1E=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -3534,7 +3534,7 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		B57ijqzky6g1bZvHUrvUbuODBzU=
+		Y1JQODtXMSgOGBSE8jEV92JiL1E=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -9703,7 +9703,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			x2NzcM7ORdlNwRsp0QuTadlBmulHqgIRIVRG+ZeLK7s=
+			e6iWo1hi8Lx/WVhSri1OQNPXar1sk0n4rrpe6GLa42A=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -9738,7 +9738,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			x2NzcM7ORdlNwRsp0QuTadlBmulHqgIRIVRG+ZeLK7s=
+			e6iWo1hi8Lx/WVhSri1OQNPXar1sk0n4rrpe6GLa42A=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
