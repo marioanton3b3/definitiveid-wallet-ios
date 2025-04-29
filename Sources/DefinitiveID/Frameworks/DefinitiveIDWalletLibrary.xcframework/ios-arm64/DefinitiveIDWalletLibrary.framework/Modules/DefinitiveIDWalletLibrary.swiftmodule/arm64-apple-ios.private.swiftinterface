@@ -1063,7 +1063,7 @@ public class DefinitiveIDController {
   public func presentationRequest(did: Swift.String, presentationRequestJWT: Foundation.URL) throws -> DefinitiveIDWalletLibrary.PresentationRequest?
   public func registerPresentation(did: Swift.String, credentials: [Swift.String]) throws
   public func registerPresentationNFC(did: Swift.String, credentials: [DefinitiveIDWalletLibrary.Credential]) throws
-  public func registerPresentationQR(did: Swift.String, credentialsIdHashList: [Swift.String], serviceProviderDid: Swift.String? = nil, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
+  public func registerPresentationQR(did: Swift.String, credentialsNameList: [Swift.String], serviceProviderDid: Swift.String, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
   public func getLibraryInfo() -> DefinitiveIDWalletLibrary.LibraryInfo
   public func getCountries() throws -> [DefinitiveIDWalletLibrary.Country]
   public func getProvinces(countryCode: Swift.String) throws -> [Swift.String]
@@ -1076,6 +1076,8 @@ public class DefinitiveIDController {
   public func verifyKYCStepTwo(facePhotoSelfie: [Swift.UInt8], facePhotoSelfieAlive: [Swift.UInt8]? = nil, faceVideoSelfie: [Swift.UInt8]? = nil, faceVideoAnnotations: [Swift.UInt8]? = nil, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func loginSAML(firebaseToken: Swift.String) throws
   public func readPassport(supportNumber: Swift.String, dateOfBirth: Foundation.Date, dateOfExpiry: Foundation.Date) async throws -> DefinitiveIDWalletLibrary.Passport
+  public func biometricCanAuthenticate() -> Swift.Bool
+  public func biometricAuthentication(localizedReason: Swift.String) async throws -> Swift.Bool
   @objc deinit
 }
 @objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency public class DocumentCaptureViewController : UIKit.UIViewController {
