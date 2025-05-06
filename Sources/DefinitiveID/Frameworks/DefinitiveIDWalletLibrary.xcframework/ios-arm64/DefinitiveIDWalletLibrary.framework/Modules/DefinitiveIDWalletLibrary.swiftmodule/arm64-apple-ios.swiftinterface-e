@@ -453,6 +453,7 @@ public struct Credential : Swift.Hashable {
   public let credentialJwt: Swift.String?
   public let credentialHash: Swift.String?
   public let credentialKeysFilter: [Swift.String : Swift.String]?
+  public let cbor: Swift.String?
   public func hash(into hasher: inout Swift.Hasher)
   public static func == (a: DefinitiveIDWalletLibrary.Credential, b: DefinitiveIDWalletLibrary.Credential) -> Swift.Bool
   public var hashValue: Swift.Int {
@@ -654,6 +655,10 @@ extension DefinitiveIDWalletLibrary.CredentialModelCD {
     @objc set
   }
   @objc @NSManaged dynamic public var value: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var cbor: Swift.String? {
     @objc get
     @objc set
   }
@@ -1063,8 +1068,9 @@ public class DefinitiveIDController {
   public func presentationRequest(did: Swift.String, presentationRequestJWT: Foundation.URL) throws -> DefinitiveIDWalletLibrary.PresentationRequest?
   public func registerPresentation(did: Swift.String, credentials: [Swift.String]) throws
   public func registerPresentationNFC(did: Swift.String, credentials: [DefinitiveIDWalletLibrary.Credential]) throws
-  public func registerPresentationQR(did: Swift.String, credentialsNameList: [Swift.String], serviceProviderDid: Swift.String, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
+  public func registerPresentationQR(did: Swift.String, credentialsIdHashList: [Swift.String], serviceProviderDid: Swift.String? = nil, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
   public func getLibraryInfo() -> DefinitiveIDWalletLibrary.LibraryInfo
+  public func updateExternalInformation(externalSource: Swift.String) throws
   public func getCountries() throws -> [DefinitiveIDWalletLibrary.Country]
   public func getProvinces(countryCode: Swift.String) throws -> [Swift.String]
   public func getCities(countryCode: Swift.String) throws -> [Swift.String]
