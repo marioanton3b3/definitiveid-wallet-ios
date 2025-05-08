@@ -51877,8 +51877,8 @@
           },
           {
             "kind": "Function",
-            "name": "updateExternalInformation",
-            "printedName": "updateExternalInformation(externalSource:)",
+            "name": "updateExternalInformationMyUser",
+            "printedName": "updateExternalInformationMyUser(externalSource:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -51893,8 +51893,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC25updateExternalInformation14externalSourceySS_tKF",
-            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC25updateExternalInformation14externalSourceySS_tKF",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC31updateExternalInformationMyUser14externalSourceySS_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC31updateExternalInformationMyUser14externalSourceySS_tKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
@@ -54137,7 +54137,7 @@
       "kind": "StringLiteral",
       "offset": 236,
       "length": 7,
-      "value": "\"6.2.0\""
+      "value": "\"6.2.2\""
     },
     {
       "filePath": "\/Users\/wisesecurityglobal\/Documents\/SVN\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
