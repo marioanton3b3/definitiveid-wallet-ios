@@ -341,6 +341,7 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary17CredentialModelCD")
 @property (nonatomic, copy) NSString * _Nullable subjectDid;
 @property (nonatomic, copy) NSString * _Nullable subjectStatus;
 @property (nonatomic, copy) NSString * _Nullable value;
+@property (nonatomic, copy) NSString * _Nullable cbor;
 @property (nonatomic, strong) PresentationModelCD * _Nullable presentationModelCD;
 - (void)willSave;
 @end
@@ -829,6 +830,7 @@ SWIFT_CLASS("_TtC25DefinitiveIDWalletLibrary17CredentialModelCD")
 @property (nonatomic, copy) NSString * _Nullable subjectDid;
 @property (nonatomic, copy) NSString * _Nullable subjectStatus;
 @property (nonatomic, copy) NSString * _Nullable value;
+@property (nonatomic, copy) NSString * _Nullable cbor;
 @property (nonatomic, strong) PresentationModelCD * _Nullable presentationModelCD;
 - (void)willSave;
 @end
