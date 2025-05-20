@@ -454,6 +454,7 @@ public struct Credential : Swift.Hashable {
   public let credentialHash: Swift.String?
   public let credentialKeysFilter: [Swift.String : Swift.String]?
   public let cbor: Swift.String?
+  public let registerDate: Foundation.Date?
   public func hash(into hasher: inout Swift.Hasher)
   public static func == (a: DefinitiveIDWalletLibrary.Credential, b: DefinitiveIDWalletLibrary.Credential) -> Swift.Bool
   public var hashValue: Swift.Int {
