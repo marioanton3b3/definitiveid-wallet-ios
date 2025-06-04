@@ -58055,1288 +58055,1288 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/Presentation.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/Presentation.swift",
       "kind": "StringLiteral",
       "offset": 817,
       "length": 18,
       "value": "\"DELETEDBYSUBJECT\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/Presentation.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/Presentation.swift",
       "kind": "StringLiteral",
       "offset": 854,
       "length": 9,
       "value": "\"REVOKED\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/PhotoSelfieCaptureViewController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/PhotoSelfieCaptureViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 271,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Extensions\/String+Ext.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Extensions\/String+Ext.swift",
       "kind": "IntegerLiteral",
       "offset": 1338,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
       "offset": 479,
       "length": 20,
       "value": "\"walletlib.services\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "BooleanLiteral",
       "offset": 1421,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "BooleanLiteral",
       "offset": 2732,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
       "offset": 6544,
       "length": 12,
       "value": "\"text\/plain\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Webservice\/ApiRestServices.swift",
       "kind": "StringLiteral",
       "offset": 6565,
       "length": 18,
       "value": "\"application\/json\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "StringLiteral",
       "offset": 207,
       "length": 60,
       "value": "\"123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Base58.swift",
       "kind": "IntegerLiteral",
       "offset": 310,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
       "kind": "StringLiteral",
       "offset": 180,
       "length": 9,
       "value": "\"WISE_ID\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
       "kind": "StringLiteral",
       "offset": 202,
       "length": 13,
       "value": "\"ALASTRIA_ID\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Data\/Identity\/BlockChainModel.swift",
       "kind": "StringLiteral",
       "offset": 227,
       "length": 12,
       "value": "\"ANDORRA_ID\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 2135,
       "length": 4,
       "value": "0x30"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
       "kind": "IntegerLiteral",
       "offset": 2172,
       "length": 4,
       "value": "0x31"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequest.swift",
       "kind": "Array",
       "offset": 2223,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 236,
       "length": 7,
       "value": "\"6.2.0\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 277,
       "length": 6,
       "value": "\"15.0\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 315,
       "length": 5,
       "value": "\"5.0\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 343,
       "length": 27,
       "value": "\"DefinitiveIDWalletLibrary\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 398,
       "length": 22,
       "value": "\"Wise Security Global\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 465,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 512,
       "length": 6,
       "value": "600000"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 563,
       "length": 11,
       "value": "83584648538"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 606,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 660,
       "length": 44,
       "value": "\"0xaa37136a6B5959EC885ed4Bb493Ac520e3b19D76\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 757,
       "length": 44,
       "value": "\"0x036e746B02F92afafbf909Bf53DE7c81900F1926\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 856,
       "length": 44,
       "value": "\"0x0B13a0FAE3c7e70B06f2de83cBfB637CF241aa67\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 938,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "IntegerLiteral",
       "offset": 981,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1016,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1048,
       "length": 12,
       "value": "\"dd\/MM\/yyyy\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1095,
       "length": 18,
       "value": "\"dd\/MM\/yyyy HH:mm\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1153,
       "length": 21,
       "value": "\"yyyy-MM-dd HH:mm:ss\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1474,
       "length": 4,
       "value": "\"EC\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "BooleanLiteral",
       "offset": 1517,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1567,
       "length": 29,
       "value": "\"KYC.LIVENESS_DETECTION.MODE\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "Array",
       "offset": 1639,
       "length": 81,
       "value": "[\"Address\", \"City\", \"Region\", \"Country\", \"Name\", \"FirstSurname\", \"SecondSurname\"]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1770,
       "length": 10,
       "value": "\"Identity\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1818,
       "length": 10,
       "value": "\"Identity\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1866,
       "length": 17,
       "value": "\"Identity\/Issuer\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1917,
       "length": 12,
       "value": "\"Credential\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 1962,
       "length": 12,
       "value": "\"Credential\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2010,
       "length": 29,
       "value": "\"Credential\/Revoke\/BySubject\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2077,
       "length": 14,
       "value": "\"Presentation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2126,
       "length": 33,
       "value": "\"Presentation\/Register\/BySubject\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2197,
       "length": 31,
       "value": "\"Presentation\/Revoke\/BySubject\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2258,
       "length": 13,
       "value": "\"Public\/User\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2300,
       "length": 13,
       "value": "\"User\/MyUser\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2344,
       "length": 13,
       "value": "\"User\/MyUser\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2396,
       "length": 21,
       "value": "\"User\/MyUser\/Partial\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2447,
       "length": 13,
       "value": "\"User\/MyUser\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2500,
       "length": 29,
       "value": "\"Public\/User\/RestorePassword\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2563,
       "length": 13,
       "value": "\"Application\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2615,
       "length": 12,
       "value": "\"Credential\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2671,
       "length": 27,
       "value": "\"Token\/MyAuthenticateToken\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2742,
       "length": 27,
       "value": "\"Token\/MyAuthenticateToken\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2806,
       "length": 16,
       "value": "\"SubjectWallets\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2855,
       "length": 23,
       "value": "\"Identity\/getNextNonce\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2924,
       "length": 14,
       "value": "\"Presentation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 2970,
       "length": 46,
       "value": "\"Public\/CountriesProvincesAndCities\/Countries\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3048,
       "length": 46,
       "value": "\"Public\/CountriesProvincesAndCities\/Provinces\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3123,
       "length": 43,
       "value": "\"Public\/CountriesProvincesAndCities\/Cities\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3199,
       "length": 26,
       "value": "\"Public\/User\/SendEmailOTP\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3260,
       "length": 21,
       "value": "\"User\/VerifyEmailOTP\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3312,
       "length": 17,
       "value": "\"User\/SendSMSOTP\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3362,
       "length": 19,
       "value": "\"User\/VerifySMSOTP\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3419,
       "length": 23,
       "value": "\"User\/VerifyKYCStepOne\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3480,
       "length": 23,
       "value": "\"User\/VerifyKYCStepTwo\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3532,
       "length": 19,
       "value": "\"Public\/SAML\/login\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3592,
       "length": 32,
       "value": "\"SubjectWallets\/X509Certificate\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3651,
       "length": 6,
       "value": "\"Info\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3696,
       "length": 33,
       "value": "\"User\/MyUser\/ExternalInformation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3761,
       "length": 19,
       "value": "\"Company\/Companies\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3815,
       "length": 21,
       "value": "\"Company\/MyCompanies\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 3917,
       "length": 40,
       "value": "\"https:\/\/www.w3.org\/2018\/credentials\/v1\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4025,
       "length": 51,
       "value": "\"https:\/\/alastria.github.io\/identity\/credential\/v1\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4140,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4215,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4260,
       "length": 4,
       "value": "\"vc\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4302,
       "length": 19,
       "value": "\"credentialSubject\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4344,
       "length": 6,
       "value": "\"type\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4387,
       "length": 18,
       "value": "\"levelOfAssurance\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4447,
       "length": 24,
       "value": "\"VerifiablePresentation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4522,
       "length": 32,
       "value": "\"AlastriaVerifiablePresentation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4618,
       "length": 24,
       "value": "\"createAlastriaIdentity\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4684,
       "length": 22,
       "value": "\"addSubjectCredential\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4750,
       "length": 25,
       "value": "\"deleteSubjectCredential\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4818,
       "length": 24,
       "value": "\"addSubjectPresentation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4888,
       "length": 27,
       "value": "\"updateSubjectPresentation\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4941,
       "length": 8,
       "value": "\"addKey\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 4981,
       "length": 14,
       "value": "\"delegateCall\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5067,
       "length": 11,
       "value": "\"publicKey\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5126,
       "length": 22,
       "value": "\"addPublicKeyCallData\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5191,
       "length": 23,
       "value": "\"subjectCredentialHash\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5256,
       "length": 5,
       "value": "\"URI\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5306,
       "length": 25,
       "value": "\"subjectPresentationHash\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5375,
       "length": 5,
       "value": "\"URI\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5427,
       "length": 8,
       "value": "\"status\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5474,
       "length": 14,
       "value": "\"_destination\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5521,
       "length": 8,
       "value": "\"_value\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Constants.swift",
       "kind": "StringLiteral",
       "offset": 5561,
       "length": 7,
       "value": "\"_name\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Utils.swift",
       "kind": "IntegerLiteral",
       "offset": 1635,
       "length": 3,
       "value": "128"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 204,
       "length": 6,
       "value": "\"🔍\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 232,
       "length": 6,
       "value": "\"🐛\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 259,
       "length": 8,
       "value": "\"ℹ️\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 290,
       "length": 6,
       "value": "\"📌\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 320,
       "length": 8,
       "value": "\"⚠️\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 350,
       "length": 5,
       "value": "\"❌\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Logger.swift",
       "kind": "StringLiteral",
       "offset": 380,
       "length": 6,
       "value": "\"🚨\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "Array",
       "offset": 188,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "Array",
       "offset": 223,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "Array",
       "offset": 268,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "Array",
       "offset": 312,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "Array",
       "offset": 347,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 380,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 423,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 466,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Company\/DTOs\/Requests\/CompaniesRequest.swift",
       "kind": "BooleanLiteral",
       "offset": 511,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Log\/DebugDescription.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Log\/DebugDescription.swift",
       "kind": "Array",
       "offset": 1074,
       "length": 23,
       "value": "[\"json\", \"xml\", \"text\"]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Log\/DebugDescription.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Log\/DebugDescription.swift",
       "kind": "IntegerLiteral",
       "offset": 1148,
       "length": 7,
       "value": "100000"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "BooleanLiteral",
       "offset": 323,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "StringLiteral",
       "offset": 2124,
       "length": 11,
       "value": "\"web3swift\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "StringLiteral",
       "offset": 2155,
       "length": 13,
       "value": "\"aes-128-cbc\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "StringLiteral",
       "offset": 2494,
       "length": 11,
       "value": "\"web3swift\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "StringLiteral",
       "offset": 2525,
       "length": 13,
       "value": "\"aes-128-cbc\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 2928,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 2941,
       "length": 4,
       "value": "4096"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 2956,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 2968,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "StringLiteral",
       "offset": 2989,
       "length": 13,
       "value": "\"aes-128-cbc\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 5531,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 5544,
       "length": 4,
       "value": "4096"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 5559,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "IntegerLiteral",
       "offset": 5571,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/AlastriaKeystoreV3.swift",
       "kind": "BooleanLiteral",
       "offset": 10515,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
       "kind": "IntegerLiteral",
       "offset": 411,
       "length": 3,
       "value": "256"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
       "kind": "StringLiteral",
       "offset": 450,
       "length": 13,
       "value": "\"aes-128-ctr\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/WalletManager.swift",
       "kind": "BooleanLiteral",
       "offset": 1097,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
       "kind": "StringLiteral",
       "offset": 173,
       "length": 6,
       "value": "\"NONE\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
       "kind": "StringLiteral",
       "offset": 190,
       "length": 8,
       "value": "\"SIMPLE\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/LiveMode.swift",
       "kind": "StringLiteral",
       "offset": 206,
       "length": 5,
       "value": "\"PRO\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
       "kind": "Array",
       "offset": 511,
       "length": 200,
       "value": "[0x78a3, 0x1359, 0x4dca, 0x75eb, 0xd8ab, 0x4141, 0x0a4d, 0x0070, 0xe898, 0x7779, 0x4079, 0x8cc7, 0xfe73, 0x2b6f, 0x6cee, 0x5203]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/Solana\/NaclLowLevel.swift",
       "kind": "Array",
       "offset": 736,
       "length": 201,
       "value": "[0xa0b0, 0x4a0e, 0x1b27, 0xc4ee, 0xe478, 0xad2f, 0x1806, 0x2f43, 0xd7a7, 0x3dfb, 0x0099, 0x2b4d, 0xdf0b, 0x4fc1, 0x2480, 0x2b83]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationJWT.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationJWT.swift",
       "kind": "StringLiteral",
       "offset": 755,
       "length": 10,
       "value": "\"@context\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Extensions\/Date+Ext.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Extensions\/Date+Ext.swift",
       "kind": "StringLiteral",
       "offset": 192,
       "length": 8,
       "value": "\"yyMMdd\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/NFC\/Utils\/PassportUtils.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/NFC\/Utils\/PassportUtils.swift",
       "kind": "IntegerLiteral",
       "offset": 230,
       "length": 5,
       "value": "-3600"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
       "kind": "StringLiteral",
       "offset": 189,
       "length": 23,
       "value": "\"VERIFY_USER_EMAIL_OTP\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
       "kind": "StringLiteral",
       "offset": 242,
       "length": 19,
       "value": "\"SEND_USER_SMS_OTP\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
       "kind": "StringLiteral",
       "offset": 297,
       "length": 25,
       "value": "\"AUTHENTICATE_GUEST_USER\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
       "kind": "StringLiteral",
       "offset": 352,
       "length": 14,
       "value": "\"SELFIE_TOKEN\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/Remote\/TokenData.swift",
       "kind": "StringLiteral",
       "offset": 386,
       "length": 9,
       "value": "\"UNKNOWN\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Extensions\/Data+Ext.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Extensions\/Data+Ext.swift",
       "kind": "Array",
       "offset": 299,
       "length": 2,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 593,
       "length": 78,
       "value": "[0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 0x01, 0x01, 0x01, 0x05, 0x00]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 781,
       "length": 81,
       "value": "[0x30, 0x0D, 0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 1, 1, 5, 0x05, 0x00]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 975,
       "length": 84,
       "value": "[0x30, 0x0D, 0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 1, 1, 0x0B, 0x05, 0x00]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 1172,
       "length": 84,
       "value": "[0x30, 0x0D, 0x06, 0x09, 0x2A, 0x86, 0x48, 0x86, 0xF7, 0x0D, 1, 1, 0x0D, 0x05, 0x00]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 1309,
       "length": 60,
       "value": "[0x06, 0x08, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x03, 0x01, 0x07]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 1407,
       "length": 54,
       "value": "[0x06, 0x07, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x02, 0x01]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 1517,
       "length": 66,
       "value": "[0x30, 0x09, 0x06, 0x07, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x04, 0x01]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 1697,
       "length": 72,
       "value": "[0x30, 0x0A, 0x06, 0x08, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x04, 0x03, 0x02]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/Crypto\/CSR\/CertificateSigningRequestConstants.swift",
       "kind": "Array",
       "offset": 1879,
       "length": 72,
       "value": "[0x30, 0x0A, 0x06, 0x08, 0x2A, 0x86, 0x48, 0xCE, 0x3D, 0x04, 0x03, 0x04]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
       "kind": "StringLiteral",
       "offset": 759,
       "length": 10,
       "value": "\"@context\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Presentation\/PresentationRequestJWT.swift",
       "kind": "StringLiteral",
       "offset": 1070,
       "length": 10,
       "value": "\"@context\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/KeychainHelper.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/walletlib\/Utils\/KeychainHelper.swift",
       "kind": "StringLiteral",
       "offset": 251,
       "length": 36,
       "value": "\"com.wise.DefinitiveIDWalletLibrary\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Credential\/Remote\/CredentialJWT.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/Credential\/Remote\/CredentialJWT.swift",
       "kind": "StringLiteral",
       "offset": 584,
       "length": 10,
       "value": "\"@context\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
       "kind": "BooleanLiteral",
       "offset": 375,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
       "kind": "BooleanLiteral",
       "offset": 1151,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Data\/User\/UserRepository.swift",
       "kind": "BooleanLiteral",
       "offset": 1525,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/KeystoreParamsV4.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Crypto\/KeystoreParamsV4.swift",
       "kind": "IntegerLiteral",
       "offset": 1666,
       "length": 2,
       "value": "32"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
       "kind": "Dictionary",
       "offset": 1726,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
       "kind": "BooleanLiteral",
       "offset": 2509,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
       "kind": "BooleanLiteral",
       "offset": 2542,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
       "kind": "BooleanLiteral",
       "offset": 2571,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/PasswordGenerator.swift",
       "kind": "IntegerLiteral",
       "offset": 2591,
       "length": 2,
       "value": "16"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "StringLiteral",
       "offset": 273,
       "length": 14,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "StringLiteral",
       "offset": 286,
       "length": 2,
       "value": "\"\""
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "IntegerLiteral",
       "offset": 1452,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "BooleanLiteral",
       "offset": 4610,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "BooleanLiteral",
       "offset": 6477,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "IntegerLiteral",
       "offset": 12534,
       "length": 3,
       "value": "800"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/DefinitiveIDController.swift",
       "kind": "IntegerLiteral",
       "offset": 12565,
       "length": 3,
       "value": "800"
     },
     {
-      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/DefinitiveIDWalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/DocumentCaptureViewController.swift",
+      "filePath": "\/Users\/alberto.acevedo\/Documents\/Projects\/WalletLibraryIOS\/DefinitiveIDWalletLibrary\/WalletLib\/Utils\/Veridas\/DocumentCaptureViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 266,
       "length": 5,
