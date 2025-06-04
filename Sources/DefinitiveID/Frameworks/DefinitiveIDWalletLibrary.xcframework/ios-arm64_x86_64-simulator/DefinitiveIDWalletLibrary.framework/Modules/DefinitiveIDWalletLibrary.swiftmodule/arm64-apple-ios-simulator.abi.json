@@ -55918,8 +55918,8 @@
           },
           {
             "kind": "Function",
-            "name": "updateExternalInformation",
-            "printedName": "updateExternalInformation(externalSource:)",
+            "name": "updateExternalInformationMyUser",
+            "printedName": "updateExternalInformationMyUser(externalSource:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -55934,8 +55934,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC25updateExternalInformation14externalSourceySS_tKF",
-            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC25updateExternalInformation14externalSourceySS_tKF",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC31updateExternalInformationMyUser14externalSourceySS_tKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC31updateExternalInformationMyUser14externalSourceySS_tKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
@@ -56490,6 +56490,37 @@
             "declKind": "Func",
             "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC23biometricAuthentication15localizedReasonSbSS_tYaKF",
             "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC23biometricAuthentication15localizedReasonSbSS_tYaKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getMyCompanies",
+            "printedName": "getMyCompanies()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DefinitiveIDWalletLibrary.Companies?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Companies",
+                    "printedName": "DefinitiveIDWalletLibrary.Companies",
+                    "usr": "s:25DefinitiveIDWalletLibrary9CompaniesV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC14getMyCompaniesAA0G0VSgyKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC14getMyCompaniesAA0G0VSgyKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",

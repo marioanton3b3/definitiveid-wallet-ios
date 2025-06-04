@@ -1122,7 +1122,7 @@ public class DefinitiveIDController {
   public func registerPresentationNFC(did: Swift.String, credentials: [DefinitiveIDWalletLibrary.Credential]) throws
   public func registerPresentationQR(did: Swift.String, credentialsIdHashList: [Swift.String], serviceProviderDid: Swift.String? = nil, presentationNotValidAfterDate: Foundation.Date, qrCodeImageWidth: Swift.Int? = 800, qrCodeImageHeight: Swift.Int? = 800) throws -> [Swift.UInt8]
   public func getLibraryInfo() -> DefinitiveIDWalletLibrary.LibraryInfo
-  public func updateExternalInformation(externalSource: Swift.String) throws
+  public func updateExternalInformationMyUser(externalSource: Swift.String) throws
   public func getCountries() throws -> [DefinitiveIDWalletLibrary.Country]
   public func getProvinces(countryCode: Swift.String) throws -> [Swift.String]
   public func getCities(countryCode: Swift.String) throws -> [Swift.String]
@@ -1136,6 +1136,7 @@ public class DefinitiveIDController {
   public func readPassport(supportNumber: Swift.String, dateOfBirth: Foundation.Date, dateOfExpiry: Foundation.Date) async throws -> DefinitiveIDWalletLibrary.Passport
   public func biometricCanAuthenticate() -> Swift.Bool
   public func biometricAuthentication(localizedReason: Swift.String) async throws -> Swift.Bool
+  public func getMyCompanies() throws -> DefinitiveIDWalletLibrary.Companies?
   @objc deinit
 }
 @objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency public class DocumentCaptureViewController : UIKit.UIViewController {
