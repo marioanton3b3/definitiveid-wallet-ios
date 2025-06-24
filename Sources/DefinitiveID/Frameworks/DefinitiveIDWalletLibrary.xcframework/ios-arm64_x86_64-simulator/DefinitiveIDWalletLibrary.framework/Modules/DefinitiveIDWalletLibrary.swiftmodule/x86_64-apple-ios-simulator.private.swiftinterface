@@ -1,7 +1,7 @@
 // swift-interface-format-version: 1.0
-// swift-compiler-version: Apple Swift version 6.0.2 effective-5.10 (swiftlang-6.0.2.1.2 clang-1600.0.26.4)
-// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-bare-slash-regex -module-name DefinitiveIDWalletLibrary
-// swift-module-flags-ignorable: -no-verify-emitted-module-interface
+// swift-compiler-version: Apple Swift version 6.1.2 effective-5.10 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)
+// swift-module-flags: -target x86_64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name DefinitiveIDWalletLibrary
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -interface-compiler-version 6.1.2
 import Alamofire
 import BigInt
 import CommonCrypto
@@ -160,6 +160,11 @@ public enum SubjectItem {
   public func buildCSRAndReturnString(_ publicKeyBits: Foundation.Data, privateKey: Security.SecKey, publicKey: Security.SecKey? = nil) -> Swift.String?
   @objc deinit
 }
+public struct Companies : Swift.Codable {
+  public var companies: [DefinitiveIDWalletLibrary.Company]?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
 @objc @_inheritsConvenienceInitializers public class PresentationModelCD : CoreData.NSManagedObject {
   @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
   @objc deinit
@@ -171,6 +176,19 @@ extension Alamofire.DataResponse : Swift.CustomStringConvertible, Swift.CustomDe
   public var debugDescription: Swift.String {
     get
   }
+}
+public struct MembershipCompany : Swift.Codable {
+  public var userIdHash: Swift.String?
+  public var companyIdHash: Swift.String?
+  public var companyDepartmentName: Swift.String?
+  public var notBefore: Swift.String?
+  public var notAfter: Swift.String?
+  public var role: Swift.String?
+  public var membershipNumber: Swift.String?
+  public var membershipType: Swift.String?
+  public var membershipQR: Swift.String?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
 }
 public enum NFCError : Swift.Error {
   case unavailable
@@ -231,9 +249,29 @@ extension DefinitiveIDWalletLibrary.PresentationXCredentialModelCD {
   }
   public typealias Body = Swift.Never
 }
+public struct CompaniesRequest : Swift.Codable {
+  public var idHashes: [Swift.String]
+  public var names: [Swift.String]
+  public var commercialNames: [Swift.String]
+  public var companyNumbers: [Swift.String]
+  public var types: [Swift.String]
+  public var getLogo: Swift.Bool
+  public var getDepartments: Swift.Bool
+  public var getMemberships: Swift.Bool
+  public var getMembershipsQR: Swift.Bool
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
+}
 @objc @_inheritsConvenienceInitializers public class CredentialModelCD : CoreData.NSManagedObject {
   @objc override dynamic public init(entity: CoreData.NSEntityDescription, insertInto context: CoreData.NSManagedObjectContext?)
   @objc deinit
+}
+public struct DepartmentCompany : Swift.Codable {
+  public var name: Swift.String?
+  public var description: Swift.String?
+  public var image: Swift.String?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
 }
 public struct SendSMSOTPData {
   public let encodedTelephone: Swift.String
@@ -454,8 +492,8 @@ public struct Credential : Swift.Hashable {
   public let credentialHash: Swift.String?
   public let credentialKeysFilter: [Swift.String : Swift.String]?
   public let cbor: Swift.String?
-  public func hash(into hasher: inout Swift.Hasher)
   public static func == (a: DefinitiveIDWalletLibrary.Credential, b: DefinitiveIDWalletLibrary.Credential) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
   public var hashValue: Swift.Int {
     get
   }
@@ -599,6 +637,20 @@ public struct LibraryInfo : Swift.CustomDebugStringConvertible {
   public var debugDescription: Swift.String {
     get
   }
+}
+public struct Company : Swift.Codable {
+  public var idHash: Swift.String?
+  public var name: Swift.String?
+  public var commercialName: Swift.String?
+  public var companyNumber: Swift.String?
+  public var link: Swift.String?
+  public var type: Swift.String?
+  public var logo: Swift.String?
+  public var departments: [DefinitiveIDWalletLibrary.DepartmentCompany]?
+  public var memberships: [DefinitiveIDWalletLibrary.MembershipCompany]?
+  public var companyDepartments: [DefinitiveIDWalletLibrary.DepartmentCompany]?
+  public func encode(to encoder: any Swift.Encoder) throws
+  public init(from decoder: any Swift.Decoder) throws
 }
 extension DefinitiveIDWalletLibrary.CredentialModelCD {
   @nonobjc public class func fetchRequest() -> CoreData.NSFetchRequest<DefinitiveIDWalletLibrary.CredentialModelCD>
@@ -1084,6 +1136,7 @@ public class DefinitiveIDController {
   public func readPassport(supportNumber: Swift.String, dateOfBirth: Foundation.Date, dateOfExpiry: Foundation.Date) async throws -> DefinitiveIDWalletLibrary.Passport
   public func biometricCanAuthenticate() -> Swift.Bool
   public func biometricAuthentication(localizedReason: Swift.String) async throws -> Swift.Bool
+  public func getMyCompanies() throws -> DefinitiveIDWalletLibrary.Companies?
   @objc deinit
 }
 @objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency public class DocumentCaptureViewController : UIKit.UIViewController {
