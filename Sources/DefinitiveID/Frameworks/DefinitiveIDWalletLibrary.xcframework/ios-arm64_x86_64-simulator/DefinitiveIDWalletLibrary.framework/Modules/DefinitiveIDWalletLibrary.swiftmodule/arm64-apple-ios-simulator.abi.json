@@ -9580,14 +9580,22 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Data",
-                "printedName": "Foundation.Data",
-                "usr": "s:10Foundation4DataV"
+                "name": "Optional",
+                "printedName": "Foundation.Data?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Data",
+                    "printedName": "Foundation.Data",
+                    "usr": "s:10Foundation4DataV"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvp",
+            "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "Preconcurrency",
@@ -9604,14 +9612,22 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "Optional",
+                    "printedName": "Foundation.Data?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvg",
+                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -9628,14 +9644,22 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "Optional",
+                    "printedName": "Foundation.Data?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvs",
-                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvs",
+                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvs",
+                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvs",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "intro_Macosx": "10.15",
@@ -9662,8 +9686,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvM",
-                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVvM",
+                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvM",
+                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV9backPhoto10Foundation4DataVSgvM",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "intro_Macosx": "10.15",
@@ -9688,21 +9712,29 @@
               {
                 "kind": "TypeNominal",
                 "name": "Binding",
-                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "printedName": "SwiftUI.Binding<Foundation.Data?>",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "Optional",
+                    "printedName": "Foundation.Data?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "usr": "s:7SwiftUI7BindingV"
               }
             ],
             "declKind": "Var",
-            "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
-            "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvp",
+            "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVSgGvp",
+            "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVSgGvp",
             "moduleName": "DefinitiveIDWalletLibrary",
             "implicit": true,
             "declAttributes": [
@@ -9718,21 +9750,29 @@
                   {
                     "kind": "TypeNominal",
                     "name": "Binding",
-                    "printedName": "SwiftUI.Binding<Foundation.Data>",
+                    "printedName": "SwiftUI.Binding<Foundation.Data?>",
                     "children": [
                       {
                         "kind": "TypeNominal",
-                        "name": "Data",
-                        "printedName": "Foundation.Data",
-                        "usr": "s:10Foundation4DataV"
+                        "name": "Optional",
+                        "printedName": "Foundation.Data?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Data",
+                            "printedName": "Foundation.Data",
+                            "usr": "s:10Foundation4DataV"
+                          }
+                        ],
+                        "usr": "s:Sq"
                       }
                     ],
                     "usr": "s:7SwiftUI7BindingV"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvg",
-                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVGvg",
+                "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVSgGvg",
+                "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10$backPhoto7SwiftUI7BindingVy10Foundation4DataVSgGvg",
                 "moduleName": "DefinitiveIDWalletLibrary",
                 "implicit": true,
                 "accessorKind": "get"
@@ -9933,13 +9973,21 @@
               {
                 "kind": "TypeNominal",
                 "name": "Binding",
-                "printedName": "SwiftUI.Binding<Foundation.Data>",
+                "printedName": "SwiftUI.Binding<Foundation.Data?>",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Data",
-                    "printedName": "Foundation.Data",
-                    "usr": "s:10Foundation4DataV"
+                    "name": "Optional",
+                    "printedName": "Foundation.Data?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Data",
+                        "printedName": "Foundation.Data",
+                        "usr": "s:10Foundation4DataV"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "usr": "s:7SwiftUI7BindingV"
@@ -9993,8 +10041,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AOSDySSypGSaySSGAKySbGtcfc",
-            "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AOSDySSypGSaySSGAKySbGtcfc",
+            "usr": "s:25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AKyANSgGSDySSypGSaySSGAKySbGtcfc",
+            "mangledName": "$s25DefinitiveIDWalletLibrary32DocumentCaptureViewRepresentableV10frontPhoto04backI013configuration9documents10isFinishedAC7SwiftUI7BindingVy10Foundation4DataVG_AKyANSgGSDySSypGSaySSGAKySbGtcfc",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "Preconcurrency",

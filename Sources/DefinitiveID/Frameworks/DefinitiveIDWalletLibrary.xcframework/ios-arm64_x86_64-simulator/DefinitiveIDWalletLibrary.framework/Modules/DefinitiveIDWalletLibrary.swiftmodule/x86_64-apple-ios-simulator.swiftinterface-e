@@ -220,14 +220,14 @@ extension DefinitiveIDWalletLibrary.PresentationXCredentialModelCD {
   @_Concurrency.MainActor @preconcurrency public var $frontPhoto: SwiftUICore.Binding<Foundation.Data> {
     get
   }
-  @SwiftUICore.Binding @_projectedValueProperty($backPhoto) @_Concurrency.MainActor @preconcurrency public var backPhoto: Foundation.Data {
+  @SwiftUICore.Binding @_projectedValueProperty($backPhoto) @_Concurrency.MainActor @preconcurrency public var backPhoto: Foundation.Data? {
     get
     @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
     nonmutating set
     @available(iOS 13.0, tvOS 13.0, watchOS 6.0, macOS 10.15, *)
     nonmutating _modify
   }
-  @_Concurrency.MainActor @preconcurrency public var $backPhoto: SwiftUICore.Binding<Foundation.Data> {
+  @_Concurrency.MainActor @preconcurrency public var $backPhoto: SwiftUICore.Binding<Foundation.Data?> {
     get
   }
   @SwiftUICore.Binding @_projectedValueProperty($isFinished) @_Concurrency.MainActor @preconcurrency public var isFinished: Swift.Bool {
@@ -240,7 +240,7 @@ extension DefinitiveIDWalletLibrary.PresentationXCredentialModelCD {
   @_Concurrency.MainActor @preconcurrency public var $isFinished: SwiftUICore.Binding<Swift.Bool> {
     get
   }
-  @_Concurrency.MainActor @preconcurrency public init(frontPhoto: SwiftUICore.Binding<Foundation.Data>, backPhoto: SwiftUICore.Binding<Foundation.Data>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUICore.Binding<Swift.Bool>)
+  @_Concurrency.MainActor @preconcurrency public init(frontPhoto: SwiftUICore.Binding<Foundation.Data>, backPhoto: SwiftUICore.Binding<Foundation.Data?>, configuration: [Swift.String : Any], documents: [Swift.String], isFinished: SwiftUICore.Binding<Swift.Bool>)
   @_Concurrency.MainActor @preconcurrency public func updateUIViewController(_ uiViewController: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.UIViewControllerType, context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context)
   @_Concurrency.MainActor @preconcurrency public func makeUIViewController(context: DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Context) -> DefinitiveIDWalletLibrary.DocumentCaptureViewController
   @_Concurrency.MainActor @preconcurrency public func makeCoordinator() -> DefinitiveIDWalletLibrary.DocumentCaptureViewRepresentable.Coordinator
