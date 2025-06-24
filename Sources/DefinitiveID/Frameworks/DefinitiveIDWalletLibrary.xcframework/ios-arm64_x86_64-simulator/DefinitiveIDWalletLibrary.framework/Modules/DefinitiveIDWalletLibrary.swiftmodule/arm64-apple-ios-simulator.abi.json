@@ -56228,17 +56228,25 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "Array",
-                "printedName": "[Swift.UInt8]",
+                "name": "Optional",
+                "printedName": "[Swift.UInt8]?",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "UInt8",
-                    "printedName": "Swift.UInt8",
-                    "usr": "s:s5UInt8V"
+                    "name": "Array",
+                    "printedName": "[Swift.UInt8]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UInt8",
+                        "printedName": "Swift.UInt8",
+                        "usr": "s:s5UInt8V"
+                      }
+                    ],
+                    "usr": "s:Sa"
                   }
                 ],
-                "usr": "s:Sa"
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -56248,8 +56256,8 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC16verifyKYCStepOne22identityCardFrontPhoto0hi4BackK05tokenSayAA9TokenDataVGSays5UInt8VG_AMSStKF",
-            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC16verifyKYCStepOne22identityCardFrontPhoto0hi4BackK05tokenSayAA9TokenDataVGSays5UInt8VG_AMSStKF",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC16verifyKYCStepOne22identityCardFrontPhoto0hi4BackK05tokenSayAA9TokenDataVGSays5UInt8VG_AMSgSStKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC16verifyKYCStepOne22identityCardFrontPhoto0hi4BackK05tokenSayAA9TokenDataVGSays5UInt8VG_AMSgSStKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
