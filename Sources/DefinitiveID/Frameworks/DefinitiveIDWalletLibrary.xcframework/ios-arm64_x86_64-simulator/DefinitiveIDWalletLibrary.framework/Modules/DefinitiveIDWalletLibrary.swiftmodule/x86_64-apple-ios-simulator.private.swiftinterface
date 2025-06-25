@@ -1130,7 +1130,8 @@ public class DefinitiveIDController {
   public func verifyEmailOTP(otp: Swift.String, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func sendSMSOTP(token: Swift.String) throws -> DefinitiveIDWalletLibrary.SendSMSOTPData
   public func verifySMSOTP(otp: Swift.String, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
-  public func verifyKYCStepOne(identityCardFrontPhoto: [Swift.UInt8], identityCardBackPhoto: [Swift.UInt8]?, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
+  public func verifyKYCStepOneIDCard(identityCardFrontPhoto: [Swift.UInt8], identityCardBackPhoto: [Swift.UInt8]?, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
+  public func verifyKYCStepOnePassport(passportPhoto: [Swift.UInt8], token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func verifyKYCStepTwo(facePhotoSelfie: [Swift.UInt8], facePhotoSelfieAlive: [Swift.UInt8]? = nil, faceVideoSelfie: [Swift.UInt8]? = nil, faceVideoAnnotations: [Swift.UInt8]? = nil, token: Swift.String) throws -> [DefinitiveIDWalletLibrary.TokenData]
   public func loginSAML(firebaseToken: Swift.String) throws
   public func readPassport(supportNumber: Swift.String, dateOfBirth: Foundation.Date, dateOfExpiry: Foundation.Date) async throws -> DefinitiveIDWalletLibrary.Passport

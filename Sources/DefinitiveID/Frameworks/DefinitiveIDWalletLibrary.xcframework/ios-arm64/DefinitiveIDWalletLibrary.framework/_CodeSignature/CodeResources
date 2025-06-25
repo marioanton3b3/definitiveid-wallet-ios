@@ -6,7 +6,7 @@
 	<dict>
 		<key>Frameworks/ImageProcessing.framework/ImageProcessing</key>
 		<data>
-		XCsz2GFM6OzUJdZGelNqB2zD6UI=
+		+D7J+AcmaCocEpe7FLZ84ockYxY=
 		</data>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/VDDocumentCapture</key>
 		<data>
-		4X8DnLt5Ijlj04y3oVCRNyVbjlA=
+		QrRhHTqZc4t6xEC5aL8Z7T63+ZM=
 		</data>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3282,7 +3282,7 @@
 		</data>
 		<key>Frameworks/VDLibrary.framework/VDLibrary</key>
 		<data>
-		OcAU6m39VHzf/kiaxXkpPaqMl5E=
+		yTmJx0zH0thjcYEk/9vcohXqxuQ=
 		</data>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
 		<data>
@@ -3366,7 +3366,7 @@
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/VDPhotoSelfieCapture</key>
 		<data>
-		j5Ozisu08CAU/qwvmwVxQgLQuyI=
+		EFHKHoaXvEBRPOUY+sH5OxtL/Po=
 		</data>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
 		<data>
@@ -3514,23 +3514,23 @@
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		05//utNtkfmeXCJGVDpqt7AgriQ=
+		DfeaKgmTP9giNcQ0IE/7Tkqq2f4=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		fH52EtPF1RLuW4wIYupQM/qT/58=
+		U/SNwHIpAcitOSk3FOo/oy+pbqE=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		FXeRiavFMQVgATOWR4koPaEsH3Y=
+		A1VwLoswKcFpUNe+cbgisT0ib2U=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		fH52EtPF1RLuW4wIYupQM/qT/58=
+		U/SNwHIpAcitOSk3FOo/oy+pbqE=
 		</data>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		Jginn+j0wP01jadWntKSpQi9HW8=
+		M8lqeGdoQ9qt9XHUGJSaMjx0d9I=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -3551,7 +3551,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ng2lt2FGr/9F2ADMqqFDK5EmpqzNoyzTqzAGoFviYDI=
+			h7CCp4JktmfZB3YMmXywtO8gj5LAha+GsLHt07BeTqc=
 			</data>
 		</dict>
 		<key>Frameworks/ImageProcessing.framework/Info.plist</key>
@@ -3649,7 +3649,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Y4vFOmHANCvAMO8fwWz3Qgjksk8RHSWw9w98uTYHjt0=
+			ZXoQIubSvxGxZVbGlBhorSMK886kCScX2CQvIbeaDr8=
 			</data>
 		</dict>
 		<key>Frameworks/VDDocumentCapture.framework/_CodeSignature/CodeResources</key>
@@ -9284,7 +9284,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Vy89IGxA2e5Dd4FRorsqa95uec6ptbyiPm7AR0r1XEA=
+			YZMXaXdWzQXVHMLq427NzkbNFMShkskOLjS3dt54rxM=
 			</data>
 		</dict>
 		<key>Frameworks/VDLibrary.framework/VE_IDCard_2011-obverse-tm.jpg</key>
@@ -9431,7 +9431,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dT/waLNaaUyg4sdP7lhUiJ3PreFPVGBLiO+U+7VTXc8=
+			bBvNC3oll/uv0oY674kvRWZpUV06cu3/WFSlTm1gdQE=
 			</data>
 		</dict>
 		<key>Frameworks/VDPhotoSelfieCapture.framework/_CodeSignature/CodeResources</key>
@@ -9683,35 +9683,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			fAO05/UrghcfAArS1Fyx17Dm8HLDfe4RzrcTB5QcobA=
+			4eSCjTVvduz56uwY5yNJexDs5heID3fLHzs7VtWKSi4=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZjCvsMMVGOh1jwoHiPjTXKRjR1GJvF6W6R/qpew4ufM=
+			zxB4o0lY1LO0WDILburYKJscecuiwkyXK2jW7Rrm9w8=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			RaewMGB2NoR0aQzx4jLuZ2GPVOMDMRTMLxCpr6QoRJU=
+			dbi99N1FXQDF3XkPqw36aVoYsCQ4jnOCMI865ODmZdM=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ZjCvsMMVGOh1jwoHiPjTXKRjR1GJvF6W6R/qpew4ufM=
+			zxB4o0lY1LO0WDILburYKJscecuiwkyXK2jW7Rrm9w8=
 			</data>
 		</dict>
 		<key>Modules/DefinitiveIDWalletLibrary.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XtGNhzGfJG9LPRAr/SIhpZ7ItmLypZaguyao/wWkEVs=
+			zXT0/FIwSZlYMHQvk7Zw2K0ub1uP9AP1mFYfpRG0/iY=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

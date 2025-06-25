@@ -56243,8 +56243,8 @@
           },
           {
             "kind": "Function",
-            "name": "verifyKYCStepOne",
-            "printedName": "verifyKYCStepOne(identityCardFrontPhoto:identityCardBackPhoto:token:)",
+            "name": "verifyKYCStepOneIDCard",
+            "printedName": "verifyKYCStepOneIDCard(identityCardFrontPhoto:identityCardBackPhoto:token:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -56304,8 +56304,59 @@
               }
             ],
             "declKind": "Func",
-            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC16verifyKYCStepOne22identityCardFrontPhoto0hi4BackK05tokenSayAA9TokenDataVGSays5UInt8VG_AMSgSStKF",
-            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC16verifyKYCStepOne22identityCardFrontPhoto0hi4BackK05tokenSayAA9TokenDataVGSays5UInt8VG_AMSgSStKF",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC22verifyKYCStepOneIDCard22identityCardFrontPhoto0ij4BackL05tokenSayAA9TokenDataVGSays5UInt8VG_AMSgSStKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC22verifyKYCStepOneIDCard22identityCardFrontPhoto0ij4BackL05tokenSayAA9TokenDataVGSays5UInt8VG_AMSgSStKF",
+            "moduleName": "DefinitiveIDWalletLibrary",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "verifyKYCStepOnePassport",
+            "printedName": "verifyKYCStepOnePassport(passportPhoto:token:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[DefinitiveIDWalletLibrary.TokenData]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TokenData",
+                    "printedName": "DefinitiveIDWalletLibrary.TokenData",
+                    "usr": "s:25DefinitiveIDWalletLibrary9TokenDataV"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.UInt8]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt8",
+                    "printedName": "Swift.UInt8",
+                    "usr": "s:s5UInt8V"
+                  }
+                ],
+                "usr": "s:Sa"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:25DefinitiveIDWalletLibrary0A12IDControllerC24verifyKYCStepOnePassport13passportPhoto5tokenSayAA9TokenDataVGSays5UInt8VG_SStKF",
+            "mangledName": "$s25DefinitiveIDWalletLibrary0A12IDControllerC24verifyKYCStepOnePassport13passportPhoto5tokenSayAA9TokenDataVGSays5UInt8VG_SStKF",
             "moduleName": "DefinitiveIDWalletLibrary",
             "declAttributes": [
               "AccessControl",
